@@ -77,3 +77,13 @@ POST = {
         "telas/celular-definir-orcamentos-viagem.png · Orçamentos › “Definir limites”, busca “Viagem” e R$ 5.300,00 no campo da categoria, sem salvar; relógio em 23/12/2026 10:00 (390 × 1400 em escala 3) · slide 6 (do título da folha à linha “8 categorias sem movimento em 12 meses”)",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

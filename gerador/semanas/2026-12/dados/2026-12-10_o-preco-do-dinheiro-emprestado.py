@@ -87,3 +87,13 @@ POST = {
         "telas/celular-nova-despesa-parcelada-10-12.png · “Nova transação” (botão + da Visão geral) no celular, relógio em 10/12/2026 10:00, build 2026-10-16.1, conta de base sem mudança (390 × 1000 em escala 3), preenchida pela interface e fechada sem salvar: Despesa; Valor R$ 1.462,08; Data 10/01/2027 (seta do calendário para janeiro); o interruptor “Já foi pago” tocado e desligado (“Marcar como pago · Fica como pendente até você confirmar”); Categoria “Dívidas e empréstimos”; Pago via Conta corrente; descrição “Empréstimo pessoal”; Recorrência “Parcelada”; Nº parcelas 12; A cada Meses; resumo “12× de R$ 121,84 · mensal” · slide 6 (recorte do valor ao resumo das parcelas)",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

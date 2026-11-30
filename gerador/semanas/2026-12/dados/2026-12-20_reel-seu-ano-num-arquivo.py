@@ -87,3 +87,13 @@ POST = {
         "telas/caixas.json · posições medidas na captura, os textos de cada tela, o texto da aba do relatório e a conferência de que o CPF não aparece",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

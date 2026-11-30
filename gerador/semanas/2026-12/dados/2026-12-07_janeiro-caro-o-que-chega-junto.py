@@ -74,3 +74,13 @@ POST = {
         "telas/celular-visao-geral-janeiro-2027-previsto-07-12.png · Visão geral no celular, mesmo relógio e mesma conta, seta “Próximo” até Janeiro 2027 e o botão “Previsto” (390 × 2400 em escala 3): “Movimento de janeiro 2027 · PREVISTO · Deve guardar 35,7% da receita”, Receitas R$ 9.960,00, Despesas R$ 6.405,80, Resultado previsto R$ 3.554,20; Top saídas: Educação R$ 2.390,00, Casa R$ 2.300,00, Impostos e Taxas R$ 1.236,00, Compras R$ 360,00, Assinaturas e serviços R$ 119,80; Despesa média (Dez/25 a Nov/26) R$ 8.419,65 · slide 5 (recorte do cartão “Movimento de janeiro 2027”)",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

@@ -182,7 +182,7 @@ assert (EX45_INSS, EX45_P2) == (D("431.51"), D("1818.49"))
 
 # ============================================================================ 02/12 · Dezembro do seu dinheiro
 def capa_dezembro(T):
-    cal = f"""<div class='card' style='position:relative;margin-top:50px;padding:0;overflow:visible'>
+    cal = f"""<div class='card' style='position:relative;margin-top:40px;padding:0;overflow:visible'>
   {argolas()}
   <div style='height:30px;border-radius:28px 28px 0 0;background:{FIO}'></div>
   <div style='padding:10px 30px 2px'>{grade_mes(2026, 12, {18: 'verde', 20: 'anel', 25: 'coral', 31: 'tinta'}, cel=82, bola=70, fs=33)}</div>
@@ -194,7 +194,7 @@ def capa_dezembro(T):
   </div>
 </div>"""
     corpo = f"""<div class='eyebrow'>Calendário</div>
-<div class='h1' style='font-size:100px'>Dezembro do seu dinheiro.</div>{cal}"""
+<div class='h1' style='font-size:76px'>4 datas de dezembro que mexem no seu dinheiro.</div>{cal}"""
     return capa("papel", EXTRA_D + corpo, 1, T)
 
 
@@ -207,7 +207,7 @@ def v_segunda_parcela():
     <span style='color:{MUTED};font-weight:500'>INSS e IR do 13º inteiro</span><span class='tab' style='font-weight:700;color:{CORAL_TXT}'>−R$ 2.546,64</span>
   </div>
 </div>
-<div style='margin-top:30px'>{pilula(I_CAL, 'Sexta (04/12): a conta, passo a passo.')}</div>
+<div style='margin-top:30px'>{pilula(I_CAL, 'Sábado (05/12): a conta, passo a passo.')}</div>
 <div class='nota'>Exemplo: salário de R$ 9.960, sem dependentes. Lei 4.749/1965, art. 1º; Lei 8.134/1990, art. 16; Decreto 3.048/1999, art. 214.</div></div>"""
 
 

@@ -80,3 +80,13 @@ POST = {
         "telas/d-pendentes-fevereiro-2027.png · Pendentes, “›” de novo: Fevereiro 2027, com IPTU 2027 · 1ª parcela (−R$ 215,00, 10/02) · conferência, não aparece no vídeo",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

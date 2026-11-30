@@ -80,3 +80,13 @@ POST = {
         "telas/celular-relatorios-novembro.png · Relatórios no celular com o relógio em 16/12/2026 10:00 e a seta “Anterior” até Novembro 2026 (página inteira, 390 × 760 em escala 3): painel “Despesas por categoria”, 9 categorias, total R$ 9.149,40; recortados o cabeçalho do painel e as linhas de Casa a Bares e restaurantes · slide 6",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

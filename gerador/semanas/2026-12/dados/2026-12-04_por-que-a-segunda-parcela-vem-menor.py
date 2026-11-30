@@ -74,3 +74,13 @@ POST = {
         "telas/celular-nova-receita-2a-parcela-04-12.png · “Nova transação” (botão + da Visão geral) no celular, relógio em 04/12/2026 10:00, build 2026-10-16.1, conta de base sem mudança (390 × 1000 em escala 3), preenchida pela interface e fechada sem salvar: Receita; Valor R$ 2.433,36; Data 18/12/2026, escolhida no calendário do campo; o interruptor “Já foi recebido” tocado e desligado, que passa a dizer “Marcar como recebido · Fica como pendente até você confirmar”; Categoria Salário; Recebido em Conta corrente; descrição “13º salário · 2ª parcela”; Recorrência Única; botão “Lançar receita” · slide 6 (recorte do valor à descrição). A conta de base já tem essa receita lançada (pendente até 18/12); o formulário mostra como a pessoa a lança, sem duplicar nada.",
     ],
 }
+
+
+# ---- Revisão de 30/11/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta ou envio), as Calculadoras
+# onde a conta cabe e, nos Reels, gancho e trilha. As mudanças ficam num lugar só: dez_v2.py, na pasta do avulso de 30/11.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from dez_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)
