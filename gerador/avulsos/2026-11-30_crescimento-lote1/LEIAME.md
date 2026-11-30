@@ -19,3 +19,22 @@ Cada post novo entrou por atualização de um post de produto da fila, para o m�
 
 ## Para refazer
 `python3 r_salario.py A` (ou `B`), `python3 r_avista.py A`, `python3 r_casal.py A`, `python3 carrosseis.py` e `python3 stories.py`. Prévias de quadros: `REEL_PREVIA="0 2 5 9" python3 r_salario.py A`. A trilha é feita em código por `lote_comum.trilha`, com os instrumentos de `gerador/avulsos/2026-11-21_dois-videos/som.py`, em -14 LUFS.
+
+## Revisão da fila de dezembro (30/11/2026, à tarde)
+Pedido do dono: rever os posts programados e mudar o que for preciso para gerar mais engajamento.
+
+- **Legendas (os 20 posts do mês)**: cada uma fecha com um convite só, o que cabe no assunto: uma pergunta de verdade (comentário), "salve" (folha para preencher, calendário) ou "envie para" (05/12, 08/12, 15/12 e 23/12). Onde a conta cabe, a legenda leva às Calculadoras do site: Financiamento (10/12), Corrigir valor (16/12) e Aplicação mensal (21/12).
+- **Reels de 09, 11 e 17/12**: viraram **Trial Reel** (vão primeiro só para quem não segue a conta), com um gancho de 1,5 s na frente, em tinta, com a frase inteira desde o primeiro quadro, e trilha original. O vídeo aprovado entra inteiro depois do gancho. Ganchos: "US$ 12.000 enviados. Quanto rendeu?", "Antes de gastar o 13º, 4 perguntas." e "Rendeu em euro. Perdeu em reais.".
+- **Reel de 20/12**: continua na grade e ganhou trilha (era mudo).
+- **Carrossel de 02/12**: a capa troca o título pela promessa ("4 datas de dezembro que mexem no seu dinheiro."), e o selo do slide 2 diz o dia certo do post seguinte (sábado, 05/12).
+- **Grade**: com os três Reels fora da grade, o carrossel "Meio a meio ou pela renda?" foi de 18/12 para 12/12 e o "Quanto dá para gastar por semana?" de 12/12 para 13/12. Assim nenhuma capa de dezembro repete o fundo da vizinha nem o da que fica 3 posts adiante, e os dois verdes ficam em semanas diferentes (13 e 20/12). Sobra só o par 27/12 e 06/01, que já existia.
+- **Horário**: 10h continua. É a hora de maior atividade dos seguidores em todos os dias da semana, pelos dados do Metricool da própria conta.
+
+### Onde estão as mudanças
+- `dez_v2.py`: os textos (convites, aberturas, textos alternativos dos Reels). Cada arquivo de `gerador/semanas/2026-12/dados/` chama `aplicar` no fim; quem refizer um post com números novos mexe no POST e o convite entra sozinho.
+- `reels_dez_v2.py`: põe o gancho e a trilha. A base é o vídeo sem gancho (por padrão, o do commit 2d2d3e1). Para um vídeo refeito: `BASE_11=/caminho/reel.mp4 python3 reels_dez_v2.py 11`. Nunca use como base o reel.mp4 que já tem gancho.
+- `dados.py`: as legendas dos posts do primeiro lote, com os convites novos, e as datas novas dos dois carrosséis.
+
+### O que o Metricool não faz
+O campo de compartilhar o Trial Reel sozinho quando ele vai bem (`shareTrialAutomatically`) é aceito no envio, mas volta desligado. Compartilhar com todos continua sendo um toque do dono no aplicativo do Instagram, depois de 72 h, no Trial Reel que for melhor.
+

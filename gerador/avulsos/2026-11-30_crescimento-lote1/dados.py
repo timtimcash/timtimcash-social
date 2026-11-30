@@ -22,6 +22,7 @@ LEG_SAL = (
     "3. Divida o resto pelas semanas até o próximo salário.\n\n"
     "No exemplo, R$ 3.000 de salário, R$ 1.800 de contas fixas e 10% para a reserva (R$ 300). Sobram R$ 900: R$ 225 por semana.\n\n"
     "Gaste pela semana, não pelo saldo.\n\n"
+    "Salve para o próximo dia de salário.\n\n"
     "No timtimcash, Pendentes mostra o que já tem dono no mês. No plano Grátis, no computador ou no celular.\n\n"
     f"Quer ver quanto a reserva vira em um ano? Calculadoras do timtimcash, aba Aplicação mensal. Grátis e sem cadastro: {CALC}\n\n"
     "Exemplo ilustrativo.\n\n"
@@ -36,6 +37,7 @@ LEG_AV = (
     "Num exemplo de R$ 1.000: R$ 900 à vista ou 10 parcelas de R$ 100, a primeira em 30 dias. Parcelar é ficar com R$ 900 hoje e devolver "
     "R$ 1.000 em 10 meses: um juro de 1,96% ao mês (26,3% ao ano), escondido no “sem juros”.\n\n"
     "Se o seu dinheiro rende menos que isso, à vista ganha. Rendendo 1% ao mês, qualquer desconto acima de 5,3% já vence o parcelado.\n\n"
+    "Envie para quem vai parcelar as compras de Natal.\n\n"
     "Faça a conta do seu parcelado nas Calculadoras do timtimcash: na aba Financiamento, escolha Juros e informe o valor à vista, "
     f"a parcela e o prazo. Grátis e sem cadastro: {CALC}\n\n"
     "Exemplo ilustrativo.\n\n"
@@ -52,6 +54,7 @@ LEG_CA = (
     "Meio a meio: R$ 1.500 cada. Para você, é 25% do salário; para o seu par, 50%. Sobram R$ 4.500 e R$ 1.500.\n"
     "Pela renda: R$ 2.000 e R$ 1.000. Cada um põe um terço do que ganha. Sobram R$ 4.000 e R$ 2.000.\n\n"
     "Meio a meio divide a conta. Pela renda, divide o peso. Nenhum dos dois é o certo: o certo é o que vocês combinarem.\n\n"
+    "Envie para o seu par.\n\n"
     "Na Visão geral do timtimcash, os gastos do mês aparecem por categoria. No plano Grátis, no computador ou no celular.\n\n"
     "Exemplo ilustrativo.\n\n"
     "Acesse pelo navegador, no computador ou no celular: timtimcash.com\n\n"
@@ -99,6 +102,7 @@ LEG_C1 = (
     "3. Tudo junto: as rendas entram num lugar só, a casa sai dali, e o resto vocês combinam.\n\n"
     "No slide 6, 3 perguntas para a conversa.\n\n"
     "Na Visão geral do timtimcash, os gastos do mês aparecem por categoria. No plano Grátis, no computador ou no celular.\n\n"
+    "E na sua casa, como é a divisão: meio a meio, pela renda ou tudo junto?\n\n"
     "Exemplo ilustrativo.\n\n"
     "Acesse pelo navegador, no computador ou no celular: timtimcash.com\n\n"
     "#financaspessoais #financasdocasal #dinheiroadois #organizacaofinanceira #timtimcash")
@@ -122,8 +126,8 @@ TRIALS = [
     (P_CA, "B", "2026-12-15T10:30:00", LEG_CA, ALT_CA, "30/12 · Reel · 2027 começa com um plano"),
 ]
 CARROSSEIS = [
-    (P_C2, "2026-12-12T10:00:00", LEG_C2, ALT_C2, "12/12 · carrossel · 8 siglas do seu dinheiro"),
-    (P_C1, "2026-12-18T10:00:00", LEG_C1, ALT_C1, "18/12 · carrossel · Quanto você tem de verdade?"),
+    (P_C2, "2026-12-13T10:00:00", LEG_C2, ALT_C2, "12/12 · carrossel · 8 siglas do seu dinheiro"),
+    (P_C1, "2026-12-12T10:00:00", LEG_C1, ALT_C1, "18/12 · carrossel · Quanto você tem de verdade?"),
 ]
 # carrosséis que só mudaram de dia, para o fim de semana continuar com post
 MUDAM_DE_DIA = [("2026-12-04", "2026-12-05"), ("2026-12-28", "2026-12-27")]
