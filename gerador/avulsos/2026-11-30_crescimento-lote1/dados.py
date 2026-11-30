@@ -26,7 +26,7 @@ LEG_SAL = (
     f"Quer ver quanto a reserva vira em um ano? Calculadoras do timtimcash, aba Aplicação mensal. Grátis e sem cadastro: {CALC}\n\n"
     "Exemplo ilustrativo.\n\n"
     "#financaspessoais #organizacaofinanceira #reservadeemergencia #educacaofinanceira #timtimcash")
-ALT_SAL = ("Vídeo de 12 segundos com trilha instrumental. Abre em fundo escuro com {g}. Depois, em 3 passos, num exemplo: um salário de "
+ALT_SAL = ("Vídeo de 12 segundos com trilha instrumental. Abre em fundo escuro com {g} Depois, em 3 passos, num exemplo: um salário de "
            "R$ 3.000; separe o que já tem dono, R$ 1.800 de contas fixas como aluguel, luz, internet e transporte, e sobram R$ 1.200; guarde antes "
            "de gastar, 10% para a reserva, R$ 300, e sobram R$ 900; divida o resto pelas semanas, R$ 900 por 4, R$ 225 por semana. Gaste pela "
            "semana, não pelo saldo. Fecha com: o que já tem dono, em Pendentes, no plano Grátis do timtimcash.")
@@ -40,7 +40,7 @@ LEG_AV = (
     f"a parcela e o prazo. Grátis e sem cadastro: {CALC}\n\n"
     "Exemplo ilustrativo.\n\n"
     "#comprasdenatal #juros #educacaofinanceira #financaspessoais #timtimcash")
-ALT_AV = ("Vídeo de 12 segundos com trilha instrumental. Abre em fundo escuro com {g}. No exemplo, um presente de R$ 1.000: R$ 900 à vista, "
+ALT_AV = ("Vídeo de 12 segundos com trilha instrumental. Abre em fundo escuro com {g} No exemplo, um presente de R$ 1.000: R$ 900 à vista, "
           "com 10% de desconto, ou 10 vezes de R$ 100 sem juros. Parcelar é pegar R$ 900 emprestado e devolver R$ 1.000 em 10 meses: o juro "
           "escondido no sem juros é de 1,96% ao mês, 26,3% ao ano. Numa régua, o rendimento de 1% ao mês fica abaixo de 1,96%: à vista ganha. "
           "Rendendo 1% ao mês, um desconto acima de 5,3% já vence o parcelado. Fecha com: faça a conta do seu parcelado nas Calculadoras do "
@@ -56,7 +56,7 @@ LEG_CA = (
     "Exemplo ilustrativo.\n\n"
     "Acesse pelo navegador, no computador ou no celular: timtimcash.com\n\n"
     "#financaspessoais #financasdocasal #dinheiroadois #organizacaofinanceira #timtimcash")
-ALT_CA = ("Vídeo de 13 segundos com trilha instrumental. Abre em fundo escuro com {g}. No exemplo, você ganha R$ 6.000, seu par ganha R$ 3.000 "
+ALT_CA = ("Vídeo de 13 segundos com trilha instrumental. Abre em fundo escuro com {g} No exemplo, você ganha R$ 6.000, seu par ganha R$ 3.000 "
           "e a casa custa R$ 3.000 por mês. Meio a meio, R$ 1.500 cada: 25% do seu salário e 50% do salário do seu par; a conta é igual, o peso, não. "
           "Pela renda, R$ 2.000 e R$ 1.000: cada um põe 33% do que ganha. Meio a meio divide a conta; pela renda, divide o peso. Nenhum dos dois é "
           "o certo: o certo é o que vocês combinarem. Fecha com: quanto custa a casa de vocês? Na Visão geral do timtimcash, o mês por categoria.")
