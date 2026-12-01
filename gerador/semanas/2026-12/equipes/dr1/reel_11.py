@@ -4,8 +4,8 @@
 Tipografia animada com tensão e alívio, num desenho próprio (uma lista de 4 perguntas que vão sendo marcadas):
 - gancho na tinta: a 2ª parcela do exemplo (R$ 2.433,36) escorre até R$ 0 enquanto os gastos de dezembro saem dela;
   depois volta inteira: "Antes de gastar, 4 perguntas.";
-- 1. Tenho dívida cara? Taxas médias de agosto de 2026, Banco Central (FATOS.md): rotativo 444,89% ao ano, cheque
-  especial 136,41% ao ano;
+- 1. Tenho dívida cara? Taxas médias de outubro de 2026, Banco Central (séries SGS 22022 e 20741, lidas em 01/12/2026): rotativo 445,99% ao
+  ano, cheque especial 136,14% ao ano;
 - 2. Minha reserva cobre quantos meses? Tela real de Relatórios, Diagnóstico de dezembro (relógio em 11/12/2026):
   "Reserva · 13,8 meses · meta 6m";
 - 3. O que vence no começo do ano? Na conta (Pendentes de janeiro e fevereiro de 2027, capturados): material escolar
@@ -43,7 +43,7 @@ assert CX["c_mat"][4] == "Material escolar Educação·Conta corrente −R$ 940,
 assert CX["c_ipva"][4] == "IPVA 2027 Impostos e Taxas·Conta corrente −R$ 1.236,00 pendente"
 assert CX["d_iptu"][4] == "IPTU 2027 · 1ª parcela Impostos e Taxas·Conta corrente −R$ 215,00 pendente" and CX["d_per"][4] == "Fevereiro 2027"
 assert "Dec 11 2026" in CX["relogio"]
-ROT, CHE = D("444.89"), D("136.41")          # FATOS.md: Banco Central, agosto de 2026, % ao ano
+ROT, CHE = D("445.99"), D("136.14")          # Banco Central, outubro de 2026, % ao ano (até 30/11/2026: agosto, 444,89 e 136,41)
 
 # ---------------------------------------------------------------- tempos (s)
 H1, H2 = 2.15, 4.0              # o gancho troca de frase em H1; a 1ª pergunta entra em H2
@@ -121,9 +121,9 @@ CORPO = f"""
   <div class="lbl" id="lbl" style="position:absolute;left:520px;top:326px;font-size:30px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:{A.BRAND_DARK}"></div>
 
   {C.palavras_html("q1", "Tenho dívida cara?", (2,), "qq")}
-  <div class="al" id="a1a" style="top:770px"><div class="tx">Rotativo do cartão</div><div class="pc">444,89%<small>ao ano</small></div><div class="br" id="b1a"></div></div>
-  <div class="al" id="a1b" style="top:1035px"><div class="tx">Cheque especial</div><div class="pc">136,41%<small>ao ano</small></div><div class="br" id="b1b"></div></div>
-  <div class="al fo" id="a1c" style="top:1290px">Taxas médias para pessoa física em agosto de 2026. Fonte: Banco Central.</div>
+  <div class="al" id="a1a" style="top:770px"><div class="tx">Rotativo do cartão</div><div class="pc">445,99%<small>ao ano</small></div><div class="br" id="b1a"></div></div>
+  <div class="al" id="a1b" style="top:1035px"><div class="tx">Cheque especial</div><div class="pc">136,14%<small>ao ano</small></div><div class="br" id="b1b"></div></div>
+  <div class="al fo" id="a1c" style="top:1290px">Taxas médias para pessoa física em outubro de 2026. Fonte: Banco Central.</div>
   <div class="al ok" id="a1d" style="top:1400px"><i>{check_svg()}</i>Se tiver, ela vem primeiro.</div>
 
   {C.palavras_html("q2", "Minha reserva cobre quantos meses?", (3, 4), "qq")}
