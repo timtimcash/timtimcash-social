@@ -77,3 +77,13 @@ POST = {
         "telas/celular-educacao-2026-11-02.png · a mesma tela, sem busca, com a categoria Educação: “12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00” (Escola, R$ 1.450 por mês) · número do slide 4 (a tela não aparece no carrossel)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

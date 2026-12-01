@@ -89,3 +89,13 @@ POST = {
         "telas/celular-pendentes-dividas-conta-separada-24-02.png · Menu › Pendentes no celular, relógio em 24/02/2027 10:00, build 2026-10-19.5, numa conta separada (equipes/fb, variantes.py, so_dividas: só a Conta corrente e as 3 dívidas de exemplo lançadas como Parceladas em Dívidas e empréstimos, nenhum lançamento da conta principal), 390 × 1000 em escala 3: A pagar R$ 788,72 (3 transações); Nada vencido; A vencer: 25/02 Crediário da loja · 3% ao mês (1/10) −R$ 93,78; 26/02 Empréstimo pessoal · 7% ao mês (1/12) −R$ 377,71; 28/02 Financiamento do carro · 2% ao mês (1/24) −R$ 317,23 (no celular, os nomes aparecem cortados) · slide 6 (recortes do valor A pagar e do cartão A vencer)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

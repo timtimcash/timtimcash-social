@@ -73,3 +73,13 @@ POST = {
         "telas/celular-transferencias-fevereiro-13-02.png · Transações de fevereiro, filtro de transferências: “2 transações · somam R$ 2.000,00”; 05/02 Aplicação na reserva R$ 1.500,00; 04/02 Dinheiro para a folia R$ 500,00 · referência (não usada no carrossel desde a revisão de 20/10)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

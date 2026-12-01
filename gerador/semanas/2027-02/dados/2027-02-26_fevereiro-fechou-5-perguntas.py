@@ -77,3 +77,13 @@ POST = {
         "telas/celular-orcamentos-26-02.png · Menu › Orçamentos, relógio em 26/02/2027 10:00 (390 × 3000 em escala 3) · slide 6 (Progresso por categoria, faixa Já passaram do limite)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

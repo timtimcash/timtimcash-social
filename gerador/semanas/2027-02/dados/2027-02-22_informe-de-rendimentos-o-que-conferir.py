@@ -85,3 +85,13 @@ POST = {
         "telas/celular-transacoes-salario-2026-22-02.png · Transações no celular, relógio em 22/02/2027 10:00, build 2026-10-19.5, conta de base (390 × 1500 em escala 3): toque no período, “Ano atual” e a seta para Ano 2026; a busca “salário” digitada letra a letra; resumo “14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico” · slide 6 (recortes da barra do período e do cabeçalho com o resumo e a busca)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

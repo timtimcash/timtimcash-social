@@ -80,3 +80,13 @@ POST = {
         "telas/celular-pendentes-01-02.png · Pendentes no celular, relógio em 01/02/2027 10:00, build 2026-10-19.5, cópia da conta igual à base (390 × 1700 em escala 3): A pagar R$ 4.444,80 (7 transações), A receber R$ 9.960, Total pendente 8, “Nada vencido. Tudo dentro do prazo.”; “A vencer · 8 transações ainda no prazo”: Em 4 dias · 05/02/2027 Salário +R$ 9.960,00; 10/02/2027 Aluguel −R$ 2.300,00, Escola −R$ 1.450,00 e “IPTU 2027 · 1ª parcela” −R$ 215,00 (no celular, o nome aparece cortado); 12/02 Streaming de vídeo −R$ 55,90; 15/02 Streaming de música −R$ 21,90; 20/02 Armazenamento na nuvem −R$ 42,00; 27/02 “Notebook (4/10)” −R$ 360,00 · slide 6 (recorte de “A vencer” até o IPTU)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

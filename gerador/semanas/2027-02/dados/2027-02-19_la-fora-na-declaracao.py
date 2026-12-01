@@ -77,3 +77,13 @@ POST = {
         "telas/celular-remessas-euro-19-02.png · Remessas, toque em “EUR”, página inteira no celular, relógio em 19/02/2027 10:00 (390 × 3400 em escala 3): Remetido € 2.000,00; Custo total R$ 11.525,40; Câmbio médio efetivo R$ 5,7627 com IOF, sem IOF R$ 5,7000; IOF pago R$ 125,40, 1,10% do valor enviado; remessa de 01/12/2026, Reserva para Banco na Europa · slide 4 (recorte do cartão dos indicadores)",
     ],
 }
+
+
+# ---- Revisão de 01/12/2026, para gerar mais engajamento: um convite no fim da legenda (pergunta, "salve" ou "envie para") e as
+# Calculadoras onde a conta cabe. As mudanças ficam num lugar só: janfev_v2.py, na pasta do avulso de 30/11/2026.
+# Quem refizer este post (números novos) mexe no POST acima; o convite entra sozinho aqui embaixo.
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)
