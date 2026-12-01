@@ -38,3 +38,10 @@ Pedido do dono: rever os posts programados e mudar o que for preciso para gerar 
 ### O que o Metricool não faz
 O campo de compartilhar o Trial Reel sozinho quando ele vai bem (`shareTrialAutomatically`) é aceito no envio, mas volta desligado. Compartilhar com todos continua sendo um toque do dono no aplicativo do Instagram, depois de 72 h, no Trial Reel que for melhor.
 
+## Janeiro e fevereiro: convites nas legendas (01/12/2026)
+- `janfev_v2.py`: 35 das 40 legendas ganharam um convite só no fim (pergunta, "salve" ou "envie para"), antes das linhas de plano, tela e fontes. Os 5 posts que já tinham convite (02, 04, 06, 10 e 27/01) ficaram como estavam.
+- Calculadoras do site onde a conta cabe: 16/01, 06/02 e 13/02 (Aplicação mensal) e 24/02 (Financiamento). O Reel de 13/01 (IPVA) ficou sem Calculadoras de propósito: o IPVA parcelado começa no mesmo mês do pagamento à vista, e a aba Financiamento supõe a 1ª parcela um mês depois, o que daria outra taxa.
+- Cada arquivo de `gerador/semanas/2027-01/dados/` e `2027-02/dados/` com convite chama `aplicar` no fim, como em dezembro.
+- Metricool em 01/12: os 17 carrosséis com convite foram atualizados e conferidos. Os 18 Reels com convite ainda estão com a legenda antiga no Metricool: sobem junto com o gancho e a trilha, depois do resultado dos Trial Reels de dezembro (04/12).
+- As datas citadas dentro dos posts de janeiro e fevereiro (por exemplo, "Domingo, 10/01, vem o passo 2") foram conferidas: nenhum post desses meses mudou de dia.
+
