@@ -524,12 +524,12 @@ def v_impostos():
     cab = "".join(f"<span style='width:{C}px;padding-left:4px;font-size:22px;font-weight:700;letter-spacing:.12em;color:{MUTED}'>{m.upper()}</span>" for m in meses)
     return f"""<div class='visual' style='margin-top:36px'><div class='card' style='padding:28px 40px 32px'>
   <div style='display:flex;border-bottom:2px solid {FIO};padding-bottom:12px'>{cab}</div>
-  {grupo('IPVA', 'estado de São Paulo, 2026', [opcao(0, 1, BRAND, 'à vista, com 3% de desconto'), opcao(1, 1, MENTA_CLARA, 'à vista, sem desconto'),
-                                                  opcao(0, 5, CORAL_CLARO, '5 parcelas, de janeiro a maio')])}
+  {grupo('IPVA', 'estado de São Paulo, 2027', [opcao(0, 1, BRAND, 'à vista, com 3% de desconto'), opcao(1, 1, MENTA_CLARA, 'à vista, sem desconto'),
+                                                  opcao(0, 5, CORAL_CLARO, 'até 5 parcelas, de janeiro a maio')])}
   {grupo('IPTU', 'cidade de São Paulo, 2026', [opcao(1, 1, BRAND, 'à vista, com 3% de desconto'),
                                                  opcao(1, 5, CORAL_CLARO, '10 parcelas, a primeira em fevereiro', seta=True)])}
 </div>
-<div class='nota'>Regras de 2026: Decreto estadual 70.087/2025 (IPVA) e Prefeitura de São Paulo (IPTU). Confira o calendário de 2027 do seu estado e da sua cidade.</div></div>"""
+<div class='nota'>IPVA de 2027: Decreto estadual 70.960/2026 (SP). IPTU: regras de 2026 da Prefeitura de São Paulo; o calendário de 2027 ainda não saiu. Confira o do seu estado e o da sua cidade.</div></div>"""
 
 
 def v_tambem():
@@ -615,33 +615,33 @@ def post_janeiro():
 
 
 # ============================================================================ 10/12 · O preço do dinheiro emprestado
-# Banco Central, estatísticas monetárias e de crédito, agosto de 2026 (nota de 29/9/2026), pessoa física; séries SGS
-# lidas em api.bcb.gov.br em 16/10/2026 (% ao mês e % ao ano). Imobiliário: crédito direcionado, taxas de mercado.
+# Banco Central, estatísticas monetárias e de crédito, outubro de 2026 (nota de 27/11/2026), pessoa física; séries SGS
+# lidas em api.bcb.gov.br em 01/12/2026 (% ao mês e % ao ano). Até 30/11/2026 o post usava agosto de 2026 (nota de 29/9/2026). Imobiliário: crédito direcionado, taxas de mercado.
 TAXAS = [  # curto, completo, % a.m., % a.a., SGS a.m., SGS a.a.
-    ("Rotativo do cartão", "Cartão de crédito rotativo", D("15.18"), D("444.89"), 25477, 22022),
-    ("Parcelado do cartão", "Cartão de crédito parcelado", D("9.34"), D("192.08"), 25478, 22023),
-    ("Cheque especial", "Cheque especial", D("7.43"), D("136.41"), 25463, 20741),
-    ("Crédito pessoal", "Crédito pessoal não consignado", D("6.39"), D("110.22"), 25464, 20742),
-    ("Consignado privado", "Consignado para trabalhadores do setor privado", D("3.79"), D("56.34"), 25466, 20744),
-    ("Veículos", "Aquisição de veículos", D("1.97"), D("26.42"), 25471, 20749),
-    ("Consignado público", "Consignado para trabalhadores do setor público", D("1.82"), D("24.14"), 25467, 20745),
-    ("Consignado INSS", "Consignado para aposentados e pensionistas do INSS", D("1.82"), D("24.12"), 25468, 20746),
-    ("Imobiliário", "Financiamento imobiliário com taxas de mercado", D("1.12"), D("14.24"), 25497, 20772),
+    ("Rotativo do cartão", "Cartão de crédito rotativo", D("15.19"), D("445.99"), 25477, 22022),
+    ("Parcelado do cartão", "Cartão de crédito parcelado", D("9.42"), D("194.68"), 25478, 22023),
+    ("Cheque especial", "Cheque especial", D("7.42"), D("136.14"), 25463, 20741),
+    ("Crédito pessoal", "Crédito pessoal não consignado", D("6.54"), D("113.76"), 25464, 20742),
+    ("Consignado privado", "Consignado para trabalhadores do setor privado", D("3.72"), D("54.93"), 25466, 20744),
+    ("Veículos", "Aquisição de veículos", D("1.97"), D("26.32"), 25471, 20749),
+    ("Consignado público", "Consignado para trabalhadores do setor público", D("1.77"), D("23.37"), 25467, 20745),
+    ("Consignado INSS", "Consignado para aposentados e pensionistas do INSS", D("1.76"), D("23.31"), 25468, 20746),
+    ("Imobiliário", "Financiamento imobiliário com taxas de mercado", D("1.10"), D("14.05"), 25497, 20772),
 ]
 assert [t[3] for t in TAXAS] == sorted([t[3] for t in TAXAS], reverse=True)
 MAX_AA, MIN_AA = TAXAS[0][3], TAXAS[-1][3]
 VEZES = int(MAX_AA / MIN_AA)
 assert VEZES == 31
 MIL = D("1000")
-ROT_12 = MIL * (1 + MAX_AA / 100)            # R$ 5.448,90 pela taxa
-IMOB_12 = MIL * (1 + MIN_AA / 100)           # R$ 1.142,40
+ROT_12 = MIL * (1 + MAX_AA / 100)            # R$ 5.459,90 pela taxa
+IMOB_12 = MIL * (1 + MIN_AA / 100)           # R$ 1.140,50
 TETO_ROT = MIL * 2                           # juros e encargos até o valor da dívida
-assert (ROT_12, IMOB_12, TETO_ROT - IMOB_12) == (D("5448.90"), D("1142.40"), D("857.60"))
-# exemplo do slide 6: R$ 1.000 em 12 parcelas iguais à taxa média do crédito pessoal (6,39% ao mês), sem IOF e tarifas
-_i = D("0.0639")
+assert (ROT_12, IMOB_12, TETO_ROT - IMOB_12) == (D("5459.90"), D("1140.50"), D("859.50"))
+# exemplo do slide 6: R$ 1.000 em 12 parcelas iguais à taxa média do crédito pessoal (6,54% ao mês), sem IOF e tarifas
+_i = D("0.0654")
 PARC_PESSOAL = q2(MIL * _i / (1 - (1 + _i) ** -12))
 TOTAL_PESSOAL = PARC_PESSOAL * 12
-assert (PARC_PESSOAL, TOTAL_PESSOAL) == (D("121.84"), D("1462.08"))
+assert (PARC_PESSOAL, TOTAL_PESSOAL) == (D("122.83"), D("1473.96"))
 
 
 def capa_juros(T):
@@ -651,10 +651,10 @@ def capa_juros(T):
         w = float(aa / MAX_AA) * W
         if i == 0:
             barras.append(f"<div style='width:{w:.0f}px;height:{H + 22}px;border-radius:16px;background:{CORAL};display:flex;align-items:center;justify-content:flex-end;"
-                          f"padding-right:24px;color:#fff;font-size:32px;font-weight:700;letter-spacing:-.02em'>444,89% ao ano</div>")
+                          f"padding-right:24px;color:#fff;font-size:32px;font-weight:700;letter-spacing:-.02em'>445,99% ao ano</div>")
         elif i == len(TAXAS) - 1:
             barras.append(f"<div style='display:flex;align-items:center;gap:16px'><div style='width:{w:.0f}px;height:{H}px;border-radius:12px;background:{BRAND}'></div>"
-                          f"<span style='font-size:30px;font-weight:700;color:{BRAND_DEEP}'>14,24%</span></div>")
+                          f"<span style='font-size:30px;font-weight:700;color:{BRAND_DEEP}'>14,05%</span></div>")
         else:
             barras.append(f"<div style='width:{max(w, 24):.0f}px;height:{H}px;border-radius:12px;background:{BRAND_DEEP}'></div>")
     corpo = f"""<div class='eyebrow'>Juros do crédito</div>
@@ -677,7 +677,7 @@ def v_ranking():
   <div style='height:24px'><div style='width:{max(w, 6):.1f}px;height:24px;border-radius:7px;background:{cor}'></div></div>
   <div class='tab' style='text-align:right;font-size:{32 if i in (0, len(TAXAS) - 1) else 28}px;font-weight:700;letter-spacing:-.02em;color:{cor_v}'>{pct(aa, 2)}</div></div>""")
     return f"""<div class='visual' style='margin-top:30px'><div class='card' style='padding:12px 40px 12px'>{''.join(linhas)}</div>
-<div class='nota'>Pessoa física, agosto de 2026. Banco Central, nota de 29/9/2026. Imobiliário: taxas de mercado.</div></div>"""
+<div class='nota'>Pessoa física, outubro de 2026. Banco Central, nota de 27/11/2026. Imobiliário: taxas de mercado.</div></div>"""
 
 
 def v_mes_ano():
@@ -693,7 +693,7 @@ def v_mes_ano():
     <span class='tab' style='font-size:58px;font-weight:700;letter-spacing:-.04em;color:{CORAL_FORTE};white-space:nowrap'>{pct(aa, 2)} <span style='font-size:26px;color:{CORAL_TXT};font-weight:600;letter-spacing:0'>ao ano</span></span></div>
   <div style='font-size:24px;color:{MUTED};margin-top:6px'>e não 12 × {pct(am, 2)} = {pct(am * 12, 2)}</div></div>""")
     return f"""<div class='visual' style='margin-top:36px'><div class='card' style='padding:4px 44px'>{''.join(linhas)}</div>
-<div class='nota'>Taxas médias de agosto de 2026, pessoa física (Banco Central).</div></div>"""
+<div class='nota'>Taxas médias de outubro de 2026, pessoa física (Banco Central).</div></div>"""
 
 
 def v_mil_reais():
@@ -705,12 +705,12 @@ def v_mil_reais():
     resto = float(ROT_12 - TETO_ROT) * esc
     listra = f"repeating-linear-gradient(135deg,{CORAL_CLARO} 0 12px,#F6D9CC 12px 24px)"
     return f"""<div class='visual' style='margin-top:40px'><div class='card' style='padding:34px 40px 30px'>
-  <div style='display:flex;justify-content:space-between;align-items:baseline'><span style='font-size:28px;font-weight:700'>Imobiliário <span style='color:{MUTED};font-weight:500'>· 14,24% ao ano</span></span>
-    <span class='tab' style='font-size:36px;font-weight:700;color:{BRAND_DARK}'>R$ 1.142,40</span></div>
+  <div style='display:flex;justify-content:space-between;align-items:baseline'><span style='font-size:28px;font-weight:700'>Imobiliário <span style='color:{MUTED};font-weight:500'>· 14,05% ao ano</span></span>
+    <span class='tab' style='font-size:36px;font-weight:700;color:{BRAND_DARK}'>R$ 1.140,50</span></div>
   <div style='display:flex;gap:3px;margin-top:12px'><div style='width:{p_mil:.1f}px;height:50px;border-radius:12px 4px 4px 12px;background:{INK}'></div>
     <div style='width:{j_imob:.1f}px;height:50px;border-radius:4px 12px 12px 4px;background:{BRAND}'></div></div>
-  <div style='display:flex;justify-content:space-between;align-items:baseline;margin-top:34px'><span style='font-size:28px;font-weight:700'>Rotativo <span style='color:{MUTED};font-weight:500'>· 444,89% ao ano</span></span>
-    <span class='tab' style='font-size:26px;font-weight:600;color:{MUTED}'>pela taxa, <s>R$ 5.448,90</s></span></div>
+  <div style='display:flex;justify-content:space-between;align-items:baseline;margin-top:34px'><span style='font-size:28px;font-weight:700'>Rotativo <span style='color:{MUTED};font-weight:500'>· 445,99% ao ano</span></span>
+    <span class='tab' style='font-size:26px;font-weight:600;color:{MUTED}'>pela taxa, <s>R$ 5.459,90</s></span></div>
   <div style='position:relative;margin-top:12px;height:50px;display:flex;gap:3px'>
     <div style='width:{p_mil:.1f}px;height:50px;border-radius:12px 4px 4px 12px;background:{INK}'></div>
     <div style='width:{teto - p_mil - 3:.1f}px;height:50px;border-radius:4px;background:{CORAL}'></div>
@@ -725,7 +725,7 @@ def v_mil_reais():
     <span style='display:flex;align-items:center;gap:8px'><i style='width:20px;height:20px;border-radius:5px;background:{listra};display:block'></i>o que o teto corta</span></div>
   <div style='display:flex;justify-content:space-between;align-items:center;margin-top:24px;padding-top:22px;border-top:2px solid {FIO}'>
     <span style='font-size:29px;font-weight:600;line-height:1.3'>Mesmo com o teto,<br><span style='color:{MUTED};font-weight:500'>o rotativo custa a mais</span></span>
-    <span class='big' style='font-size:60px;color:{CORAL_FORTE}'>R$ 857,60</span></div>
+    <span class='big' style='font-size:60px;color:{CORAL_FORTE}'>R$ 859,50</span></div>
 </div>
 <div class='nota'>Conta simples: só juros, sem IOF e tarifas. No contrato, compare o CET, que soma tudo (Res. CMN 4.881/2020).</div></div>"""
 
@@ -739,10 +739,10 @@ def v_tetos():
     <span style='font-size:28px;line-height:1.3;color:{INK}'>{texto}</span></div>{extra}
   <div style='font-size:23px;font-weight:600;color:{MUTED};margin-top:12px'>{rodape}</div></div>"""
     regua = f"""<div style='position:relative;margin-top:22px;height:30px;border-radius:15px;background:{FIO}'>
-    <div style='position:absolute;left:0;top:0;bottom:0;width:{7.43 / 8 * 100:.2f}%;border-radius:15px;background:{CORAL}'></div>
+    <div style='position:absolute;left:0;top:0;bottom:0;width:{7.42 / 8 * 100:.2f}%;border-radius:15px;background:{CORAL}'></div>
     <div style='position:absolute;right:0;top:-8px;height:46px;border-left:4px solid {INK}'></div></div>
   <div style='display:flex;justify-content:space-between;margin-top:10px;font-size:23px;font-weight:700'>
-    <span style='color:{CORAL_TXT}'>média de agosto de 2026: 7,43%</span><span style='color:{INK}'>teto: 8%</span></div>"""
+    <span style='color:{CORAL_TXT}'>média de outubro de 2026: 7,42%</span><span style='color:{INK}'>teto: 8%</span></div>"""
     return f"""<div class='visual' style='margin-top:34px;display:flex;flex-direction:column;gap:18px'>
   {cartao(I_CARTAO, 'Rotativo e parcelamento da fatura', 'R$ 1.000', 'de dívida viram,<br>no máximo, R$ 2.000.', 'Juros e encargos, somados, até o valor da dívida · desde 3/1/2024 · Lei 14.690/2023, art. 28')}
   {cartao(I_BANCO, 'Cheque especial', '8%', 'ao mês,<br>no máximo.', 'Desde 6/1/2020 · Res. CMN 4.765/2019, art. 3º', regua)}
@@ -754,7 +754,7 @@ def post_juros():
     s = [capa_juros(T)]
 
     s.append(slide("light", EXTRA_D + topo(
-        "Taxa média ao ano · agosto de 2026", f"A mais cara é {VEZES} vezes a mais barata.", cls="h3") + v_ranking(), 2, T))
+        "Taxa média ao ano · outubro de 2026", f"A mais cara é {VEZES} vezes a mais barata.", cls="h3") + v_ranking(), 2, T))
 
     s.append(slide("light", EXTRA_D + topo(
         "Ao mês e ao ano", "Ao mês parece pouco. No ano, não.",
@@ -774,9 +774,9 @@ def post_juros():
   <div class='h3' style='font-size:52px'>Lance o total. As parcelas aparecem mês a mês.</div>
   <div class='p' style='font-size:28px;margin-top:20px'>Em “Dívidas e empréstimos”, com Recorrência “Parcelada”, cada parcela fica em Pendentes no mês dela.</div>
   <div style='margin-top:26px;padding:20px 22px;border-radius:22px;background:{SOFT};font-size:24px;line-height:1.38;color:{BRAND_DEEP}'>
-    <b>Exemplo:</b> R$ 1.000 no crédito pessoal, à taxa média (6,39% ao mês), em 12 parcelas: 12 × {brl(PARC_PESSOAL)} = <b>{brl(TOTAL_PESSOAL)}</b>.</div>
+    <b>Exemplo:</b> R$ 1.000 no crédito pessoal, à taxa média (6,54% ao mês), em 12 parcelas: 12 × {brl(PARC_PESSOAL)} = <b>{brl(TOTAL_PESSOAL)}</b>.</div>
 </div>"""
-    dir_ = f"<div style='flex:none;width:500px'>{recorte(form, 1015, 2765, largura=500)}<div class='nota' style='text-align:center;font-size:21px'>Tela real do timtimcash, com dados de exemplo.</div></div>"
+    dir_ = f"<div style='flex:none;width:500px'>{recorte(form, 2460, 4290, largura=500)}<div class='nota' style='text-align:center;font-size:21px'>Tela real do timtimcash, com dados de exemplo.</div></div>"
     s.append(slide("light", EXTRA_D + f"<div style='display:flex;gap:36px;align-items:center'>{esq}{dir_}</div>", 6, T))
 
     s.append(fechamento_verde("Antes de assinar, faça a conta inteira.",
