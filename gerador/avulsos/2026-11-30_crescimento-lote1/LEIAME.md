@@ -45,3 +45,12 @@ O campo de compartilhar o Trial Reel sozinho quando ele vai bem (`shareTrialAuto
 - Metricool em 01/12: os 17 carrosséis com convite foram atualizados e conferidos. Os 18 Reels com convite ainda estão com a legenda antiga no Metricool: sobem junto com o gancho e a trilha, depois do resultado dos Trial Reels de dezembro (04/12).
 - As datas citadas dentro dos posts de janeiro e fevereiro (por exemplo, "Domingo, 10/01, vem o passo 2") foram conferidas: nenhum post desses meses mudou de dia.
 
+## Som nos 20 Reels de janeiro e fevereiro (02/12/2026)
+Pedido do dono em 02/12/2026: melhorar o que desse nos posts programados, com carta branca.
+- `reels_janfev_som.py`: os 20 Reels eram mudos (faixa de áudio em silêncio) e ganharam trilha original. A imagem não muda: só o áudio é trocado. Estes Reels já abrem com a pergunta grande no primeiro quadro, então não levam cartão de gancho.
+- A trilha acompanha cada vídeo: as trocas de cena são achadas no próprio vídeo e ganham um sopro antes e um sino depois; o fechamento verde vem do `FIM` do roteiro. Cada Reel tem tom e andamento próprios, para os 20 não soarem iguais; o brinde do fim é o mesmo em todos. Volume em -14 LUFS.
+- Quem refizer um vídeo (IPVA de 13/01, PTAX de 12/02) roda de novo `python3 reels_janfev_som.py 01-13` depois de pôr o vídeo novo em `posts/<pasta>/reel.mp4`.
+- O texto alternativo dos 20 passa a dizer "com trilha instrumental" (`janfev_v2.alt_com_trilha`).
+- Carrossel de 01/02: a capa trocou "Fevereiro do seu dinheiro." por "4 datas de fevereiro que mexem no seu dinheiro.", como a de 02/12.
+- No Metricool, os 20 Reels subiram com o vídeo novo, a legenda com o convite e o texto alternativo novo.
+

@@ -207,7 +207,7 @@ def capa_fevereiro(T):
   </div>
 </div>"""
     corpo = f"""<div class='eyebrow'>Calendário</div>
-<div class='h1' style='font-size:100px'>Fevereiro do seu dinheiro.</div>{cal}"""
+<div class='h1' style='font-size:76px'>4 datas de fevereiro que mexem no seu dinheiro.</div>{cal}"""
     return capa("papel", EXTRA_F + corpo, 1, T)
 
 

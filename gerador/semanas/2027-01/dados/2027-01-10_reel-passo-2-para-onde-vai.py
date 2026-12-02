@@ -74,3 +74,11 @@ POST = {
         "telas/caixas.json · posições medidas na captura e o texto de cada tela, usados nos anéis, no toque e nos assert do roteiro",
     ],
 }
+
+
+# ---- Revisão de 02/12/2026: o Reel ganhou trilha original, e o texto alternativo passa a dizer isso (janfev_v2.py).
+import os as _os, sys as _sys
+_sys.path.insert(0, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "..", "..", "avulsos",
+                                  "2026-11-30_crescimento-lote1"))
+from janfev_v2 import aplicar as _aplicar  # noqa: E402
+POST = _aplicar(POST["pasta"], POST)

@@ -71,10 +71,23 @@ def nova_legenda(pasta, leg):
     return leg
 
 
+def alt_com_trilha(alt):
+    """Desde 02/12/2026 os 20 Reels têm trilha original (reels_janfev_som.py): o texto alternativo diz isso."""
+    import re
+    if "com trilha" in alt:
+        return alt
+    novo, n = re.subn(r"^Reel de (\d+) segundos\.", r"Reel de \1 segundos, com trilha instrumental.", alt, count=1)
+    assert n == 1, alt[:60]
+    assert len(novo) <= 1000, len(novo)
+    return novo
+
+
 def aplicar(pasta, post):
-    """Chamada no fim de cada arquivo de dados de janeiro e fevereiro: aplica as mudanças de 01/12/2026 sobre o POST."""
+    """Chamada no fim de cada arquivo de dados de janeiro e fevereiro: aplica as mudanças de 01 e 02/12/2026 sobre o POST."""
     if pasta in LEGENDAS:
         post["legenda"] = nova_legenda(pasta, post["legenda"])
+    if "_reel-" in pasta:
+        post["alt"] = [alt_com_trilha(post["alt"][0])]
     return post
 
 
