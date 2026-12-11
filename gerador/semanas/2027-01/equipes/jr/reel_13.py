@@ -3,7 +3,10 @@
 
 A REGRA E A SELIC FICAM NUM LUGAR SÓ (REGRA e SELIC, logo abaixo). Quando sair o decreto do IPVA 2027 ou um dado mais novo da
 Selic, troque só ali (e refaça a conta, que tem assert), e o vídeo, a capa e as notas mudam juntos.
-Fatos (FATOS.md, conferidos em 20/10/2026):
+Atualizado em 11/12/2026: IPVA 2027 de SP pelo Decreto estadual 70.960, de 06/11/2026 (calendário da Secretaria da Fazenda de
+09/11/2026: à vista em janeiro com 3% de desconto, à vista em fevereiro sem desconto, ou até 5 parcelas de janeiro a maio), e a Selic
+mantida em 13,75% ao ano pelo Copom em 09/12/2026 (decisão unânime). O número ao mês continua o de setembro de 2026 (1,08%).
+Fatos originais (FATOS.md, conferidos em 20/10/2026):
 - Decreto estadual 70.087, de 12/11/2025 (IPVA 2026 de São Paulo): veículo usado pago à vista em janeiro com 3% de desconto
   (art. 1º); ou em 5 parcelas mensais, de janeiro a maio, sem desconto, para débito de 10 UFESPs ou mais (art. 3º). O decreto do
   IPVA 2027 ainda não tinha saído em 20/10/2026 (os de 2024, 2025 e 2026 saíram entre novembro e dezembro, todos com 3%).
@@ -33,11 +36,11 @@ SAIDA = C.saida(PASTA)
 CX = C.caixas(PASTA)
 
 # ---------------------------------------------------------------- A REGRA E A SELIC (trocar aqui)
-REGRA = {"ano": 2026, "estado": "São Paulo", "sigla": "SP", "decreto": "Decreto 70.087/2025", "desconto": D("0.03"),
-         "parcelas": 5, "meses": "de janeiro a maio", "fonte": "Decreto estadual 70.087/2025 (SP)"}
+REGRA = {"ano": 2027, "estado": "São Paulo", "sigla": "SP", "decreto": "Decreto 70.960/2026", "desconto": D("0.03"),
+         "parcelas": 5, "meses": "de janeiro a maio", "fonte": "Decreto estadual 70.960/2026 (SP)"}
 # Nota do revisor (FATOS.md, 20/10/2026): a Selic com a data da decisão do Copom; a comparação ao mês é aproximada (Selic acumulada no mês).
-SELIC = {"meta": "13,75% ao ano", "copom": "16/09/2026", "mes": "setembro de 2026", "valor": D("1.08"),
-         "fonte": "Banco Central: decisão do Copom de 16/09/2026 e Selic acumulada no mês (série 4390)"}
+SELIC = {"meta": "13,75% ao ano", "copom": "09/12/2026", "mes": "setembro de 2026", "valor": D("1.08"),
+         "fonte": "Banco Central: decisão do Copom de 09/12/2026 e Selic acumulada no mês (série 4390)"}
 
 # ---------------------------------------------------------------- a conta
 def q2(x):
@@ -191,7 +194,7 @@ CORPO = f"""
   <div class="tit" id="t6">Regra de {REGRA["sigla"]} em {REGRA["ano"]}: confira a sua.</div>
   <div id="regra"><div class="ic">{ICO_DOC}</div>
     <div class="tx"><b>{REGRA["decreto"]}</b>: {int(REGRA["desconto"] * 100)}% à vista em janeiro ou até {REGRA["parcelas"]} parcelas, {REGRA["meses"]}.
-    Confira a regra de {REGRA["ano"] + 1} e a do seu estado.</div></div>
+    Confira a regra do seu estado.</div></div>
 </div>
 
 <div class="cena papel" id="h">
