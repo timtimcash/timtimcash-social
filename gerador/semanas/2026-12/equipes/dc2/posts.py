@@ -113,27 +113,27 @@ def leg(cor, txt, borda=None, tam=26):
 
 
 # ================================================================ 16/12 · Sua inflação não é a do IPCA
-# IBGE, IPCA de setembro de 2026 (divulgado em 09/10/2026): peso mensal de cada grupo (SIDRA, quadro do IPCA Brasil,
-# https://sidra.ibge.gov.br/home/ipca/brasil) e variação acumulada em 12 meses (Indicadores IBGE, IPCA setembro de 2026,
-# tabela "Variações acumuladas em 12 meses por grupos e itens", p. 15).
+# IBGE, IPCA de novembro de 2026 (divulgado em 11/12/2026; refeito em 12/12/2026, antes era setembro): peso mensal de cada
+# grupo (SIDRA, quadro do IPCA Brasil, https://sidra.ibge.gov.br/home/ipca/brasil) e variação acumulada em 12 meses
+# (Indicadores IBGE, IPCA novembro de 2026, https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_2026_nov.pdf).
 IPCA = {   # grupo: (peso mensal em %, variação em 12 meses em %)
-    "Alimentação e bebidas": (D("21.5090"), D("4.66")),
-    "Habitação": (D("15.2611"), D("4.22")),
-    "Artigos de residência": (D("3.4843"), D("2.08")),
-    "Vestuário": (D("4.6171"), D("3.34")),
-    "Transportes": (D("20.1607"), D("3.94")),
-    "Saúde e cuidados pessoais": (D("13.8408"), D("5.75")),
-    "Despesas pessoais": (D("10.4075"), D("5.90")),
-    "Educação": (D("6.2085"), D("5.95")),
-    "Comunicação": (D("4.5111"), D("2.79")),
+    "Alimentação e bebidas": (D("21.7017"), D("7.54")),
+    "Habitação": (D("15.3857"), D("3.79")),
+    "Artigos de residência": (D("3.4754"), D("3.29")),
+    "Vestuário": (D("4.6231"), D("2.62")),
+    "Transportes": (D("20.0293"), D("2.60")),
+    "Saúde e cuidados pessoais": (D("13.7292"), D("5.14")),
+    "Despesas pessoais": (D("10.3714"), D("5.65")),
+    "Educação": (D("6.1557"), D("5.95")),
+    "Comunicação": (D("4.5285"), D("4.44")),
 }
-IPCA_12M = D("4.58")
+IPCA_12M = D("4.82")
 IPCA_SET = D("0.82")
 assert abs(sum(p for p, _ in IPCA.values()) - 100) < D("0.001")
 PESO = {k: q1(p) for k, (p, _) in IPCA.items()}
 assert sum(PESO.values()) == D("100.0")
 assert [PESO[k] for k in ("Alimentação e bebidas", "Transportes", "Habitação", "Saúde e cuidados pessoais", "Educação")] == \
-    [D("21.5"), D("20.2"), D("15.3"), D("13.8"), D("6.2")]
+    [D("21.7"), D("20.0"), D("15.4"), D("13.7"), D("6.2")]
 
 # a conta do exemplo: despesas de novembro de 2026 (Relatórios > Despesas por categoria, relógio em 16/12/2026)
 NOV = {"Casa": D("2501.80"), "Mercado": D("1844.90"), "Educação": D("1450.00"), "Transporte": D("1210.00"),
@@ -231,7 +231,7 @@ def post_inflacao():
     ordem = sorted(PESO, key=lambda k: -PESO[k])
     linhas = []
     for i, k in enumerate(ordem):
-        w = float(PESO[k]) / 21.5 * 230
+        w = float(PESO[k]) / float(max(PESO.values())) * 230
         linhas.append(f"""<div style='display:flex;align-items:center;gap:18px;height:50px;{'' if i == len(ordem) - 1 else f'border-bottom:2px dashed {FIO};'}'>
   <span style='flex:1;font-size:29px;font-weight:600;letter-spacing:-.015em;color:{INK}'>{CURTO[k]}</span>
   <span style='width:230px;display:flex;justify-content:flex-end'><i style='display:block;width:{w:.1f}px;height:14px;border-radius:7px;background:{CINZA_ESCURO if k != "Educação" else CORAL}'></i></span>
@@ -242,7 +242,7 @@ def post_inflacao():
   <div style='background:#fff;border-radius:22px 22px 0 0;padding:30px 44px 8px'>
     <div style='display:flex;justify-content:space-between;align-items:baseline;padding-bottom:18px;border-bottom:3px solid {INK}'>
       <span style='font-size:28px;font-weight:700;letter-spacing:.14em;color:{INK}'>CESTA DO IPCA</span>
-      <span style='font-size:25px;font-weight:600;color:{MUTED}'>peso de cada grupo · set/26</span></div>
+      <span style='font-size:25px;font-weight:600;color:{MUTED}'>peso de cada grupo · nov/26</span></div>
     {''.join(linhas)}
     <div style='display:flex;justify-content:space-between;align-items:baseline;padding:14px 0 10px;border-top:3px solid {INK}'>
       <span style='font-size:28px;font-weight:700;letter-spacing:.14em'>TOTAL</span><span class='big' style='font-size:34px'>100%</span></div>
@@ -256,9 +256,9 @@ def post_inflacao():
 
     # 3 · em 12 meses, cada grupo subiu de um jeito (pontos sobre uma régua, com a linha do índice)
     ordem = sorted(IPCA, key=lambda k: -IPCA[k][1])
-    assert ordem[0] == "Educação" and ordem[-1] == "Artigos de residência"
-    W, x0, x1 = 896, 292, 736          # régua de 1,5% a 6,5%; os valores ficam numa coluna à direita
-    vmin, vmax = 1.5, 6.5
+    assert ordem[0] == "Alimentação e bebidas" and ordem[-1] == "Transportes"
+    W, x0, x1 = 896, 292, 736          # régua de 2% a 8%; os valores ficam numa coluna à direita
+    vmin, vmax = 2.0, 8.0
     X = lambda v: x0 + (float(v) - vmin) / (vmax - vmin) * (x1 - x0)
     rows = []
     alt = 61
@@ -282,13 +282,13 @@ def post_inflacao():
     xi = X(IPCA_12M)
     linha_ipca = (f"<div style='position:absolute;left:{xi:.1f}px;top:-30px;height:{H + 30}px;border-left:3px dashed {INK}'></div>"
                   f"<div style='position:absolute;left:{xi:.1f}px;top:-74px;transform:translateX(-50%);background:{INK};color:#fff;font-size:24px;"
-                  f"font-weight:700;padding:6px 16px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums'>IPCA 4,58%</div>")
+                  f"font-weight:700;padding:6px 16px;border-radius:999px;white-space:nowrap;font-variant-numeric:tabular-nums'>IPCA 4,82%</div>")
     grafico = f"<div style='position:relative;width:{W}px;height:{H}px;margin-top:92px'>{linha_ipca}{''.join(rows)}</div>"
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Em 12 meses</div>
 <div class='h2'>Cada grupo subiu de um jeito.</div>
 <div class='visual' style='margin-top:40px'>{grafico}
-{nota('Variação acumulada em 12 meses até setembro de 2026. Fonte: IBGE.', extra='margin-top:26px')}</div>""", 3, T))
+{nota('Variação acumulada em 12 meses até novembro de 2026. Fonte: IBGE.', extra='margin-top:26px')}</div>""", 3, T))
 
     # 4 · a sua cesta tem outros pesos (barras em par: IPCA e o exemplo)
     grupos = ["Alimentação e bebidas", "Habitação", "Educação", "Transportes", "Saúde e cuidados pessoais"]
@@ -309,7 +309,7 @@ def post_inflacao():
 <div class='eyebrow'>No exemplo</div>
 <div class='h2'>A sua cesta tem outros pesos.</div>
 <div class='visual' style='margin-top:40px'><div class='card' style='padding:26px 44px 22px'>
-  <div style='display:flex;gap:34px;padding-bottom:14px'>{leg(CINZA_ESCURO, 'IPCA, setembro de 2026')}{leg(CORAL, 'exemplo, novembro de 2026')}</div>
+  <div style='display:flex;gap:34px;padding-bottom:14px'>{leg(CINZA_ESCURO, 'IPCA, novembro de 2026')}{leg(CORAL, 'exemplo, novembro de 2026')}</div>
   {''.join(par(k) for k in grupos)}
 </div>{nota('Em % do gasto. No exemplo (novembro de 2026), Alimentação soma mercado e bares e restaurantes; Habitação, aluguel e luz.')}</div>""", 4, T))
 
@@ -328,7 +328,7 @@ def post_inflacao():
       <div style='font-size:23px;font-weight:700;color:{CORAL_TXT};margin-top:4px'>o peso</div></div>
   </div>
   <div class='fio' style='margin:28px 0 22px'></div>
-  <div style='font-size:31px;line-height:1.38;color:{INK}'>Em 12 meses, Educação subiu <b>5,95%</b>, mais que o índice (4,58%). Nessa casa, a alta da escola pesa duas vezes e meia o que pesa no IPCA.</div>
+  <div style='font-size:31px;line-height:1.38;color:{INK}'>Em 12 meses, Educação subiu <b>5,95%</b>, mais que o índice (4,82%). Nessa casa, a alta da escola pesa duas vezes e meia o que pesa no IPCA.</div>
 </div>{citacao}</div>"""
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Leia assim</div>
