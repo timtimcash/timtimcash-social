@@ -3,7 +3,12 @@
 Pedido do dono em 14/12/2026, 15h30, com o build 2026-12-14.4: atualizar os posts que precisam e destacar na programação as duas
 funcionalidades novas, a importação da fatura do cartão em PDF e a Inflação pessoal.
 
-## O que entrou na programação
+## 14/12/2026, 16h12: publicado na hora
+O dono aprovou e pediu a fatura em PDF publicada logo. O vídeo saiu como Reel da grade em 14/12, 16h25, com capa tinta
+(`SO_CAPA=tinta python3 fatura_pdf.py`; `posts/2026-12-14_reel-fatura-em-pdf/`), no lugar do Story de 17/12. Pela regra das capas,
+16/12 passou a verde suave e o Reel de 20/12 a tinta. O Reel de 07/01 voltou a ser "Lance em 5 segundos".
+
+## O que entrou na programação (antes da publicação na hora)
 - 16/12/2026 · carrossel "Sua inflação não é a do IPCA" refeito com a Inflação pessoal (slides 1 e 4 com a cesta de 12 meses do
   exemplo; 5 e 6 com telas reais novas; fechamento na Inflação pessoal, do Premium). Gerador: `gerador/semanas/2026-12/equipes/dc2/posts.py`.
 - 17/12/2026 · Story "Fatura do cartão em PDF" (22 s, com trilha), no lugar do Story "Dólar e euro". Vídeo: `posts/2026-12-17_story-fatura-em-pdf/story.mp4`.
