@@ -355,24 +355,26 @@ def post_20():
 <div class='p' style='margin-top:16px;font-size:34px'>Sem passado, o site mostra só o mês: cada número vem com o selo 1º mês.</div>
 <div class='visual' style='margin-top:36px'>{cA}<div style='height:22px'></div>{cB}{NOTA_TELA}</div>""", 2, T))
 
-    # 3 · dois caminhos no Importar
-    seg = corte(P20, "celular-importar-planilha.png", _c20["imp_planilha"]["seg"], 860, pad=(6, 6, 6, 6), raio=40)
-    def caminho(ip, titulo, sub, linhas):
-        lis = "".join(f"<div style='display:flex;gap:12px;align-items:flex-start;margin-top:18px'>{svg_icone(I_CHECK, 32, BRAND_DARK, 2.6)}"
-                      f"<span style='font-size:29px;line-height:1.3;color:{INK}'>{t}</span></div>" for t in linhas)
-        return f"""<div class='card' style='flex:1;padding:30px 30px 34px'>
+    # 3 · três caminhos no Importar (refeito em 14/12/2026 com a janela do build 2026-12-14.4: entrou a aba Fatura, com o PDF)
+    _ab = _c20["imp_tres_abas"]
+    assert _ab["abas"] == ["Planilha", "Extrato", "Fatura"] and _ab["sub"][4] == "O formato do arquivo (.xlsx, .csv, .ofx ou .pdf) é detectado automaticamente"
+    seg = corte(P20, "celular-importar-tres-abas.png", _ab["seg"], 860, pad=(6, 6, 6, 6), raio=40)
+    def caminho(ip, titulo, sub, txt, novo=False):
+        selo = (f"<span style='margin-left:14px;padding:4px 14px;border-radius:999px;background:{BRAND};color:#fff;font-size:21px;font-weight:700;"
+                f"letter-spacing:.08em;vertical-align:4px'>NOVO</span>") if novo else ""
+        return f"""<div class='card' style='padding:24px 30px;display:flex;gap:26px;align-items:center'>
   {azulejo(ip, 76, 38)}
-  <div style='font-size:34px;font-weight:700;letter-spacing:-.025em;line-height:1.1;margin-top:18px'>{titulo}</div>
-  <div style='font-size:25px;font-weight:600;color:{MUTED};margin-top:6px'>{sub}</div>
-  <div class='fio' style='margin-top:20px'></div>{lis}</div>"""
+  <div><div style='font-size:33px;font-weight:700;letter-spacing:-.025em;line-height:1.1'>{titulo}<span style='font-size:25px;font-weight:600;color:{MUTED};letter-spacing:0'> · {sub}</span>{selo}</div>
+    <div style='font-size:27px;line-height:1.3;color:{INK};margin-top:8px'>{txt}</div></div></div>"""
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>No menu, Importar</div>
-<div class='h3'>Extrato do banco ou planilha.</div>
-<div class='visual' style='margin-top:40px'>{seg}
-  <div style='display:flex;gap:22px;margin-top:26px'>
-    {caminho(I_BANCO, 'Extrato do banco', 'arquivo .ofx', ['Você escolhe a conta de destino.', 'As categorias chegam sugeridas.', 'O que já entrou vem desmarcado.'])}
-    {caminho(I_PLANILHA, 'Sua planilha', '.xlsx ou .csv', ['6 colunas, em qualquer ordem.', 'Há um modelo pronto em Excel.', 'Conta nova vem marcada como Nova.'])}
-  </div>{nota_tela('margin-top:20px')}</div>""", 3, T))
+<div class='h3'>Extrato, fatura ou planilha.</div>
+<div class='visual' style='margin-top:34px'>{seg}
+  <div style='display:flex;flex-direction:column;gap:16px;margin-top:22px'>
+    {caminho(I_BANCO, 'Extrato do banco', '.ofx', 'Você escolhe a conta. As categorias chegam sugeridas.')}
+    {caminho(I_CARTAO, 'Fatura do cartão', 'PDF', 'De qualquer banco. A soma confere com a fatura.', novo=True)}
+    {caminho(I_PLANILHA, 'Sua planilha', '.xlsx ou .csv', '6 colunas, em qualquer ordem, com modelo em Excel.')}
+  </div>{nota_tela('margin-top:18px')}</div>""", 3, T))
 
     # 4 · a revisão
     rv = _c20["revisar"]

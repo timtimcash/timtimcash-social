@@ -2,6 +2,23 @@
 
 Ficha tirada do código do site, versão `2026-10-19.5` (19/10/2026), conferida em 20/10/2026. Vale para esse build, que substitui o `2026-10-16.1` (os posts de novembro e dezembro de 2026 usam telas do `2026-10-16.1`). Serve para os posts: cite só o que está aqui e use os nomes exatos das telas e dos botões, que aparecem entre aspas. O código do site não fica neste repositório. Quando o site mudar, o dono envia a versão nova e esta ficha é refeita.
 
+## O que mudou até o build 2026-12-14.4 (conferido no código em 14/12/2026)
+
+- Importar fatura do cartão (13/12/2026): a janela "Importar transações" tem três abas, "Planilha", "Extrato" e "Fatura" (no computador, "Planilha · .xlsx / .csv", "Extrato bancário · .ofx" e "Fatura do cartão · .pdf"); o subtítulo diz "O formato do arquivo (.xlsx, .csv, .ofx ou .pdf) é detectado automaticamente". A fatura entra pelo "PDF da fatura, de qualquer banco", pelo .csv da fatura do Nubank, pelo .ofx da fatura ou por uma planilha com data, descrição e valor.
+  - A pessoa escolhe o destino: a fatura de um cartão (cada compra na fatura da sua data) ou "Numa conta, sem cartão" (lançamentos comuns).
+  - "O pagamento da fatura fica de fora, para não contar duas vezes"; estorno entra como crédito no cartão; o que já foi importado vem desmarcado.
+  - "O PDF é lido aqui, no seu aparelho: o arquivo não é enviado. Se tiver senha, ela é pedida na hora e não é guardada."
+  - Na revisão, o aviso diz quantos lançamentos foram lidos do PDF e se a soma "confere com o total impresso na fatura"; cada compra vem com a categoria sugerida pelo nome do estabelecimento (selo "sugerida"); parcela aparece no nome ("HOTEL PRAIA AZUL (2/3)").
+  - Na revisão, dá para marcar todas as linhas como pagas ou todas como pendentes (14/12/2026).
+  - O botão "Importar fatura do cartão" também existe dentro do cartão e na busca.
+  - Plano: importar é do Grátis, uma importação por mês; sem limite no Premium.
+- Inflação pessoal (13/12/2026), tela própria no bloco Premium do menu: "quanto os preços subiram para você, pelo que você compra, ao lado da inflação oficial (IPCA)".
+  - Os gastos de consumo pagos do período entram nos 9 grupos do IPCA (Alimentação e bebidas, Habitação, Artigos de residência, Vestuário, Transportes, Saúde e cuidados pessoais, Despesas pessoais, Educação, Comunicação); a alta de cada grupo vem do IBGE (séries do Banco Central, SGS 433 e 1635 a 1643), com o peso do grupo nos gastos da pessoa. Investimentos, dívidas, impostos e doações ficam de fora ("Ficaram de fora: ... Não são consumo"). Categoria sem grupo próprio vai para "Outros gastos", que acompanha o IPCA cheio. "Ajustar grupos" muda o grupo de uma categoria.
+  - Período próprio: "12 meses", "No ano", "5 anos", "Tudo" e "Escolher meses…"; "Comparar com": "Sem comparação", "Período anterior", "Escolher início…". O período e o filtro de contas do topo não valem nesta tela.
+  - Números: "Sua inflação", "Acima (ou Abaixo) da inflação oficial" em pontos, "Inflação oficial (IPCA)"; "Como a conta é feita", em três passos com os números da pessoa; "Mês a mês" (gráfico acumulado); "De onde vem a sua inflação" (peso × alta, grupo a grupo); "No seu bolso" ("A mesma cesta custa", "Reajuste que empata", "R$ 100 do começo do período"); campo para testar um reajuste.
+  - "É uma estimativa": a alta de cada grupo pode diferir em centésimos da divulgada pelo IBGE, por arredondamento. Nos posts: "Inflação pessoal" e "timtimcash Premium".
+- A página inicial apresenta a Fatura em PDF e a Inflação pessoal no guia das telas (13/12/2026).
+
 ## O que mudou desde o build 2026-10-16.1
 
 - Visão geral no computador: embaixo do "Patrimônio", a variação vem em duas linhas, "↑ 3,5% no patrimônio" e "em relação a agosto" (era "↑ 3,5% desde 31/ago"); no Ano, "em relação a 2025". Com filtro de conta, e em Transações, "no saldo". Embaixo de "Receitas", "Despesas" e "Resultado", uma linha diz de onde vem a média: "Média por mês de Set/25 a Ago/26 · meses fechados".
@@ -28,7 +45,7 @@ Ficha tirada do código do site, versão `2026-10-19.5` (19/10/2026), conferida 
 ## Regras para os posts
 
 - O timtimcash é um site, usado no navegador do computador ou do celular. Nunca chamar de app nem falar em baixar ou em loja. Pode dizer que dá para adicionar o site à tela inicial do celular (a própria página do site diz isso).
-- Planos (desde 19/11/2026, com o lançamento do Premium): o que é do Grátis vai como "No plano Grátis"; o que é do Premium vai como "timtimcash Premium". Desde 20/11/2026 (build 2026-11-20.1), são do Premium: Relatórios (com o Diagnóstico), Comparar, Resultado (DRE), Simulação futura, Remessas ao exterior, mais de 3 limites de despesa ou 3 metas de receita, importar mais de uma planilha por mês e o aviso por e-mail dos vencimentos. No Grátis ficam Visão geral, Transações, Pendentes, Fluxo e Orçamentos (3 limites e 3 metas). De 19 a 20/11/2026, o Grátis tinha os Relatórios dos últimos 12 meses e o Diagnóstico de Relatórios. No menu, as telas do Premium ficam num bloco "Premium", com a coroa. Nunca "gratuito para sempre". Até 18/11/2026, a regra era "Gratuito para o controle financeiro", e os posts publicados até 19/11 ficam como estão.
+- Planos (desde 19/11/2026, com o lançamento do Premium): o que é do Grátis vai como "No plano Grátis"; o que é do Premium vai como "timtimcash Premium". Desde 20/11/2026 (build 2026-11-20.1), são do Premium: Relatórios (com o Diagnóstico), Comparar, Resultado (DRE), Simulação futura, Inflação pessoal (desde 13/12/2026), Remessas ao exterior, mais de 3 limites de despesa ou 3 metas de receita, importar mais de uma planilha por mês e o aviso por e-mail dos vencimentos. No Grátis ficam Visão geral, Transações, Pendentes, Fluxo e Orçamentos (3 limites e 3 metas). De 19 a 20/11/2026, o Grátis tinha os Relatórios dos últimos 12 meses e o Diagnóstico de Relatórios. No menu, as telas do Premium ficam num bloco "Premium", com a coroa. Nunca "gratuito para sempre". Até 18/11/2026, a regra era "Gratuito para o controle financeiro", e os posts publicados até 19/11 ficam como estão.
 - Não usar, mesmo que apareça na página do site: "o mais completo do Brasil", "o melhor", "funciona offline", "iOS e Android", "conta conjunta", "criptografia de ponta a ponta", "cole o extrato", "orçamento anual", "alerta em 70% e 100%". Na página de 16/10 ainda aparecem "Funciona offline após primeiro acesso" e "iOS, Android" (nos dados para buscadores) e "Orçamentos com alerta", com "aviso em 70% e 100%"; os outros saíram.
 - Sobre 70% e 100%: o que existe são cartões nos Insights da Visão geral ("N orçamentos acima de 70%" e "N orçamentos estourados"). Não é notificação, e a cor da barra em "Orçamentos" segue outra regra (ver Orçamentos).
 - Nomes da tela: receitas menos despesas do período é "Resultado" (não "Saldo" nem "Sobra do mês"), e a taxa de poupança aparece como "Receita guardada". O post pode explicar a taxa de poupança, mas na tela o nome é esse.
@@ -128,7 +145,7 @@ Busca global (Cmd+K no computador): encontra telas, ações, contas, categorias 
 
 ## Importar
 
-- Botão "Importar" ("Importar transações"): planilha (.xlsx, .xls ou .csv) ou extrato do banco (.ofx). O formato é detectado sozinho.
+- Botão "Importar" ("Importar transações"): planilha (.xlsx, .xls ou .csv), extrato do banco (.ofx) ou fatura do cartão (.pdf, .ofx ou .csv do Nubank; desde 13/12/2026, ver no alto). O formato é detectado sozinho.
 - Planilha:
   - 6 colunas, em qualquer ordem: data, categoria, descrição, conta ou carteira, valor e pago.
   - Valor positivo é receita; negativo é despesa.
@@ -144,7 +161,7 @@ Busca global (Cmd+K no computador): encontra telas, ações, contas, categorias 
   - Botão final "Importar N linhas".
 - Regras: ao categorizar uma linha, o site pergunta "Automatizar esta categoria?" ("Aplicar e lembrar" ou "Só esta linha"). As regras ficam em "Regras de importação" e nunca mudam o que a pessoa escolheu à mão.
 - Depois de um .ofx, se o saldo não bater com o do banco, aparece "O saldo não bate com o banco", com a opção de ajustar.
-- A importação é só por arquivo. Não dá para colar o extrato nem importar PDF.
+- A importação é só por arquivo. Não dá para colar o extrato. Desde 13/12/2026, a fatura do cartão entra em PDF (o extrato da conta, não).
 
 ## Orçamentos
 
@@ -288,9 +305,9 @@ Uma página com painéis e uma faixa de atalhos no topo ("Diagnóstico", "O que 
 
 - Conexão com banco ou Open Finance (a ausência é o diferencial).
 - Aplicativo em loja; login com Google, Apple ou Facebook.
-- Notificações, e-mails ou lembretes de vencimento.
+- Notificações no celular (o aviso por e-mail dos vencimentos existe desde 24/10/2026 e é do Premium).
 - Anexos, fotos de recibo, observações ou etiquetas nos lançamentos.
-- Colar extrato ou importar PDF.
+- Colar extrato; extrato da conta corrente em PDF (só a fatura do cartão entra em PDF, desde 13/12/2026).
 - Orçamento anual.
 - Uso compartilhado por casal ou família.
 - Outra moeda principal (tudo é em reais, fora das remessas).

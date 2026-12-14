@@ -1955,6 +1955,27 @@
    ],
    "texto": "Saldo ajustado. Igual ao extrato\nVisão geral\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n114.505\n,16\nalta de\n0,8% em relação a dez/26\n4 contas somadas\nOut/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nGuardou 9,5% da receita\n90,5%\nReceitas R$ 9.960,00\nDespesas R$ 9.018,50\nResultado do período\nR$ 941,50\nReceitas\nR$ 9.960\nqueda de\n20,6%\nDespesas\nR$ 9.018\nqueda de\n3,5%\nResultado\nR$ 941\nqueda de\n70,5%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\nR$ 12.537,79\nDespesas\nR$ 9.347,77\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 12.537,79\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 20,6% (este mês vs média)\nDespesa média\nR$ 9.347,77\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 3,5% (este mês vs média)\nSaldo acumulado\nR$ 114.505,16\n+R$ 10.511,56\nFev/26\nJan/27\nReserva financeira\n12,2\nmeses\nR$ 114.505,16 ÷ R$ 9.347,77/mês (despesa média)\nmédia de 3 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nPeríodo global\nDespesas\nR$ 9.018,50\n9 categorias\nTop saídas\nMaiores despesas do período\nEducação\nR$ 2.676,00 30%\nCasa\nR$ 2.300,00 26%\nImpostos e Taxas\nR$ 1.236,00 14%\nMercado\nR$ 1.229,70 14%\nTransporte\nR$ 891,00 10%\nBares e restaurantes\nR$ 410,80 5%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.505,16\nPOSITIVAS\nR$ 114.505,16\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.505,16\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Con",
    "scrollY": 0
+  },
+  "imp_tres_abas": {
+   "seg": [
+    17,
+    297,
+    373,
+    337
+   ],
+   "abas": [
+    "Planilha",
+    "Extrato",
+    "Fatura"
+   ],
+   "sub": [
+    17,
+    234,
+    339,
+    270,
+    "O formato do arquivo (.xlsx, .csv, .ofx ou .pdf) é detectado automaticamente"
+   ],
+   "nota": "Janela Importar no build 2026-12-14.4 (14/12/2026), celular, relógio em 20/01/2027 10:00, aba Fatura aberta"
   }
  }
 }
