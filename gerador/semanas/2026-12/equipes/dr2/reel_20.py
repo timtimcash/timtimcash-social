@@ -215,15 +215,22 @@ function render(t){{
 """
 
 
-def capa():
-    corpo = f"""{K.logo('verde')}
+def capa(fundo="verde"):
+    """14/12/2026: a capa passou a tinta (era verde). O Reel da fatura em PDF, publicado em 14/12, entrou na grade antes de 16/12, e
+    13/12 (verde) ficou a 3 posts deste; a regra das capas pede outra cor aqui."""
+    corpo = f"""{K.logo(fundo)}
   <div style="position:absolute;left:90px;top:430px;width:900px">
     <div class="eyebrow">Exportar</div>
     <div class="h1" style="font-size:124px;line-height:.97;margin-top:34px">Seu ano num arquivo</div>
   </div>
   <div style="position:absolute;left:{540 - 205}px;top:880px">{arquivo(410, "#fff", 14, "2026", 108)}</div>"""
-    return K.pagina_capa(corpo, "", fundo="verde")
+    return K.pagina_capa(corpo, "", fundo=fundo)
 
+
+FUNDO_CAPA = "tinta"
 
 if __name__ == "__main__":
-    K.executar(pagina(CORPO, CSS, JS), DUR, SAIDA, TRAB, capa_html=capa())
+    if os.environ.get("SO_CAPA"):                    # SO_CAPA=1 python3 reel_20.py  grava só a capa, em <saida>-capa/
+        K.executar(pagina(CORPO, CSS, JS), 0.2, SAIDA + "-capa", TRAB + "-capa", capa_html=capa(FUNDO_CAPA))
+        sys.exit(0)
+    K.executar(pagina(CORPO, CSS, JS), DUR, SAIDA, TRAB, capa_html=capa(FUNDO_CAPA))

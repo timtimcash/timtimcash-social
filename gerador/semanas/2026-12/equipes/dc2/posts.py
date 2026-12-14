@@ -228,7 +228,9 @@ def capa_inflacao(T):
     <span style='{rot};color:{MUTED}'>a cesta do IPCA</span><span style='{rot};color:{CORAL_TXT}'>a sua cesta</span></div>
   {sankey_cestas()}
 </div>"""
-    return capa("papel", corpo, 1, T)
+    # 14/12/2026: capa verde suave (era papel). O Reel da fatura em PDF, publicado em 14/12 com capa tinta, entrou na grade entre
+    # 13/12 (verde) e 16/12, e a regra das capas pede outra cor aqui: 12/12 (papel) ficou a 3 posts de 16/12.
+    return capa("suave", corpo, 1, T)
 
 
 def post_inflacao():
