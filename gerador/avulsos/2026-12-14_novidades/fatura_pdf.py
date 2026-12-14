@@ -145,18 +145,24 @@ function render(t){{
 """
 
 
-def capa():
-    corpo = f"""{K.logo("suave")}
+def capa(fundo="suave"):
+    """Capa da grade: verde suave (Reel de 07/01) ou tinta (Reel publicado em 14/12/2026, pela regra das capas)."""
+    escuro = fundo == "tinta"
+    tit, dest = ("#fff", A.MENTA) if escuro else (A.INK, A.BRAND_DEEP)
+    corpo = f"""{K.logo(fundo)}
   <div class="eyebrow" style="position:absolute;left:90px;top:430px">Novo no timtimcash</div>
-  <div class="h1" style="position:absolute;left:90px;top:494px;width:900px;font-size:132px;line-height:.96;color:{A.INK}">A fatura do cartão, em PDF.</div>
-  <div style="position:absolute;left:90px;top:900px;width:300px;height:370px;filter:drop-shadow(0 26px 40px rgba(15,20,16,.18))">{ICO_PDF}</div>
-  <div style="position:absolute;left:470px;top:1000px;width:520px;font-size:64px;line-height:1.08;font-weight:700;letter-spacing:-.04em;color:{A.BRAND_DEEP}">De qualquer banco, com categoria.</div>"""
-    return K.pagina_capa(corpo, "", fundo="suave")
+  <div class="h1" style="position:absolute;left:90px;top:494px;width:900px;font-size:132px;line-height:.96;color:{tit}">A fatura do cartão, em PDF.</div>
+  <div style="position:absolute;left:90px;top:900px;width:300px;height:370px;filter:drop-shadow(0 26px 40px rgba(15,20,16,{.5 if escuro else .18}))">{ICO_PDF}</div>
+  <div style="position:absolute;left:470px;top:1000px;width:520px;font-size:64px;line-height:1.08;font-weight:700;letter-spacing:-.04em;color:{dest}">De qualquer banco, com categoria.</div>"""
+    return K.pagina_capa(corpo, "", fundo=fundo)
 
 
 HTML = C.pagina(CORPO, CSS, JS)
 
 if __name__ == "__main__":
+    if os.environ.get("SO_CAPA"):                    # SO_CAPA=tinta python3 fatura_pdf.py  grava só a capa, em saida/<pasta>-capa-<fundo>/
+        K.executar(HTML, 0.2, SAIDA + "-capa-" + os.environ["SO_CAPA"], TRAB + "-capa", capa_html=capa(os.environ["SO_CAPA"]))
+        sys.exit(0)
     K.executar(HTML, DUR, SAIDA, TRAB, capa_html=capa())
     if not os.environ.get("REEL_PREVIA"):
         notas = [(e + .25, n) for e, n in zip([T1[0], T2[0], T3[0], TROCA, T4[0]], [72, 76, 79, 81, 84])]
