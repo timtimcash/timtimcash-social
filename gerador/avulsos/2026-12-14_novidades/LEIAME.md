@@ -10,6 +10,15 @@ funcionalidades novas, a importação da fatura do cartão em PDF e a Inflação
 - 07/01/2027 · o mesmo vídeo como Reel da grade, no lugar de "Lance em 5 segundos", com capa verde suave (a mesma cor do post que
   saiu, para a regra das capas continuar valendo). `posts/2027-01-07_reel-fatura-em-pdf/`.
 
+- 23/01/2027 · Reel "Inflação pessoal" (22 s, com trilha), no lugar de "O seu 2026 numa cascata", com capa tinta (a mesma cor).
+  Os números saem da tela (caixas.json): hoje, 12 meses até novembro de 2026 (5,17% no exemplo, contra 4,82% do IPCA).
+  **Refazer em 12/01/2027**, quando sai o IPCA de dezembro de 2026 (IBGE): buscar o calc_inflacao novo do banco do site para a
+  ferramenta de capturas, fotografar de novo (relógio em 23/01/2027) e rodar `python3 inflacao_pessoal.py`; com dezembro, a janela
+  "12 meses" vira janeiro a dezembro de 2026 e os textos dizem "em 2026". Depois, `python3 dados.py`, copiar reel.mp4 e capa.jpg
+  para `posts/2027-01-23_reel-inflacao-pessoal/` e atualizar o post no Metricool.
+- 20/01/2027 · carrossel "Traga 3 meses do passado": o slide 3 passou a mostrar as três abas de Importar (Planilha, Extrato e
+  Fatura) e três caminhos (extrato .ofx, fatura em PDF, planilha); a legenda cita a fatura em PDF.
+
 ## Como refazer
 - `python3 fatura_pdf.py` grava `saida/2026-12-17_story-fatura-em-pdf/reel.mp4` e `capa.jpg` (copiar para as duas pastas de posts).
 - `python3 dados.py` confere os textos e grava `agenda.json`.

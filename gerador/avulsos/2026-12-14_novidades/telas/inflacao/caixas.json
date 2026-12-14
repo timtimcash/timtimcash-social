@@ -1,0 +1,266 @@
+{
+ "ctr": [
+  14,
+  84,
+  376,
+  710
+ ],
+ "rsm": [
+  29,
+  348,
+  361,
+  695
+ ],
+ "frase": [
+  29,
+  587,
+  361,
+  695
+ ],
+ "como": [
+  14,
+  728,
+  376,
+  1630.390625
+ ],
+ "eq": [
+  29,
+  919.203125,
+  361,
+  1237.203125
+ ],
+ "comor": [
+  29,
+  1251.203125,
+  361,
+  1399.765625
+ ],
+ "graf": [
+  14,
+  1648.390625,
+  376,
+  2000.890625
+ ],
+ "grupos": [
+  14,
+  2018.890625,
+  376,
+  3289.375
+ ],
+ "tableg": [
+  29,
+  2157.390625,
+  361,
+  2192.171875
+ ],
+ "tot": [
+  29,
+  3155.375,
+  361,
+  3209.375
+ ],
+ "bolso": [
+  14,
+  3307.375,
+  376,
+  4008.375
+ ],
+ "reaj": [
+  29,
+  3831.375,
+  361,
+  3993.375
+ ],
+ "topo": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "linhas": [
+  [
+   "Alimentação e bebidas | Mercado e Bares e restaurantes | +1,98 ponto | 26,38% dos seus gastos × alta de 7,52%",
+   29,
+   2204.171875,
+   361,
+   2310.75
+  ],
+  [
+   "Habitação | Casa | +1,15 ponto | 30,15% dos seus gastos × alta de 3,80%",
+   29,
+   2310.75,
+   361,
+   2416.328125
+  ],
+  [
+   "Educação | Educação | +1,04 ponto | 17,46% dos seus gastos × alta de 5,96%",
+   29,
+   2416.328125,
+   361,
+   2521.90625
+  ],
+  [
+   "Transportes | Transporte | +0,35 ponto | 13,43% dos seus gastos × alta de 2,61%",
+   29,
+   2521.90625,
+   361,
+   2627.484375
+  ],
+  [
+   "Despesas pessoais | Lazer e hobbies e Viagem | +0,31 ponto | 5,50% dos seus gastos × alta de 5,67%",
+   29,
+   2627.484375,
+   361,
+   2733.0625
+  ],
+  [
+   "Saúde e cuidados pessoais | Saúde | +0,20 ponto | 3,81% dos seus gastos × alta de 5,12%",
+   29,
+   2733.0625,
+   361,
+   2838.640625
+  ],
+  [
+   "Comunicação | Assinaturas e serviços | +0,06 ponto | 1,44% dos seus gastos × alta de 4,43%",
+   29,
+   2838.640625,
+   361,
+   2944.21875
+  ],
+  [
+   "Outros gastos | Presentes e doações | +0,06 ponto | 1,17% dos seus gastos × alta de 4,82%",
+   29,
+   2944.21875,
+   361,
+   3049.796875
+  ],
+  [
+   "Artigos de residência | Compras | +0,02 ponto | 0,66% dos seus gastos × alta de 3,29%",
+   29,
+   3049.796875,
+   361,
+   3155.375
+  ]
+ ],
+ "cx": [
+  [
+   "A mesma cesta custa | R$ 408 a mais por mês | Você gasta em média R$ 8.304 por mês com consumo. No começo do período, as mesmas compras custavam perto de R$ 7.896.",
+   29,
+   3381.875,
+   361,
+   3526.375
+  ],
+  [
+   "Reajuste que empata | 5,17% | É quanto a sua renda precisa ter subido no período para você comprar as mesmas coisas de antes.",
+   29,
+   3536.375,
+   361,
+   3660.875
+  ],
+  [
+   "R$ 100 do começo do período | R$ 95,08 hoje | Dinheiro parado desde dezembro de 2025 compra hoje menos: cada R$ 100 valem o que R$ 95,08 valiam.",
+   29,
+   3670.875,
+   361,
+   3815.375
+  ]
+ ],
+ "kpi": [
+  [
+   "Sua inflação | 5,17%",
+   29,
+   348,
+   361,
+   422.5
+  ],
+  [
+   "Acima da inflação oficial | +0,35 ponto",
+   29,
+   430.5,
+   361,
+   505
+  ],
+  [
+   "Inflação oficial (IPCA) | 4,82%",
+   29,
+   513,
+   361,
+   565
+  ],
+  [
+   "De dezembro de 2025 a novembro de 2026, os preços do que você compra subiram 5,17%. A inflação oficial, o IPCA, foi de 4,82%: a sua ficou 0,35 ponto percentual acima (5,17% menos 4,82%). O que mais explica: Transportes, que subiu só 2,61% e pesa menos nos seus gastos do que na média do país (13,43% contra 20,03%).",
+   29,
+   587,
+   361,
+   695
+  ]
+ ],
+ "ctrf": [
+  [
+   "cmp-boxes",
+   "Período | dez/25 a nov/26 | 12 meses | 12 meses | ",
+   29,
+   99,
+   361,
+   332
+  ],
+  [
+   "cmp-box is-a",
+   "Período | dez/25 a nov/26 | 12 meses | 12 meses | ",
+   29,
+   99,
+   361,
+   210.5
+  ],
+  [
+   "cmp-box is-b",
+   "Comparar com | Sem comparação | Sem comparação | P",
+   29,
+   220.5,
+   361,
+   332
+  ],
+  [
+   "cmp-rsm cmp-rsm-3 ip-rsm",
+   "Sua inflação | 5,17% | Acima da inflação oficial |",
+   29,
+   348,
+   361,
+   695
+  ],
+  [
+   "cmp-rsm-c",
+   "Sua inflação | 5,17%",
+   29,
+   348,
+   361,
+   422.5
+  ],
+  [
+   "cmp-rsm-d",
+   "Acima da inflação oficial | +0,35 ponto",
+   29,
+   430.5,
+   361,
+   505
+  ],
+  [
+   "cmp-rsm-c is-b",
+   "Inflação oficial (IPCA) | 4,82%",
+   29,
+   513,
+   361,
+   565
+  ],
+  [
+   "cmp-rsm-t ip-frase",
+   "De dezembro de 2025 a novembro de 2026, os preços ",
+   29,
+   587,
+   361,
+   695
+  ]
+ ],
+ "texto": "Período\ndez/25 a nov/26\n12 meses\n12 meses\nNo ano\n5 anos\nTudo\nEscolher meses…\nComparar com\nSem comparação\nSem comparação\nPeríodo anterior\nEscolher início…\nSua inflação\n5,17%\nAcima da inflação oficial\n+0,35 ponto\nInflação oficial (IPCA)\n4,82%\nDe dezembro de 2025 a novembro de 2026, os preços do que você compra subiram 5,17%. A inflação oficial, o IPCA, foi de 4,82%: a sua ficou 0,35 ponto percentual acima (5,17% menos 4,82%). O que mais explica: Transportes, que subiu só 2,61% e pesa menos nos seus gastos do que na média do país (13,43% contra 20,03%).\nComo a conta é feita\nEm três passos, com os seus números\n\nA conta junta duas coisas: para onde vai o seu dinheiro e quanto os preços subiram em cada grupo de gastos que o IBGE acompanha, como alimentação, habitação e transportes. Veja no grupo em que você mais gasta, Habitação:\n\n1\nQuanto você gasta\nR$ 30,15\nde cada R$ 100 que você gastou no período foram para esse grupo\n×\n2\nQuanto os preços subiram\n3,80%\nfoi quanto os preços desse grupo subiram no país no período, segundo o IBGE\n=\n3\nQuanto pesou para você\nR$ 1,15\na mais em cada R$ 100: os R$ 30,15 passaram a custar R$ 31,30\nA mesma conta é feita nos seus 9 grupos de gastos. Somando todos, o que custava R$ 100 passou a custar R$ 105,17. Por isso a sua inflação é 5,17%.\nVer a conta de cada grupo\nPor que não é igual à inflação oficial?\n\nO IPCA faz essa mesma conta, só que com os gastos médios das famílias do país. Os seus são diferentes, e o que mais pesa na diferença é Transportes: de cada R$ 100, você gasta R$ 13,43 com esse grupo, e a média do país, R$ 20,03. Esse grupo subiu só 2,61%, menos que a inflação oficial (4,82%), e segurou o IPCA. Como você gasta menos com ele, segurou menos a sua.\n\nMês a mês\nQuanto os preços acumularam desde o começo do período\nSua inflação\nIPCA\nAcima do IPCA\nAbaixo\nDe onde vem a sua inflação\nA conta, grupo a grupo: 1 ponto é R$ 1 a mais em cada R$ 100 gastos. Abra um grupo para ver a conta dele.\nAjustar grupos\nPeso nos seus gastos\nPeso nos gastos médios do país (IPCA)\nAlimentação e bebidas\nMercado e Bares e restaurantes\n+1,98 ponto\n26,38% dos seus gastos × alta de 7,52%\nHabitação\nCasa\n+1,15 ponto\n30,15% dos seus gastos × alta de 3,80%\nEducação\nEducação\n+1,04 ponto\n17,46% dos seus gastos × alta de 5,96%\nTransportes\nTransporte\n+0,35 ponto\n13,43% dos seus gastos × alta de 2,61%\nDespesas pessoais\nLazer e hobbies e Viagem\n+0,31 ponto\n5,50% dos seus gastos × alta de 5,67%\nSaúde e cuidados pessoais\nSaúde\n+0,20 ponto\n3,81% dos seus gastos × alta de 5,12%\nComunicação\nAssinaturas e serviços\n+0,06 ponto\n1,44% dos seus gastos × alta de 4,43%\nOutros gastos\nPresentes e doações\n+0,06 ponto\n1,17% dos seus gastos × alta de 4,82%\nArtigos de residência\nCompras\n+0,02 ponto\n0,66% dos seus gastos × alta de 3,29%\nSua inflação\na soma dos 9 grupos\n5,17%\nFicaram de fora: R$ 1.390,00 em Impostos e Taxas. Não são consumo, então não entram na conta.\nNo seu bolso\nO que essa inflação quer dizer no dia a dia\nA mesma cesta custa\nR$ 408 a mais por mês\nVocê gasta em média R$ 8.304 por mês com consumo. No começo do período, as mesmas compras custavam perto de R$ 7.896.\nReajuste que empata\n5,17%\nÉ quanto a sua renda precisa ter subido no período para você comprar as mesmas coisas de antes.\nR$ 100 do começo do período\nR$ 95,08 hoje\nDinheiro parado desde dezembro de 2025 compra hoje menos: cada R$ 100 valem o que R$ 95,08 valiam.\nTeve reajuste no período? Veja se ele cobriu a sua inflação.\n%\nDigite o percentual do seu reajuste de salário, aluguel recebido ou outra renda.\nLimites da conta e fontes\n\nÉ uma estimativa. A conta usa a alta média dos preços no país, medida pelo IBGE, e não o preço que você pagou em cada compra. Ela também considera que você dividiu os seus gastos do mesmo jeito o período inteiro.\n\nEntram só os gastos de consumo já pagos. Investimentos, dívidas, impostos e doações ficam de fora. Categoria sem grupo de preços próprio acompanha a inflação oficial. Em Ajustar grupos você muda o grupo de qualquer categoria.\n\nOs números aparecem arredondados. Refazendo a conta à mão, pode sobrar um centésimo em algum grupo.\n\nFonte: IBGE, pelas séries do Banco Central do Brasil (SGS 433 e 1635 a 1643). IPCA publicado até novembro de 2026; índices conferidos em 14/12/2026 às 11h09. Peso de cada grupo no IPCA: IBGE, novembro de 2026. A variação acumulada pode diferir em centésimos da divulgada pelo IBGE, por arredondamento.",
+ "relogio": "Sat Jan 23 2027 10:00:11 GMT-0300 (Horário Padrão de Brasília)"
+}

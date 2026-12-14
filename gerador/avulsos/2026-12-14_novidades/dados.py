@@ -28,11 +28,17 @@ LEGENDA_FATURA = (
     "#cartaodecredito #faturadocartao #organizacaofinanceira #financaspessoais #timtimcash"
 )
 
+import sys; sys.path.insert(0, AQUI)
+from inflacao_pessoal import LEGENDA as LEGENDA_INFLACAO, ALT as ALT_INFLACAO   # os números saem da tela (ver inflacao_pessoal.py)
+
 POSTS = [
     {"pasta": "2026-12-17_story-fatura-em-pdf", "data": "2026-12-17T10:00:00", "tipo": "STORY", "arquivo": "story.mp4",
      "texto": "", "alt": ALT_FATURA.format(tipo="Story"), "no_lugar_de": "Story Dólar e euro (463650994)"},
     {"pasta": "2027-01-07_reel-fatura-em-pdf", "data": "2027-01-07T10:00:00", "tipo": "REEL", "arquivo": "reel.mp4", "capa": "capa.jpg",
      "texto": LEGENDA_FATURA, "alt": ALT_FATURA.format(tipo="Reel"), "no_lugar_de": "Reel Lance em 5 segundos (capa verde suave)"},
+    {"pasta": "2027-01-23_reel-inflacao-pessoal", "data": "2027-01-23T10:00:00", "tipo": "REEL", "arquivo": "reel.mp4", "capa": "capa.jpg",
+     "texto": LEGENDA_INFLACAO, "alt": ALT_INFLACAO, "no_lugar_de": "Reel O seu 2026 numa cascata (capa tinta)",
+     "refazer": "12/01/2027, com o IPCA de dezembro de 2026 (inflacao_pessoal.py)"},
 ]
 
 if __name__ == "__main__":
