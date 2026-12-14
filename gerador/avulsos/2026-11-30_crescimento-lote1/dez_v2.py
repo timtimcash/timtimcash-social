@@ -8,7 +8,7 @@
 Este arquivo guarda as mudanças de texto; os vídeos saem de reels_dez_v2.py.
 """
 CALC = "timtimcash.com/calculadoras"
-MARCAS = ("A Sazonalidade do slide 2", "Relatórios são do timtimcash Premium", "Relatórios e a Simulação futura são",
+MARCAS = ("A Sazonalidade do slide 2", "Relatórios são do timtimcash Premium", "A Inflação pessoal é do timtimcash Premium", "Relatórios e a Simulação futura são",
           "Remessas ao exterior são do timtimcash Premium", "Tela real do timtimcash")
 
 # data original na pasta do post -> (nova abertura ou None, bloco que entra no fim do texto, antes das linhas de plano, tela e fontes)
@@ -20,8 +20,8 @@ LEGENDAS = {
     "2026-12-10_o-preco-do-dinheiro-emprestado": (None, "Quer saber o juro de um empréstimo ou de um parcelado? Calculadoras do timtimcash, aba Financiamento. "
                                                   f"Grátis e sem cadastro: {CALC}\n\nQual dessas taxas mais surpreendeu você?"),
     "2026-12-11_reel-quatro-perguntas-antes-de-gastar": (None, "Qual das 4 é a mais difícil de responder?"),
-    "2026-12-16_sua-inflacao-nao-e-a-do-ipca": (None, "Quer ver quanto um valor antigo vale hoje pelo IPCA? Calculadoras do timtimcash, aba Corrigir valor. "
-                                                f"Grátis e sem cadastro: {CALC}\n\nO que mais subiu na sua casa neste ano?"),
+    # 14/12/2026: com a Inflação pessoal no site, o convite deixa as Calculadoras e pergunta pela inflação de quem lê
+    "2026-12-16_sua-inflacao-nao-e-a-do-ipca": (None, "E a sua inflação: você acha que ficou acima ou abaixo do IPCA?"),
     "2026-12-17_reel-dolar-e-euro": ("Rendeu em euro e perdeu em reais: como pode?", "Você acompanha o que tem lá fora em dólar, em reais ou nos dois?"),
     "2026-12-20_reel-seu-ano-num-arquivo": (None, "Onde fica o histórico das suas finanças hoje: numa planilha, num caderno ou só no extrato do banco?"),
     "2026-12-21_metas-de-2027-que-da-para-medir": (None, "Quanto guardar por mês para chegar lá? Calculadoras do timtimcash, aba Aplicação mensal. "

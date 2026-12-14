@@ -2,7 +2,7 @@
 """Carrosséis da equipe dc2 (dezembro de 2026): 16/12, 18/12, 21/12, 23/12 e 28/12.
 
 Peças do kit (N/kit/carrossel.py), no formato aprovado em outubro e novembro. Telas reais capturadas por captura.py
-(conta fictícia de N/base_app, build 2026-10-16.1), guardadas em N/saida/<pasta>/telas/; as caixas (px CSS) dos
+(conta fictícia de N/base_app, build 2026-10-16.1; a de 16/12, a Inflação pessoal, no build 2026-12-14.4, refeita em 14/12/2026), guardadas em N/saida/<pasta>/telas/; as caixas (px CSS) dos
 recortes ficam em caixas.json. Toda conta dos slides é conferida por assert neste arquivo, contra as telas e os fatos.
 
 python3 posts.py [pasta ...]      grava N/saida/<pasta>/01.jpg ... e confere o layout
@@ -135,27 +135,35 @@ assert sum(PESO.values()) == D("100.0")
 assert [PESO[k] for k in ("Alimentação e bebidas", "Transportes", "Habitação", "Saúde e cuidados pessoais", "Educação")] == \
     [D("21.7"), D("20.0"), D("15.4"), D("13.7"), D("6.2")]
 
-# a conta do exemplo: despesas de novembro de 2026 (Relatórios > Despesas por categoria, relógio em 16/12/2026)
-NOV = {"Casa": D("2501.80"), "Mercado": D("1844.90"), "Educação": D("1450.00"), "Transporte": D("1210.00"),
-       "Bares e restaurantes": D("928.60"), "Compras": D("659.00"), "Lazer e hobbies": D("308.00"), "Saúde": D("127.30"),
-       "Assinaturas e serviços": D("119.80")}
-NOV_TOTAL = sum(NOV.values())
-assert NOV_TOTAL == D("9149.40")
-_l16 = {l[0]: l[1] for l in CX["16"]["linhas"]}
-for k, v in NOV.items():
-    assert _l16[k] == f"{k} | {reais(v)} | {pc(pct1(v, NOV_TOTAL))}", (k, _l16[k])
-assert "9 categorias · Total R$ 9.149,40" in CX["16"]["texto"]
-# os grupos do IPCA mais próximos de cada categoria do exemplo
-SUA = {"Alimentação e bebidas": NOV["Mercado"] + NOV["Bares e restaurantes"], "Habitação": NOV["Casa"],
-       "Transportes": NOV["Transporte"], "Educação": NOV["Educação"], "Saúde e cuidados pessoais": NOV["Saúde"]}
-SUA_OUTROS = NOV["Compras"] + NOV["Lazer e hobbies"] + NOV["Assinaturas e serviços"]
-assert sum(SUA.values()) + SUA_OUTROS == NOV_TOTAL
-PSUA = {k: pct1(v, NOV_TOTAL) for k, v in SUA.items()}
-assert PSUA == {"Alimentação e bebidas": D("30.3"), "Habitação": D("27.3"), "Transportes": D("13.2"), "Educação": D("15.8"),
-                "Saúde e cuidados pessoais": D("1.4")}, PSUA
-assert pct1(SUA_OUTROS, NOV_TOTAL) == D("11.9")
-VEZES_EDU = (SUA["Educação"] / NOV_TOTAL * 100) / IPCA["Educação"][0]
-assert D("2.5") < VEZES_EDU < D("2.6")                    # "duas vezes e meia"
+# a cesta do exemplo (refeito em 14/12/2026, com a Inflação pessoal do build 2026-12-14.4): os gastos de consumo de 12 meses,
+# de dezembro de 2025 a novembro de 2026, na tela Inflação pessoal do celular (relógio em 16/12/2026). Os valores em reais são
+# os da conta do site (_ipCalcular), e as porcentagens com duas casas conferem com a tela ("30,15% dos seus gastos").
+CI = CX["16i"]
+CESTA = {"Alimentação e bebidas": D("26283.21"), "Habitação": D("30045.10"), "Educação": D("17400.00"), "Transportes": D("13382.68"),
+         "Saúde e cuidados pessoais": D("3795.04")}
+# Despesas pessoais (lazer e viagem), Comunicação (assinaturas), Outros gastos (presentes) e Artigos de residência (compras)
+CESTA_OUTROS = D("5483.17") + D("1437.60") + D("1160.00") + D("659.00")
+CESTA_TOTAL = sum(CESTA.values()) + CESTA_OUTROS
+assert CESTA_TOTAL == D("99645.80")
+assert "Você gasta em média R$ 8.304 por mês com consumo" in CI["texto"] and round(CESTA_TOTAL / 12) == 8304
+_lin = {l[0].split(" | ")[0]: l[0] for l in CI["linhas"]}
+for k, v in CESTA.items():
+    assert f"{pc(q2(v / CESTA_TOTAL * 100), 2)} dos seus gastos" in _lin[k], (k, _lin[k])
+PSUA = {k: pct1(v, CESTA_TOTAL) for k, v in CESTA.items()}
+assert PSUA == {"Alimentação e bebidas": D("26.4"), "Habitação": D("30.2"), "Educação": D("17.5"), "Transportes": D("13.4"),
+                "Saúde e cuidados pessoais": D("3.8")}, PSUA
+assert pct1(CESTA_OUTROS, CESTA_TOTAL) == D("8.8")
+VEZES_EDU = (CESTA["Educação"] / CESTA_TOTAL * 100) / IPCA["Educação"][0]
+assert D("2.8") < VEZES_EDU < D("2.9")                    # "quase três vezes"
+VEZES_HAB = (CESTA["Habitação"] / CESTA_TOTAL * 100) / IPCA["Habitação"][0]
+assert D("1.9") < VEZES_HAB < D("2.0")                    # "quase o dobro"
+# a tela: a sua inflação, a do IPCA e a diferença; a conta de Habitação em três passos
+assert [k[0] for k in CI["kpi"][:3]] == ["Sua inflação | 5,17%", "Acima da inflação oficial | +0,35 ponto", "Inflação oficial (IPCA) | 4,82%"]
+assert D("5.17") - IPCA_12M == D("0.35")
+_eq = CI["texto"]
+for trecho in ["R$ 30,15", "3,80%", "R$ 1,15", "passaram a custar R$ 31,30", "passou a custar R$ 105,17", "Por isso a sua inflação é 5,17%"]:
+    assert trecho in _eq, trecho
+assert q2(D("30.15") * D("0.038")) == D("1.15") and D("30.15") + D("1.15") == D("31.30")
 CURTO = {"Alimentação e bebidas": "Alimentação", "Habitação": "Habitação", "Transportes": "Transportes", "Educação": "Educação",
          "Saúde e cuidados pessoais": "Saúde", "Despesas pessoais": "Despesas pessoais", "Vestuário": "Vestuário",
          "Comunicação": "Comunicação", "Artigos de residência": "Artigos de residência"}
@@ -168,8 +176,8 @@ def sankey_cestas(W=896, H=590, col=172, gap=7):
              "Saúde e cuidados pessoais": "Saúde", "outros": "outros", "Educação": "Educação"}
     esq = {k: IPCA[k][0] for k in ordem if k != "outros"}
     esq["outros"] = 100 - sum(esq.values())
-    dir_ = {k: SUA[k] / NOV_TOTAL * 100 for k in ordem if k != "outros"}
-    dir_["outros"] = SUA_OUTROS / NOV_TOTAL * 100
+    dir_ = {k: CESTA[k] / CESTA_TOTAL * 100 for k in ordem if k != "outros"}
+    dir_["outros"] = CESTA_OUTROS / CESTA_TOTAL * 100
     util = H - gap * (len(ordem) - 1)
     tons = {"Alimentação e bebidas": INK, "Habitação": "#2C352D", "Transportes": INK, "Saúde e cuidados pessoais": "#2C352D", "outros": "#4A534B"}
     faixa = "#E8E4DA"
@@ -204,8 +212,8 @@ def sankey_cestas(W=896, H=590, col=172, gap=7):
             if h >= 40:
                 el.append(f"<text x='{x + col / 2}' y='{y + h / 2 + 10:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='28' letter-spacing='-.5' fill='#FFFFFF'>{pc(v)}</text>")
     ye, he = pe["Educação"]; yd, hd = pd["Educação"]
-    el.append(f"<text x='{col / 2}' y='{ye + he / 2 + 10:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='29' letter-spacing='-.5' fill='#FFFFFF'>6,2%</text>")
-    el.append(f"<text x='{xb + col / 2}' y='{yd + hd / 2 + 17:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='50' letter-spacing='-2' fill='#FFFFFF'>15,8%</text>")
+    el.append(f"<text x='{col / 2}' y='{ye + he / 2 + 10:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='29' letter-spacing='-.5' fill='#FFFFFF'>{pc(PESO['Educação'])}</text>")
+    el.append(f"<text x='{xb + col / 2}' y='{yd + hd / 2 + 17:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='50' letter-spacing='-2' fill='#FFFFFF'>{pc(PSUA['Educação'])}</text>")
     ym = (ye + he / 2 + yd + hd / 2) / 2
     el.append(f"<text x='{W / 2}' y='{ym + 11:.1f}' text-anchor='middle' {fonte_} font-weight='700' font-size='31' letter-spacing='-.5' fill='{CORAL_FORTE}'>Educação</text>")
     return (f"<svg width='{W}' height='{H}' viewBox='0 0 {W} {H}' style='display:block;overflow:visible'>{''.join(el)}</svg>")
@@ -290,13 +298,14 @@ def post_inflacao():
 <div class='visual' style='margin-top:40px'>{grafico}
 {nota('Variação acumulada em 12 meses até novembro de 2026. Fonte: IBGE.', extra='margin-top:26px')}</div>""", 3, T))
 
-    # 4 · a sua cesta tem outros pesos (barras em par: IPCA e o exemplo)
-    grupos = ["Alimentação e bebidas", "Habitação", "Educação", "Transportes", "Saúde e cuidados pessoais"]
+    # 4 · a cesta do exemplo tem outros pesos (barras em par: IPCA e o exemplo, 12 meses)
+    grupos = ["Habitação", "Alimentação e bebidas", "Educação", "Transportes", "Saúde e cuidados pessoais"]
     larg = 470
+    topo = float(max(max(PESO[k] for k in grupos), max(PSUA.values())))
     def par(k):
         a, b = PESO[k], PSUA[k]
         forte = k == "Educação"
-        wa, wb = float(a) / 30.3 * larg, float(b) / 30.3 * larg
+        wa, wb = float(a) / topo * larg, float(b) / topo * larg
         return f"""<div style='display:flex;align-items:center;gap:22px;padding:15px 0;{'' if k == grupos[-1] else f'border-bottom:2px solid {FIO};'}'>
   <div style='width:250px;flex:none;font-size:31px;font-weight:{700 if forte else 600};letter-spacing:-.02em;color:{CORAL_FORTE if forte else INK}'>{CURTO[k]}</div>
   <div style='flex:1'>
@@ -309,65 +318,39 @@ def post_inflacao():
 <div class='eyebrow'>No exemplo</div>
 <div class='h2'>A sua cesta tem outros pesos.</div>
 <div class='visual' style='margin-top:40px'><div class='card' style='padding:26px 44px 22px'>
-  <div style='display:flex;gap:34px;padding-bottom:14px'>{leg(CINZA_ESCURO, 'IPCA, novembro de 2026')}{leg(CORAL, 'exemplo, novembro de 2026')}</div>
+  <div style='display:flex;gap:34px;padding-bottom:14px'>{leg(CINZA_ESCURO, 'IPCA, novembro de 2026')}{leg(CORAL, 'exemplo, 12 meses')}</div>
   {''.join(par(k) for k in grupos)}
-</div>{nota('Em % do gasto. No exemplo (novembro de 2026), Alimentação soma mercado e bares e restaurantes; Habitação, aluguel e luz.')}</div>""", 4, T))
+</div>{nota('Em % do gasto de consumo. No exemplo, de dezembro de 2025 a novembro de 2026: a escola pesa quase três vezes o que pesa no IPCA, e a casa, quase o dobro.')}</div>""", 4, T))
 
-    # 5 · leia assim: Educação pesa 2,5 vezes mais na cesta do exemplo
-    citacao = f"""<div style='margin-top:30px;display:flex;gap:26px;align-items:flex-start;padding:32px 38px;border-radius:24px;background:{SOFT}'>
-  <div class='big' style='font-size:96px;line-height:.7;color:{BRAND_DARK};margin-top:14px'>“</div>
-  <div><div style='font-size:34px;font-weight:600;letter-spacing:-.02em;line-height:1.3;color:{INK}'>O seu índice pessoal de inflação pode ser maior ou menor do que o IPCA.</div>
-    <div style='font-size:25px;font-weight:700;color:{BRAND_DEEP};margin-top:12px'>IBGE, “Inflação”, na série IBGE Explica</div></div></div>"""
-    bloco = f"""<div class='visual' style='margin-top:46px'><div class='card' style='padding:34px 44px 36px'>
-  <div style='display:flex;align-items:flex-end;gap:26px'>
-    <div style='flex:1'><div class='rot' style='font-size:25px'>Educação no IPCA</div><div class='big' style='font-size:76px;line-height:1;margin-top:8px;color:{MUTED}'>6,2%</div></div>
-    <div style='padding-bottom:16px'>{svg_icone(I_SETA_DIR, 46, CINZA_ESCURO, 2.4)}</div>
-    <div style='flex:1'><div class='rot' style='font-size:25px'>no exemplo</div><div class='big' style='font-size:76px;line-height:1;margin-top:8px;color:{CORAL_FORTE}'>15,8%</div></div>
-    <div style='padding:14px 24px;border-radius:20px;background:{VERMELHO_SUAVE};text-align:center'>
-      <div class='big' style='font-size:64px;line-height:1;color:{CORAL_FORTE}'>2,5×</div>
-      <div style='font-size:23px;font-weight:700;color:{CORAL_TXT};margin-top:4px'>o peso</div></div>
-  </div>
-  <div class='fio' style='margin:28px 0 22px'></div>
-  <div style='font-size:31px;line-height:1.38;color:{INK}'>Em 12 meses, Educação subiu <b>5,95%</b>, mais que o índice (4,82%). Nessa casa, a alta da escola pesa duas vezes e meia o que pesa no IPCA.</div>
-</div>{citacao}</div>"""
+    # 5 · novo no timtimcash: a Inflação pessoal (tela real: o período e a sua inflação ao lado do IPCA)
+    rel = tela(P16, "celular-inflacao-12m.png")
+    larg = 570
+    xa, xb = 25, 365
+    per = next(l for l in CI["ctrf"] if l[0] == "cmp-box is-a")
+    cab = recorte(rel, px(per[3] - 4), px(per[5] + 4), largura=larg, x0=px(xa), x1=px(xb), raio=24)
+    k0, k2 = CI["kpi"][0], CI["kpi"][2]
+    kpis = recorte(rel, px(k0[2] - 4), px(k2[4] + 4), largura=larg, x0=px(xa), x1=px(xb), raio=24)
     s.append(slide("light", EXTRA + f"""
-<div class='eyebrow'>Leia assim</div>
-<div class='h2'>Onde a sua cesta pesa mais, a alta pesa mais.</div>{bloco}""", 5, T))
+<div class='eyebrow'>Novo no timtimcash</div>
+<div class='h3'>Quanto os preços subiram para você.</div>
+<div class='p' style='margin-top:18px;font-size:34px'>A Inflação pessoal faz a conta do IPCA com os seus gastos, no período que você escolher.</div>
+<div class='visual' style='margin-top:34px;display:flex;flex-direction:column;align-items:center;gap:16px'>{cab}{kpis}</div>
+{NOTA_TELA}""", 5, T))
 
-    # 6 · tela real: Relatórios > Despesas por categoria, novembro de 2026 (relógio em 16/12/2026)
-    c = CX["16"]
-    rel = tela(P16, "celular-relatorios-novembro.png")
-    xa, xb = c["painel"][0], c["painel"][2]
-    larg = 560
-    cab = recorte(rel, px(c["painel"][1] + 4), px(c["sub"][3] + 14), largura=larg, x0=px(xa), x1=px(xb), raio=22)
-    l5 = [l for l in c["linhas"] if l[0] in ("Casa", "Mercado", "Educação", "Transporte", "Bares e restaurantes")]
-    ya, yb = l5[0][3] - 2, l5[-1][5] + 2
-    linhas = recorte(rel, px(ya), px(yb), largura=larg, x0=px(xa), x1=px(xb), raio=22)
-    esc = larg / (xb - xa)
-    mapa = {"Casa": "Habitação", "Mercado": "Alimentação", "Educação": "Educação", "Transporte": "Transportes", "Bares e restaurantes": "Alimentação"}
-    tags = []
-    for l in l5:
-        yc = ((l[3] + l[5]) / 2 - ya) * esc
-        forte = l[0] == "Educação"
-        tags.append(f"<div style='position:absolute;left:0;top:{yc - 25:.1f}px;height:50px;display:flex;align-items:center;gap:12px'>"
-                    f"{svg_icone(I_SETA_DIR, 30, CORAL if forte else CINZA_ESCURO, 2.4)}"
-                    f"<span style='height:50px;padding:0 20px;border-radius:25px;display:flex;align-items:center;font-size:25px;font-weight:700;white-space:nowrap;"
-                    f"background:{CORAL if forte else '#fff'};color:{'#fff' if forte else INK};border:2px solid {CORAL if forte else FIO}'>{mapa[l[0]]}</span></div>")
-    alt_l = (yb - ya) * esc
-    visual = f"""<div class='visual' style='margin-top:38px;display:flex;gap:18px;align-items:flex-start'>
-  <div style='width:{larg}px;flex:none'>{cab}<div style='height:14px'></div>{linhas}</div>
-  <div style='flex:1;position:relative'>
-    <div style='font-size:22px;font-weight:700;letter-spacing:.12em;color:{MUTED};padding-left:42px;height:{(c["sub"][3] + 14 - c["painel"][1] - 4) * esc + 14:.0f}px;display:flex;align-items:flex-end;padding-bottom:20px;box-sizing:border-box'>GRUPO DO IPCA</div>
-    <div style='position:relative;height:{alt_l:.0f}px'>{''.join(tags)}</div></div>
-</div>"""
+    # 6 · a conta, em três passos (tela real: Como a conta é feita, com Habitação, o grupo em que o exemplo mais gasta)
+    assert "Veja no grupo em que você mais gasta, Habitação:" in CI["texto"]
+    larg = 600
+    eq = CI["eq"]
+    passos = recorte(rel, px(eq[1] - 4), px(eq[3] + 4), largura=larg, x0=px(xa), x1=px(xb), raio=24)
     s.append(slide("light", EXTRA + f"""
-<div class='eyebrow'>No timtimcash</div>
-<div class='h3'>Veja quanto cada categoria leva do seu gasto.</div>
-<div class='p' style='margin-top:18px;font-size:34px'>Em Relatórios, Despesas por categoria, no período que você escolher.</div>
-{visual}{NOTA_TELA}""", 6, T))
+<div class='eyebrow'>A conta</div>
+<div class='h3'>Quanto você gasta vezes quanto subiu.</div>
+<div class='p' style='margin-top:16px;font-size:32px'>No exemplo, a conta de Habitação. Somados os 9 grupos, dá 5,17%.</div>
+<div class='visual' style='margin-top:28px;display:flex;flex-direction:column;align-items:center'>{passos}</div>
+{nota('Tela real do timtimcash, com dados de exemplo. A alta de cada grupo é calculada mês a mês e pode diferir em centésimos da do IBGE.', centro=True)}""", 6, T))
 
-    s.append(fechamento_verde("Conheça a sua cesta.",
-                              "Relatórios no\u00a0timtimcash\u00a0Premium, no\u00a0computador ou no\u00a0celular.", 7, T))
+    s.append(fechamento_verde("Quanto subiu para você?",
+                              "Inflação pessoal no timtimcash Premium, no computador ou no celular.", 7, T))
     return [sem_quebra(h) for h in s]
 
 
