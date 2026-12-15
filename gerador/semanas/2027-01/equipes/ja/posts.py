@@ -160,7 +160,7 @@ def post_comece():
     pc = CX["1001_visao"]["painel_por_categoria"]
     s.append(passo_slide(2, 4, T, "Lance cada gasto com a categoria. Na <b style='color:#0F1410'>Visão geral</b>, "
                          "o painel Por categoria mostra para onde foi.",
-                         recorte(visao, px(pc[1]), px(CX["1001_visao"]["Top saídas"][1] - 8), largura=520, x0=px(pc[0]), x1=px(pc[0] + pc[2]))))
+                         recorte(visao, px(pc[1]), px(CX["1001_visao"]["Maiores despesas"][1] - 8), largura=520, x0=px(pc[0]), x1=px(pc[0] + pc[2]))))
 
     orc = tela(P02, "celular-orcamentos-sem-limites-14-01.png")
     cm = CX["1401_sem_limites"]["cartao_media"]
