@@ -5,9 +5,9 @@
   como no site, pelos centavos (R$ 0,01, 0,18, 1,85, 18,50), e termina com "Lançado".
 - Telas reais (captura_07.py, celular, relógio 07/01/2027 10:00, build 2026-10-19.5, cópia da conta da equipe):
   Transações -> toque no "+" -> "Nova transação" já em "Despesa" -> valor tecla a tecla (R$ 18,50) -> descrição
-  "Hortifruti" letra a letra: a categoria muda sozinha de "Alimentação" para "Mercado" com o selo "sugerida" ->
+  "Hortifruti" letra a letra: a categoria muda sozinha de "Alimentação" para "Feira e hortifrúti" com o selo "sugerida" ->
   "Já foi pago" ligado (como nasce) -> "Lançar despesa" -> aviso "Transação adicionada" -> a linha nova em Transações
-  (quinta, 7 de janeiro: Hortifruti, Mercado, −R$ 18,50, paga). O resumo passa de "13 transações · 5 pagas" para
+  (quinta, 7 de janeiro: Hortifruti, Feira e hortifrúti, −R$ 18,50, paga). O resumo passa de "13 transações · 5 pagas" para
   "14 transações · 6 pagas". O lançamento só existe nesta captura (a conta de base não muda).
   Por que "Hortifruti" e não "padaria" (exemplo da pauta): "padaria" sugere "Alimentação", a categoria com que o formulário
   já abre, e o selo "sugerida" não aparece.
@@ -15,6 +15,9 @@
 - Fechamento verde: "Lance na hora. Transações no timtimcash."
 
 python3 reel_07.py  |  REEL_PREVIA="0 1 2.8 4.4 6.5 7.5 9.8 11.5 12.8 14.6 16.6 19" python3 reel_07.py
+
+15/12/2026: telas refeitas no build 2026-12-14.4 (a captura nova está com a revisão); o site agora sugere Feira e hortifrúti, uma
+subcategoria de Alimentação, e não mais Mercado. Roteiro e tempos iguais.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -33,14 +36,14 @@ DESC = "Hortifruti"
 assert [CX[f"c-valor-{i}.jpg"]["valor_in"][4] for i in range(1, 5)] == VALORES
 assert [CX[f"d-desc-{i:02d}.jpg"]["desc_in"][4] for i in range(1, 11)] == [DESC[:k] for k in range(1, 11)]
 assert all(CX[f"d-desc-{i:02d}.jpg"]["cat"][4] == "Categoria Alimentação" for i in range(1, 10))   # até "Hortifrut"
-assert CX["d-desc-10.jpg"]["cat"][4] == "Categoria Mercado sugerida"     # a palavra inteira: a sugestão chega (350 ms depois da tecla)
-assert CX["form_estado"] == {"cat": "Mercado", "valor": "18,50", "desc": "Hortifruti", "sug": True}
-assert "Categoria\nMercado sugerida" in CX["e-sugerida.jpg"]["texto"] and "Já foi pago\nAfeta o saldo real da conta agora" in CX["e-sugerida.jpg"]["texto"]
+assert CX["d-desc-10.jpg"]["cat"][4] == "Categoria sugerida Feira e hortifrúti"     # a palavra inteira: a sugestão chega (350 ms depois da tecla)
+assert CX["form_estado"] == {"cat": "Feira e hortifrúti", "valor": "18,50", "desc": "Hortifruti", "sug": True}
+assert "Categoria\nsugerida\nFeira e hortifrúti" in CX["e-sugerida.jpg"]["texto"] and "Já foi pago\nAfeta o saldo real da conta agora" in CX["e-sugerida.jpg"]["texto"]
 assert "Despesa" in CX["b-nova-0.jpg"]["despesa"][4] and "Hoje 07/01" in CX["b-nova-0.jpg"]["texto"]
 assert CX["a-transacoes.jpg"]["resumo"][4] == "13 transações · 5 pagas · 8 pendentes · 774 no histórico"
 assert CX["f-lancado.jpg"]["toast"][4] == "Transação adicionada"
 assert CX["f-lancado.jpg"]["resumo"][4] == "14 transações · 6 pagas · 8 pendentes · 775 no histórico"
-assert CX["g-transacoes-depois.jpg"]["linha_hortifruti"][4] == "Hortifruti Mercado · Conta corrente −R$ 18,50 paga"
+assert CX["g-transacoes-depois.jpg"]["linha_hortifruti"][4] == "Hortifruti Conta correnteFeira e hortifrúti −R$ 18,50 paga"
 assert CX["computador_title"] == ["Lançar (Cmd+Enter)", "Meta+Enter Control+Enter"]
 assert "Jan 07 2027 10:0" in CX["relogio"] and not CX["erros"]
 
@@ -99,7 +102,7 @@ CSS = f"""
 #crVal{{position:absolute;left:90px;top:{CY0 - 82}px;width:900px;text-align:center;font-size:132px;font-weight:700;letter-spacing:-.045em;line-height:1;color:{A.CORAL}}}
 #crVal .rs{{font-size:.42em;color:{K.DARK_TEXTO};margin-right:.25em;font-weight:600}}
 #crVal .cts{{font-size:1em;font-weight:700}}
-#crRot{{position:absolute;left:90px;top:{CY0 + 70}px;width:900px;text-align:center;font-size:40px;font-weight:600;letter-spacing:-.01em;color:{K.DARK_TEXTO}}}
+#crRot{{position:absolute;left:90px;top:{CY0 + 62}px;width:900px;text-align:center;line-height:1.25;font-size:38px;font-weight:600;letter-spacing:-.01em;color:{K.DARK_TEXTO}}}
 #crSeg{{position:absolute;left:90px;top:{CY0 - 196}px;width:900px;text-align:center;font-size:44px;font-weight:700;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}}
 #ok{{position:absolute;left:90px;top:{CY0 + R_CR + 110}px;width:900px;display:flex;justify-content:center;opacity:0}}
 #ok span{{display:inline-flex;align-items:center;gap:18px;height:96px;padding:0 44px;border-radius:999px;background:{A.MENTA};color:{A.INK};font-size:44px;font-weight:700;letter-spacing:-.02em}}
@@ -147,7 +150,7 @@ CORPO = f"""
   </svg>
   <div id="crSeg">0 s</div>
   <div id="crVal"><span class="rs">R$</span><span id="crNum">0,00</span></div>
-  <div id="crRot">Hortifruti · Mercado</div>
+  <div id="crRot">Hortifruti<br>Feira e hortifrúti</div>
   <div id="ok"><span>{check(A.INK, 46)}Lançado</span></div>
 </div>
 

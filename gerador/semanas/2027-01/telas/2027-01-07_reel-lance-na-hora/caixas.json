@@ -8,14 +8,14 @@
    ""
   ],
   "resumo": [
-   29,
+   19.2,
    355.1,
-   197.3,
+   207.1,
    36,
    "13 transações · 5 pagas · 8 pendentes · 774 no histórico"
   ],
   "rolagem": 0,
-  "texto": "Transações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações · 5 pagas · 8 pendentes · 774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Conta corrente\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nFixaAssinaturas e serviços · Conta corrente\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nFixaAssinaturas e serviços · Conta corrente\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nEducação · Conta corrente\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nFixaAssinaturas e serviços · Conta corrente\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nFixaEducação · Conta corrente\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nFixaCasa · Conta corrente\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nTransf.Conta corrente → Reserva\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nTransporte · Conta corrente\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nMercado · Conta corrente\n−R$ 402,30\npaga\nsáb · 2 de janeiro\nEditar\nExcluir\nPadaria\nBares e restaurantes · Conta corrente\n−R$ 38,50\npaga"
+  "texto": "Transações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "b-nova-0.jpg": {
   "despesa": [
@@ -46,7 +46,6 @@
    24,
    "Data"
   ],
-  "pago": null,
   "cat": [
    1,
    441.5,
@@ -91,8 +90,6 @@
    73,
    "Cancelar Lançar despesa"
   ],
-  "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\ntoque para digitar o valor\nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa",
   "jafoi": [
    1,
    375,
@@ -106,7 +103,9 @@
    388,
    57,
    "Nova transação"
-  ]
+  ],
+  "rolagem": 0,
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\ntoque para digitar o valor\nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "c-valor-1.jpg": {
   "valor_in": [
@@ -117,7 +116,7 @@
    "0,01"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "c-valor-2.jpg": {
   "valor_in": [
@@ -128,7 +127,7 @@
    "0,18"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "c-valor-3.jpg": {
   "valor_in": [
@@ -139,7 +138,7 @@
    "1,85"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "c-valor-4.jpg": {
   "valor_in": [
@@ -150,7 +149,7 @@
    "18,50"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-01.jpg": {
   "desc_in": [
@@ -175,7 +174,7 @@
    "Hortifruti do Bairro Mercado · 14x Hospedagem no Ano-Novo Viagem · 1x Confraternização do trabalho Bares e restaurantes · 1x Show Lazer e hobbies · 1x Hospedagem nas férias Viagem · 1x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nHospedagem no Ano-Novo\nViagem · 1x\nConfraternização do trabalho\nBares e restaurantes · 1x\nShow\nLazer e hobbies · 1x\nHospedagem nas férias\nViagem · 1x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nHospedagem no Ano-Novo\nViagem · 1x\nConfraternização do trabalho\nBares e restaurantes · 1x\nShow\nLazer e hobbies · 1x\nHospedagem nas férias\nViagem · 1x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-02.jpg": {
   "desc_in": [
@@ -200,7 +199,7 @@
    "Hortifruti do Bairro Mercado · 14x Hospedagem no Ano-Novo Viagem · 1x Confraternização do trabalho Bares e restaurantes · 1x Show Lazer e hobbies · 1x Hospedagem nas férias Viagem · 1x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nHospedagem no Ano-Novo\nViagem · 1x\nConfraternização do trabalho\nBares e restaurantes · 1x\nShow\nLazer e hobbies · 1x\nHospedagem nas férias\nViagem · 1x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nHospedagem no Ano-Novo\nViagem · 1x\nConfraternização do trabalho\nBares e restaurantes · 1x\nShow\nLazer e hobbies · 1x\nHospedagem nas férias\nViagem · 1x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-03.jpg": {
   "desc_in": [
@@ -225,7 +224,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-04.jpg": {
   "desc_in": [
@@ -250,7 +249,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-05.jpg": {
   "desc_in": [
@@ -275,7 +274,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-06.jpg": {
   "desc_in": [
@@ -300,7 +299,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-07.jpg": {
   "desc_in": [
@@ -325,7 +324,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-08.jpg": {
   "desc_in": [
@@ -350,7 +349,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-09.jpg": {
   "desc_in": [
@@ -375,7 +374,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "d-desc-10.jpg": {
   "desc_in": [
@@ -390,7 +389,7 @@
    441.5,
    388,
    53,
-   "Categoria Mercado sugerida"
+   "Categoria sugerida Feira e hortifrúti"
   ],
   "ac": [
    67,
@@ -400,7 +399,7 @@
    "Hortifruti do Bairro Mercado · 14x"
   ],
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nMercado sugerida\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nsugerida\nFeira e hortifrúti\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "e-sugerida.jpg": {
   "despesa": [
@@ -431,13 +430,12 @@
    24,
    "Data"
   ],
-  "pago": null,
   "cat": [
    1,
    441.5,
    388,
    53,
-   "Categoria Mercado sugerida"
+   "Categoria sugerida Feira e hortifrúti"
   ],
   "desc": [
    1,
@@ -475,10 +473,10 @@
    "Única Fixa Parcelada"
   ],
   "sug": [
-   289.5,
-   461.5,
+   67,
+   471.5,
    53.5,
-   16,
+   15,
    "sugerida"
   ],
   "folha": [
@@ -488,18 +486,25 @@
    73,
    "Cancelar Lançar despesa"
   ],
-  "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nMercado sugerida\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa",
   "jafoi": [
    1,
    375,
    388,
    66.5,
    "Já foi pago Afeta o saldo real da conta agora"
-  ]
+  ],
+  "titulo_folha": [
+   1,
+   76,
+   388,
+   57,
+   "Nova transação"
+  ],
+  "rolagem": 0,
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nsugerida\nFeira e hortifrúti\nPago via\nConta corrente\nHortifruti do Bairro\nMercado · 14x\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nVer detalhes\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
  },
  "form_estado": {
-  "cat": "Mercado",
+  "cat": "Feira e hortifrúti",
   "valor": "18,50",
   "desc": "Hortifruti",
   "sug": true
@@ -520,63 +525,60 @@
    ""
   ],
   "resumo": [
-   29,
+   19.2,
    355.1,
-   197.3,
+   207.1,
    36,
    "14 transações · 6 pagas · 8 pendentes · 775 no histórico"
   ],
   "rolagem": 0,
-  "texto": "Transação adicionada\nTransação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações · 6 pagas · 8 pendentes · 775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Conta corrente\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nFixaAssinaturas e serviços · Conta corrente\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nFixaAssinaturas e serviços · Conta corrente\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nEducação · Conta corrente\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nFixaAssinaturas e serviços · Conta corrente\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nFixaEducação · Conta corrente\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nFixaCasa · Conta corrente\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nMercado · Conta corrente\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nTransf.Conta corrente → Reserva\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nTransporte · Conta corrente\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nMercado · Conta corrente\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
+  "texto": "Transação adicionada\nTransação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações6 pagas8 pendentes775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nConta correnteFeira e hortifrúti\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nsáb · 2 de janeiro"
  },
- "y_grupo": 1389,
+ "y_grupo": 1414.1875,
  "g-transacoes-depois.jpg": {
   "grupo": [
    15,
-   1334.6,
+   1360.2,
    360,
    49.5,
    "qui · 7 de janeiro"
   ],
   "linha": [
    81,
-   1404.5,
-   188.2,
-   16.8,
+   1422.6875,
+   60.171875,
+   16.796875,
    "Hortifruti"
   ],
+  "linha_hortifruti": [
+   15,
+   1410.6875,
+   360,
+   75.171875,
+   "Hortifruti Conta correnteFeira e hortifrúti −R$ 18,50 paga"
+  ],
   "resumo": [
-   29,
+   19.2,
    301.1,
-   197.3,
+   207.1,
    36,
    "14 transações · 6 pagas · 8 pendentes · 775 no histórico"
   ],
-  "rolagem": 1139,
-  "texto": "Transação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações · 6 pagas · 8 pendentes · 775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Conta corrente\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nFixaAssinaturas e serviços · Conta corrente\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nFixaAssinaturas e serviços · Conta corrente\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nEducação · Conta corrente\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nFixaAssinaturas e serviços · Conta corrente\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nFixaEducação · Conta corrente\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nFixaCasa · Conta corrente\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nMercado · Conta corrente\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nTransf.Conta corrente → Reserva\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nTransporte · Conta corrente\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nMercado · Conta corrente\n−R$ 402,30\npaga\nsáb · 2 de janeiro\nEditar\nExcluir\nPadaria\nBares e restaurantes · Conta corrente\n−R$ 38,50\npaga",
-  "linha_hortifruti": [
-   15,
-   1385.09375,
-   360,
-   72,
-   "Hortifruti Mercado · Conta corrente −R$ 18,50 paga"
-  ]
+  "rolagem": 1219,
+  "texto": "Transação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações6 pagas8 pendentes775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nConta correnteFeira e hortifrúti\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 402,30\npaga\nsáb · 2 de janeiro\nEditar\nExcluir\nPadaria\nConta correnteBares e restaurantes\n−R$ 38,50\npaga"
  },
- "linhas_7": [
-  "Editar Excluir Hortifruti Mercado · Conta corrente −R$ 18,50 paga"
- ],
  "h-transacoes-topo-depois.jpg": {
   "resumo": [
-   29,
+   19.2,
    355.1,
-   197.3,
+   207.1,
    36,
    "14 transações · 6 pagas · 8 pendentes · 775 no histórico"
   ],
   "rolagem": 0,
-  "texto": "Transação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações · 6 pagas · 8 pendentes · 775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Conta corrente\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nFixaAssinaturas e serviços · Conta corrente\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nFixaAssinaturas e serviços · Conta corrente\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nEducação · Conta corrente\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nFixaAssinaturas e serviços · Conta corrente\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nFixaEducação · Conta corrente\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nFixaCasa · Conta corrente\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nMercado · Conta corrente\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nTransf.Conta corrente → Reserva\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nTransporte · Conta corrente\n−R$ 392,00\npaga\nEditar\nExcluir\nMercado da Vila\nMercado · Conta corrente\n−R$ 402,30\npaga\nsáb · 2 de janeiro"
+  "texto": "Transação adicionada\nTransações\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n122.672\n,36\nem 31/01/2027\nVer detalhes\nTransações\n14 transações6 pagas8 pendentes775 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nsex · 15 de janeiro\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npendente\nter · 12 de janeiro\nEditar\nExcluir\nMaterial escolar\nConta correnteEducação\n−R$ 940,00\npendente\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npendente\ndom · 10 de janeiro\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npendente\nqui · 7 de janeiro\nEditar\nExcluir\nHortifruti\nConta correnteFeira e hortifrúti\n−R$ 18,50\npaga\nqua · 6 de janeiro\nEditar\nExcluir\nAplicação na reserva\nConta corrente→Reserva\nTransf.\nR$ 1.500,00\nter · 5 de janeiro\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 4 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 392,00\npaga\nsáb · 2 de janeiro"
  },
- "relogio": "Thu Jan 07 2027 10:00:26 GMT-0300 (Horário Padrão de Brasília)",
+ "relogio": "Thu Jan 07 2027 10:00:33 GMT-0300 (Horário Padrão de Brasília)",
  "erros": [],
  "i-computador-nova.jpg": {
   "lancar": [
@@ -602,11 +604,12 @@
   ],
   "kbd": null,
   "rolagem": 0,
-  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa"
+  "texto": "Nova transação\nDespesa\nReceita\nTransferência\nValor\nR$\n \nData\nHoje 07/01\nJá foi pago\nAfeta o saldo real da conta agora\nCategoria\nAlimentação\nPago via\nConta corrente\nRecorrência\nÚnica\nFixa\nParcelada\nCancelar\nLançar despesa\nPular para o conteúdo\n$\n$\ntimtimcash\nPREMIUM\nSalvando...\nMENU\nVisão geral\nTransações\nPendentes\n8\nFluxo\nOrçamentos\nPREMIUM\nRelatórios\nComparar\nResultado (DRE)\nInflação pessoal\nSimulação futura\nRemessas ao exterior\nImportar\nExportar\nCONFIGURAR\nContas e carteiras\nCartões de crédito\nCategorias\nPreferências\nPlanos\nCONTAS\n4\n+\nBanco na Europa\nR$ 11.525,40\nConta corrente\nR$ 26.690,86\nCorretora no exterior\nR$ 60.000,00\nReserva\nR$ 24.474,60\nTotal geral\nR$ 122.690,86\n4 contas\nMA\nMarina Alves\nmarina@exemplo.com\nMês\nAno\nPersonalizado\nJaneiro 2027\nTodas as contas\nNova\nTransações\nRealizado\nPrevisto\nAmbos\nSó o que já entrou e saiu da conta.\nInclui o que ainda está pendente de pagamento.\nO que já aconteceu, e quanto falta para o mês fechar.\nSaldo acumulado\nR$\n122.690\n,86\nem 31/01/2027\nEste mês\n+R$ 9.127,20\n↑ 8,0% no saldo\nem relação a dezembro\nReceitas\nR$\n9.960\n1 já recebida\nDespesas\nR$\n832\n,80\n3 já pagas\nResultado\nR$\n9.127\n,20\nReceitas − Despesas\nTransações\n13 transações5 pagas8 pendentes774 no histórico\nTodas as categorias\nTodas\nPagas\nPendentes\nTransferências\nData ↓\nSelecionar\nExportar\nDESCRIÇÃO\nCONTA\nVALOR\nSTATUS\nNotebook\n3/10\n27 jan 2027\n·\nCompras\nConta corrente\n−R$ 360,00\npendente\nIPVA 2027\n20 jan 2027\n·\nImpostos e Taxas\nConta corrente\n−R$ 1.236,00\npendente\nArmazenamento na nuvem\nFixa\n20 jan 2027\n·\nAssinaturas e serviços\nConta corrente\n−R$ 42,00\npendente\nStreaming de música\nFixa\n15 jan 2027\n·\nAssinaturas e serviços\nConta corrente\n−R$ 21,90\npendente\nMaterial escolar\n12 jan 2027\n·\nEducação\nConta corrente\n−R$ 940,00\npendente\nStreaming de vídeo\nFixa\n12 jan 2027\n·\nAssinaturas e serviços\nConta corrente\n−R$ 55,90\npendente\nEscola\nFixa\n10 jan 2027\n·\nEducação\nConta corrente\n−R$ 1.450,00\npendente\nAluguel\nFixa\n10 jan 2027\n·\nCasa\nConta corrente\n−R$ 2.300,00\npendente\nAplicação na reserva\nTransf.\nOntem\n·\nConta corrente\n→\nReserva\nConta corrente\nR$ 1.500,00\nSalário\nFixa\n5 jan 2027\nConta corrente\n+R$ 9.960,00\nrecebida\nCombustível\n4 jan 2027\n·\nTransporte\nConta corrente\n−R$ 392,00\npaga\nMercado da Vila\n4 jan 2027\n·\nMercado\nConta corrente\n−R$ 402,30\npaga\nPadaria\n2 jan 2027\n·\nBares e restaurantes\nConta corrente\n−R$ 38,50\npaga"
  },
  "computador_title": [
   "Lançar (Cmd+Enter)",
   "Meta+Enter Control+Enter"
  ],
- "erros_computador": []
+ "erros_computador": [],
+ "build": "2026-12-14.4"
 }
