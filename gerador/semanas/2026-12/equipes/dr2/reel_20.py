@@ -11,6 +11,7 @@ Display e a Inter; a captura entrega essas mesmas fontes, locais, e a aba sai co
 à largura da tela, com o botão "Imprimir / Salvar PDF" no canto. O aviso "Relatório de 328 transações gerado" fica na aba de origem.
 
 Telas refeitas em 21/11/2026 no build 2026-11-20.9, com a conta no Premium, porque o menu mudou com o Premium (bloco Premium com a coroa; a lista do menu é rolada até o Exportar; Preferências ganhou abas e o toque em Backup leva à seção). Roteiro, textos e tempos iguais.
+Telas refeitas de novo em 15/12/2026 no build 2026-12-14.4: a Visão geral tem o movimento do mês num cartão só, o menu ganhou a Inflação pessoal no bloco Premium e a janela Exportar mostra os períodos em grade, com o Formato à vista sem rolar (a tela 5 é igual à 4). Roteiro, textos e tempos iguais.
 
 python3 reel_20.py  |  REEL_PREVIA="0 0.5 1 3 6 10 14 18" python3 reel_20.py
 """
@@ -51,7 +52,7 @@ TODAS = c5["todas"]
 FORMATOS = uniao(c5["f_xlsx"], c5["f_pdf"], c5["f_csv"])
 PDF, BOTAO = c5["f_pdf"], c5["exportar"]
 AVISO = c7["aviso"]
-PRINT = [310.7, 819.7, 71.0, 16.0]   # botão "Imprimir / Salvar PDF" na aba do relatório (px CSS do celular)
+PRINT = C["relatorio_aba"]["imprimir"]   # botão "Imprimir / Salvar PDF" na aba do relatório (px CSS do celular), medido na captura
 BACKUP = [25, c8["backup"][1] - 14, 340, c8["baixar"][1] + c8["baixar"][3] + 14 - (c8["backup"][1] - 14)]
 
 # ---------------------------------------------------------------- tempos (s)
