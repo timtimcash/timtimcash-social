@@ -3,18 +3,20 @@
 
 Série "Comece 2027" (passo 2, O caminho), com o selo da equipe ja (equipes/ja/selo_comece2027.py, sem mudança).
 - Gancho (verde suave): "Para onde foi o seu dinheiro em janeiro?" e as 3 maiores categorias do mês até 10/01, lidas
-  na tela, em barras que crescem: Casa R$ 2.300,00, Educação R$ 1.450,00, Mercado R$ 402,30 (de R$ 4.820,00 em
-  6 categorias).
+  na tela, em barras que crescem: Casa R$ 2.300,00, Educação R$ 1.450,00, Alimentação R$ 614,80 (de R$ 4.820,00 em
+  5 categorias; no build 2026-12-14.4, Mercado e Bares e restaurantes entram no grupo Alimentação).
 - Selo (tinta): COMECE 2027 · PASSO 2 DE 4, o selo 2 e "O caminho".
 - Telas reais (captura_10.py, celular, relógio 10/01/2027 10:00, build 2026-10-19.5, conta sem mudança):
   Visão geral (Realizado, Janeiro 2027), a câmera desce até "Por categoria" (rosca "Despesas R$ 4.820,00 ·
-  6 categorias") e "Top saídas" (Casa 48%, Educação 30%, Mercado 8%, Transporte 8%, Bares e restaurantes 4%, Saúde 1%);
+  5 categorias") e "Maiores despesas" (Casa 48%, Educação 30%, Alimentação 13%, com 2 subcategorias, Transporte 8%, Saúde 1%);
   toque em "Educação" -> Transações filtrada: "2 transações · 1 paga · 1 pendente · somam R$ 2.390,00": a escola
   (R$ 1.450,00, paga em 10/01) e o material escolar (R$ 940,00, pendente, vence em 12/01).
 - A mensagem: categoria certa no lançamento é o que faz o gráfico dizer a verdade.
 - Fechamento verde: "Passo 2: o caminho. Visão geral no timtimcash."
 
 python3 reel_10.py  |  REEL_PREVIA="0 0.5 1 3 4.6 6.6 7.5 9.3 11.7 13.9 16.2 18.6" python3 reel_10.py
+
+15/12/2026: telas refeitas no build 2026-12-14.4 (captura_10.py da revisão); números, gancho e textos ajustados ao grupo Alimentação.
 """
 import os, sys
 from decimal import Decimal as D
@@ -32,31 +34,32 @@ CX = C.caixas(PASTA)
 
 # ---------------------------------------------------------------- números (conferidos contra a tela)
 VA = CX["a-visao-geral-inteira.jpg"]
-TOP = [("Casa", "casa", D("2300.00"), 48), ("Educação", "livro", D("1450.00"), 30), ("Mercado", "sacola", D("402.30"), 8)]
+TOP = [("Casa", "casa", D("2300.00"), 48), ("Educação", "livro", D("1450.00"), 30), ("Alimentação", "talher", D("614.80"), 13)]
 TOP_TELA = [r[4] for r in VA["top"]]
-assert TOP_TELA == ["Casa R$ 2.300,00 48%", "Educação R$ 1.450,00 30%", "Mercado R$ 402,30 8%", "Transporte R$ 392,00 8%",
-                    "Bares e restaurantes R$ 212,50 4%", "Saúde R$ 63,20 1%"], TOP_TELA
-TOTAL = D("2300.00") + D("1450.00") + D("402.30") + D("392.00") + D("212.50") + D("63.20")
-assert TOTAL == D("4820.00") and "Despesas\nR$ 4.820,00\n6 categorias" in VA["texto"]
+assert TOP_TELA == ["Casa R$ 2.300,00 48%", "Educação R$ 1.450,00 30%", "Alimentação 2 subcategorias R$ 614,80 13%",
+                    "Transporte R$ 392,00 8%", "Saúde R$ 63,20 1%"], TOP_TELA
+assert D("402.30") + D("212.50") == D("614.80")                      # Alimentação = Mercado + Bares e restaurantes
+TOTAL = D("2300.00") + D("1450.00") + D("614.80") + D("392.00") + D("63.20")
+assert TOTAL == D("4820.00") and "Despesas\nR$ 4.820,00\n5 categorias" in VA["texto"]
 for nome, _, v, pct in TOP:
     assert round(v / TOTAL * 100) == pct
 VB = CX["b-transacoes-educacao.jpg"]
 assert VB["resumo"][4] == "2 transações · 1 paga · 1 pendente · somam R$ 2.390,00 · 776 no histórico"
-assert [i[4] for i in VB["itens"]] == ["Material escolar Educação · Conta corrente −R$ 940,00 pendente",
-                                       "Escola FixaEducação · Conta corrente −R$ 1.450,00 paga"]
+assert [i[4] for i in VB["itens"]] == ["Material escolar Conta correnteEducação −R$ 940,00 pendente",
+                                       "Escola Conta corrente FixaEducação −R$ 1.450,00 paga"]
 assert "ter · 12 de janeiro" in VB["texto"] and "dom · 10 de janeiro" in VB["texto"] and "Janeiro 2027" in VB["texto"]
 assert D("1450.00") + D("940.00") == D("2390.00")
 assert "Jan 10 2027 10:0" in CX["relogio"] and not CX["erros"]
 
 # ---------------------------------------------------------------- caixas (px CSS da foto)
 ROSCA_TXT = VA["rosca_txt"][:4]
-ROSCA = [ROSCA_TXT[0] - 32, ROSCA_TXT[1] - 46, ROSCA_TXT[2] + 64, ROSCA_TXT[3] + 54]   # "Despesas / R$ 4.820,00 / 6 categorias"
+ROSCA = [ROSCA_TXT[0] - 32, ROSCA_TXT[1] - 46, ROSCA_TXT[2] + 64, ROSCA_TXT[3] + 54]   # "Despesas / R$ 4.820,00 / 5 categorias"
 TOP3 = C.uniao(*[r[:4] for r in VA["top"][:3]])
 EDU = VA["top"][1][:4]
 RESUMO = VB["resumo"][:4]
 ITENS = C.uniao(*[i[:4] for i in VB["itens"]])
 Y_ROSCA = round(VA["canvas"][1][1] + VA["canvas"][1][3] / 2 - 40, 1)     # centro da câmera na rosca
-Y_TOP = round(TOP3[1] + 130, 1)                                            # centro da câmera em Top saídas
+Y_TOP = round(TOP3[1] + 130, 1)                                            # centro da câmera em Maiores despesas
 
 # ---------------------------------------------------------------- tempos (s)
 H_SAI, S_SAI = 3.55, 5.4
@@ -73,7 +76,7 @@ EXTRA = K.aneis("aRosca", "aTop", "aResumo", "aItens") + K.toques("tEdu")
 ICONES = {
     "casa": '<path d="M4 11.2L12 4.5l8 6.7"/><path d="M6.2 9.6V19.5h11.6V9.6"/><path d="M10.2 19.5v-5.2h3.6v5.2"/>',
     "livro": '<path d="M4.5 5.5c2.6-.9 5.1-.6 7.5 1v13c-2.4-1.6-4.9-1.9-7.5-1z"/><path d="M19.5 5.5c-2.6-.9-5.1-.6-7.5 1v13c2.4-1.6 4.9-1.9 7.5-1z"/>',
-    "sacola": '<path d="M5.5 8.5h13l-1 11h-11z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/>',
+    "talher": '<path d="M7 3.5v6.2M4.8 3.5v4.4a2.2 2.2 0 0 0 4.4 0V3.5M7 10.1v10.4"/><path d="M17 20.5V3.5c-2.1 1.2-3.3 3.6-3.3 6.6v3.6H17"/>',
 }
 def icone(k, tam=40, cor=A.BRAND_DEEP):
     return (f'<svg width="{tam}" height="{tam}" viewBox="0 0 24 24" fill="none" stroke="{cor}" stroke-width="2.1" stroke-linecap="round" '
@@ -132,7 +135,7 @@ SETA = (f'<svg width="80" height="120" viewBox="0 0 80 120" fill="none" stroke="
 CORPO = f"""
 <div class="cena papel" id="telas">
   <div class="tit" id="t1">Na <b>Visão geral</b>, desça até <b>Por categoria</b>.</div>
-  <div class="tit" id="t2"><b>Top saídas</b>: as maiores despesas do mês.</div>
+  <div class="tit" id="t2"><b>Maiores despesas</b>: o que mais pesou no mês.</div>
   <div class="tit" id="t3">Toque numa categoria: aparecem os <b>lançamentos</b> dela.</div>
   <div class="tit" id="t4">A escola já saiu. O <b>material escolar</b> vence dia 12.</div>
   <div class="nota" id="nota">{K.NOTA}</div>
@@ -143,7 +146,7 @@ CORPO = f"""
     <div class="seta">{SETA}</div>
     <div class="tag"><span>{check(A.BRAND_DARK, 48)}Educação</span></div>
   </div>
-  <div id="cap">Cada lançamento na sua categoria. É assim que Por categoria e Top saídas acertam.</div>
+  <div id="cap">Cada lançamento na sua categoria. É assim que Por categoria e Maiores despesas acertam.</div>
 </div>
 
 <div class="cena tinta" id="s">
@@ -156,7 +159,7 @@ CORPO = f"""
 <div class="cena suave" id="h">
   <div id="q">Para onde foi o seu dinheiro <b>em janeiro?</b></div>
   {barras()}
-  <div id="ctx">Até 10/01, no exemplo: <b>R$ 4.820,00</b> em 6 categorias.</div>
+  <div id="ctx">Até 10/01, no exemplo: <b>R$ 4.820,00</b> em 5 categorias.</div>
 </div>
 
 {K.fim("Passo 2: o caminho. Visão geral no timtimcash.")}
