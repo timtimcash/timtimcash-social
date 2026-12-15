@@ -561,7 +561,7 @@ for trecho in ["SUAS METAS", "Receita guardada", "20%", "Reserva de emergência"
 assert q1(D("1862.02") / D("10281.67") * 100) == D("18.1")
 _m21 = CX["21b"]["itens"][0]
 assert _m21[0] == "Mercado | R$ 1.307 de R$ 2.000 | 65% | no ritmo, fecha em | R$ 1.930 | NO LIMITE", _m21
-assert "21 de 31 dias · 68% do período" in CX["21b"]["texto"]
+assert "21 de 31 dias" in CX["21b"]["texto"] and "68% do período" in CX["21b"]["texto"]   # build 2026-12-14.4: em linhas separadas
 _t21c = CX["21c"]["texto"]
 for trecho in ["Cenário base", "Novembro de 2027", "Saldo em nov/27\nR$35.540", "+R$ 1.780 por mês · 12 me"]:
     assert trecho in _t21c, trecho
@@ -815,7 +815,8 @@ def post_viagem():
     c = CX["23"]
     bd = tela(P23, "celular-definir-orcamentos-viagem.png")
     sy = c["scrollY"]
-    rec = recorte(bd, px(c["titulo"][1] - 20 - sy), px(c["semmov"][3] + 12 - sy), largura=650, x0=px(4), x1=px(386))
+    # build 2026-12-14.4: a folha ganhou o seletor de Nível; o recorte vai do título até a linha da Viagem
+    rec = recorte(bd, px(c["titulo"][1] - 20 - sy), px(c["viagem_linha"][3] + 10 - sy), largura=550, x0=px(4), x1=px(386))
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>No timtimcash</div>
 <div class='h3'>Um teto para a viagem.</div>

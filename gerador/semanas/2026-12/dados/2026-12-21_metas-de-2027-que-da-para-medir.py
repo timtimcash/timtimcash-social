@@ -10,7 +10,8 @@ N/base_app (build 2026-10-16.1), relógio em 21/12/2026 10:00 (celular):
 - Simulação futura › "Cenário base" › "1 ano" (até novembro de 2027) › "Definir uma meta" com R$ 35.000, pela interface e só na sessão
   do navegador (o Supabase da cópia é falso e não grava): "Saldo em nov/27 R$ 35.540", "+R$ 1.780 por mês · 12 meses",
   "Meta R$ 35 mil · atinge em nov/27". A conta não muda; o cenário salvo continua com o horizonte de set/27 e sem meta
-  (o Reel de 30/12, da equipe dr2, usa a Simulação: o horizonte e a meta deste post não valem para ele)."""
+  (o Reel de 30/12, da equipe dr2, usa a Simulação: o horizonte e a meta deste post não valem para ele).
+15/12/2026 · build 2026-12-14.4: as telas de Orçamentos (slide 4) e da Simulação futura (slide 5) refeitas na mesma conta, com o mesmo relógio e a mesma janela (dez14/dez/captura_dez.py); as caixas novas estão em equipes/dc2/caixas.json (_build)."""
 
 POST = {
     "pasta": "2026-12-21_metas-de-2027-que-da-para-medir",

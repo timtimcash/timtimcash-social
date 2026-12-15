@@ -15,7 +15,8 @@ Contas: US$ 1.000 × R$ 5,05 = R$ 5.050,00; IOF de 3,5% = R$ 176,75; total R$ 5.
 R$ 5.330,25 e R$ 5.433,75 (+R$ 103,50 e +R$ 207,00; cada R$ 0,10 no câmbio custa R$ 100 + 3,5% = R$ 103,50 em US$ 1.000).
 Tela real nova em saida/2026-12-23_viagem-para-fora-o-iof/telas/, capturada por equipes/dc2/captura.py na conta de N/base_app
 (build 2026-10-16.1), relógio em 23/12/2026 10:00: Orçamentos › "Definir limites", busca "Viagem" e R$ 5.300,00 digitados,
-sem salvar (a conta não muda). R$ 5.300 = os US$ 1.000 do exemplo com IOF (R$ 5.226,75), arredondados para cima."""
+sem salvar (a conta não muda). R$ 5.300 = os US$ 1.000 do exemplo com IOF (R$ 5.226,75), arredondados para cima.
+15/12/2026 · build 2026-12-14.4: a tela de Definir orçamentos (slide 6), agora com o seletor de Nível, refeita na mesma conta, com o mesmo relógio e a mesma janela (dez14/dez/captura_dez.py); as caixas novas estão em equipes/dc2/caixas.json (_build)."""
 
 POST = {
     "pasta": "2026-12-23_viagem-para-fora-o-iof",
@@ -36,7 +37,7 @@ POST = {
         "A CONTA DO IOF · US$ 1.000 a R$ 5,05: R$ 176,75 de IOF. · US$ 1.000 × R$ 5,05 = R$ 5.050,00; + IOF de 3,5% R$ 176,75; Total R$ 5.226,75. O MESMO IOF EM QUALQUER FORMA: cartão, espécie, pré-pago e conta lá fora, R$ 176,75 cada. · Nota: Exemplo: câmbio de R$ 5,05, sem tarifas.",
         "O QUE MUDA · O câmbio e as tarifas. · Cada R$ 0,10 a mais no câmbio custa R$ 103,50 a mais em US$ 1.000, já com o IOF. · Câmbio R$ 5,05, total com IOF R$ 5.226,75 (a base); R$ 5,15, R$ 5.330,25, +R$ 103,50; R$ 5,25, R$ 5.433,75, +R$ 207,00 (barras em coral). · Nota: Câmbios hipotéticos, só para comparar; sem tarifas.",
         "ANTES DE COMPRAR · Compare o VET. · Peças: câmbio + tarifas + IOF = VET. Citação: “O Valor Efetivo Total (VET) representa o custo de uma operação de câmbio em reais por moeda estrangeira, englobando a taxa de câmbio, as tarifas e tributos incidentes sobre essa operação.” Banco Central, Ranking do VET. Caixa âmbar: No ranking, o Banco Central mostra o VET médio de cada instituição. Os valores são de meses anteriores: confira o de hoje antes de comprar.",
-        "NO TIMTIMCASH · Um teto para a viagem. · Em Orçamentos, Definir limites: busque Viagem. Os US$ 1.000 com IOF, e uma folga, dão R$ 5.300. · Tela real no celular (relógio em 23/12/2026, sem salvar): Definir orçamentos, “Limite mensal de despesa e meta mensal de receita”, Despesas, busca “Viagem”, 21 categorias; Viagem, média R$ 640, R$ 5.300,00, usar R$ 700; 8 categorias sem movimento em 12 meses. · Nota: Tela real do timtimcash, com dados de exemplo.",
+        "NO TIMTIMCASH · Um teto para a viagem. · Em Orçamentos, Definir limites: busque Viagem. Os US$ 1.000 com IOF, e uma folga, dão R$ 5.300. · Tela real no celular (relógio em 23/12/2026, sem salvar): Definir orçamentos, “Limite mensal de despesa e meta mensal de receita”, Despesas, Nível: Nos grupos, busca “Viagem”, 19 grupos; Viagem, média R$ 640, R$ 5.300,00, usar R$ 700. · Nota: Tela real do timtimcash, com dados de exemplo.",
         "Fechamento (fundo verde) · Viaje com um teto. · Orçamentos no timtimcash. No plano Grátis, no computador ou no celular. · Botão: Link na bio.",
     ],
     "legenda": (
@@ -64,7 +65,7 @@ POST = {
         "A conta do IOF: US$ 1.000 a R$ 5,05 pagam R$ 176,75 de IOF. US$ 1.000 vezes R$ 5,05 dão R$ 5.050,00; mais o IOF de 3,5%, R$ 176,75; total de R$ 5.226,75. O mesmo IOF em qualquer forma: cartão, espécie, pré-pago e conta lá fora, R$ 176,75 cada. Exemplo sem tarifas.",
         "O que muda: o câmbio e as tarifas. Cada R$ 0,10 a mais no câmbio custa R$ 103,50 a mais em US$ 1.000, já com o IOF. Com câmbio de R$ 5,05, o total com IOF é de R$ 5.226,75, a base; com R$ 5,15, R$ 5.330,25, mais R$ 103,50; com R$ 5,25, R$ 5.433,75, mais R$ 207,00. Câmbios hipotéticos, sem tarifas.",
         "Antes de comprar, compare o VET: câmbio mais tarifas mais IOF é igual ao VET. Citação do Banco Central: o Valor Efetivo Total, VET, representa o custo de uma operação de câmbio em reais por moeda estrangeira, englobando a taxa de câmbio, as tarifas e tributos incidentes sobre essa operação. No ranking, o Banco Central mostra o VET médio de cada instituição; os valores são de meses anteriores, então confira o de hoje antes de comprar.",
-        "No timtimcash, um teto para a viagem. Em Orçamentos, Definir limites: busque Viagem; os US$ 1.000 com IOF, e uma folga, dão R$ 5.300. Tela real no celular, com dados de exemplo: Definir orçamentos, aba Despesas, busca por Viagem; a categoria Viagem, com média de R$ 640, recebe o limite de R$ 5.300,00.",
+        "No timtimcash, um teto para a viagem. Em Orçamentos, Definir limites: busque Viagem; os US$ 1.000 com IOF, e uma folga, dão R$ 5.300. Tela real no celular, com dados de exemplo: Definir orçamentos, aba Despesas, nível Nos grupos, busca por Viagem; o grupo Viagem, com média de R$ 640, recebe o limite de R$ 5.300,00.",
         "Viaje com um teto. Orçamentos no timtimcash. No plano Grátis, no computador ou no celular. Link na bio.",
     ],
     "fontes": [

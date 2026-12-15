@@ -445,92 +445,51 @@
  "21b": {
   "progresso": [
    29,
-   1039.5,
+   1044,
    197.3,
-   1062
+   1066.5
   ],
-  "no_limite": [
-   29,
-   1206,
-   91.1,
-   1222.5
-  ],
-  "tranquilas": [
-   29,
-   1371.5,
-   107.9,
-   1388
-  ],
-  "legenda": null,
   "itens": [
    [
     "Mercado | R$ 1.307 de R$ 2.000 | 65% | no ritmo, fecha em | R$ 1.930 | NO LIMITE",
     29,
-    1239,
+    1231,
     361,
-    1342
+    1334
    ],
    [
     "Bares e restaurantes | R$ 304 de R$ 600 | 51% | no ritmo, fecha em | R$ 449 | 75% DO LIMITE",
     29,
-    1404,
+    1396.5,
     361,
-    1507
+    1499.5
    ],
    [
     "Transporte | R$ 910 de R$ 1.950 | 47% | no ritmo, fecha em | R$ 1.343 | 69% DO LIMITE",
     29,
-    1521,
+    1513.5,
     361,
-    1624
+    1616.5
    ],
    [
     "Saúde | R$ 66 de R$ 500 | 13% | no ritmo, fecha em | R$ 98 | 20% DO LIMITE",
     29,
-    1638,
+    1630.5,
     361,
-    1741
+    1733.5
    ],
    [
     "Lazer e hobbies | R$ 0 de R$ 400 | 0%",
     29,
-    1755,
+    1747.5,
     361,
-    1826
+    1818.5
    ]
   ],
-  "grupos": [
-   [
-    "No limite",
-    29,
-    1206,
-    91,
-    1223
-   ],
-   [
-    "no limite",
-    185,
-    1312,
-    256,
-    1329
-   ],
-   [
-    "Tranquilas",
-    29,
-    1372,
-    108,
-    1388
-   ]
-  ],
-  "texto": "Orçamentos\nDezembro 2026\nTodas\nas contas\nGasto total no período\nR$7.711\nDezembro 2026\n21 de 31 dias · 68% do período\n48% do limite\n68% do período\nR$ 2.588,90 no orçamento de R$ 5.450,00\nR$ 5.122,10 sem limite · 66% do gasto · 5 categorias\nLimite definido\nR$ 5.450,00\n5 de 10 categorias\nUsado do limite\nR$ 2.588,90\n48% do limite · o período está em 68%\nSobra do limite\nR$ 2.861,10\nR$ 286 por dia nos 10 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 5.122,10 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nCasa\nR$ 2.300\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nEducação\nR$ 1.450\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.500\noutro valor\nPresentes e doações\nR$ 972\nno período\nsugestão pela média de 2 meses\nUsar\nR$ 580\noutro valor\nProgresso por categoria\nDezembro 2026 · 5 categorias\nRisco\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 21 de 31 do período), e a barra à esquerda dela está dentro do ritmo\nNO LIMITE\n1 categoria\n= hoje\nMercado\nR$ 1.307 de R$ 2.000\n65%\nno ritmo, fecha em\nR$ 1.930\nNO LIMITE\nTRANQUILAS\n4 categorias\n= hoje\nBares e restaurantes\nR$ 304 de R$ 600\n51%\nno ritmo, fecha em\nR$ 449\n75% DO LIMITE\nTransporte\nR$ 910 de R$ 1.950\n47%\nno ritmo, fecha em\nR$ 1.343\n69% DO LIMITE\nSaúde\nR$ 66 de R$ 500\n13%\nno ritmo, fecha em\nR$ 98\n20% DO LIMITE\nLazer e hobbies\nR$ 0 de R$ 400\n0%\nMostrar as outras 5 categorias com gasto e sem limite"
+  "texto": "Orçamentos\nDezembro 2026\nTodas\nas contas\nGasto total no período\nR$7.711\nDezembro 2026\n21 de 31 dias\n48% do limite\n68% do período\nR$ 2.588,90 no orçamento de R$ 5.450,00\nR$ 5.122,10 sem limite · 66% do gasto · 6 categorias\nLimite definido\nR$ 5.450,00\n5 de 12 categorias\nUsado do limite\nR$ 2.588,90\n48% do limite · o período está em 68%\nSobra do limite\nR$ 2.861,10\nR$ 286 por dia nos 10 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 5.122,10 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nCasa\nR$ 2.300\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nAlimentação\nR$ 1.612\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.200\noutro valor\nEducação\nR$ 1.450\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.500\noutro valor\nProgresso por categoria\nDezembro 2026 · 5 categorias\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 21 de 31 do período), e a barra à esquerda dela está dentro do ritmo\nNO LIMITE\n1 categoria\n= hoje\nMercado\nR$ 1.307 de R$ 2.000\n65%\nno ritmo, fecha em\nR$ 1.930\nNO LIMITE\nTRANQUILAS\n4 categorias\n= hoje\nBares e restaurantes\nR$ 304 de R$ 600\n51%\nno ritmo, fecha em\nR$ 449\n75% DO LIMITE\nTransporte\nR$ 910 de R$ 1.950\n47%\nno ritmo, fecha em\nR$ 1.343\n69% DO LIMITE\nSaúde\nR$ 66 de R$ 500\n13%\nno ritmo, fecha em\nR$ 98\n20% DO LIMITE\nLazer e hobbies\nR$ 0 de R$ 400\n0%\nMostrar as outras 6 categorias com gasto e sem limite",
+  "_build": "2026-12-14.4 · recapturado em 15/12/2026"
  },
  "21c": {
-  "saldo_em": [
-   29,
-   1740,
-   361,
-   1759.5
-  ],
   "pill": [
    29,
    1832,
@@ -543,22 +502,13 @@
    361,
    2080
   ],
-  "ese": null,
-  "cruza": null,
-  "horizonte": null,
-  "titulo": [
-   29,
-   140,
-   155,
-   170
-  ],
   "cadeia": [
    [
     "BUTTON",
     "sim-meta-pill",
     29,
     1832,
-    242,
+    242.4,
     1856
    ],
    [
@@ -583,7 +533,7 @@
     14,
     1725,
     376,
-    3261
+    3262.5
    ],
    [
     "DIV",
@@ -591,7 +541,7 @@
     14,
     1725,
     376,
-    3261
+    3262.5
    ],
    [
     "DIV",
@@ -599,7 +549,7 @@
     14,
     125,
     376,
-    3261
+    3262.5
    ],
    [
     "DIV",
@@ -607,7 +557,7 @@
     14,
     84,
     376,
-    3307
+    3308.5
    ],
    [
     "DIV",
@@ -615,7 +565,7 @@
     0,
     66,
     390,
-    3403
+    3404.5
    ],
    [
     "MAIN",
@@ -623,7 +573,7 @@
     0,
     8,
     390,
-    3403
+    3404.5
    ],
    [
     "DIV",
@@ -631,7 +581,7 @@
     0,
     8,
     390,
-    3403
+    3404.5
    ],
    [
     "DIV",
@@ -639,42 +589,18 @@
     0,
     8,
     390,
-    3403
+    3404.5
    ]
   ],
-  "texto": "Simulação futura\nCenários\nCenário base\n6 meses\n1 ano\n2 anos\n5 anos\nNovembro de 2027\nSaldo de partida\nSaldo atual no timtimcash\nValor manual\nDe quanto este cenário parte\nR$\nHoje o timtimcash soma R$ 116.531,56 em todas as contas\nReceitas estimadas / mês\nR$ 9.960\nEstes valores se repetem todo mês até novembro de 2027, menos nos meses que você ajustar.\nSalário\nR$\nAdicionar receita\nPreencher com média\nDespesas estimadas / mês\nR$ 7.780\nEstes valores se repetem todo mês até novembro de 2027, menos nos meses que você ajustar.\n3 categorias respondem por 70% da despesa do cenário. Mexer nelas muda o resultado; nas outras 4, quase não.\nCasa\n30% da despesa\nR$\nMercado\n22%\nR$\nEducação\n19%\nR$\nTransporte\n16%\nR$\nBares e restaurantes\n9%\nR$\nSaúde\n4%\nR$\nAssinaturas e serviços\n2%\nR$\nImpostos e Taxas\n1 ajuste · jan/27\nR$\nAdicionar despesa\nPreencher com média\nSaldo em nov/27\nR$35.540\n+R$ 1.780 por mês · 12 meses\nMeta R$ 35 mil · atinge em nov/27\nE se…\nTesta um susto sobre o cenário, sem alterar nada.\nReceita −10%\nDespesa +10%\nPerde a maior renda\nInflação 5% a.a.\nOutro valor\nCruza R$ 20 mil em abr/27\nCruza R$ 30 mil em set/27\nReceitas / mês\nR$ 9.960\nDespesas / mês\nR$ 7.780\nPlano contra realidade\nquanto o cenário conta que sobre por mês, e quanto sobrou de fato\nO PLANO PREVÊ\n+R$ 2.180\npor mês\n×\nACONTECEU\n+R$ 2.464\nmédia de 6 meses\njun\njul\nago\nset\nout\nnov\nprevisto\nreal\nSobra R$ 284 por mês a mais que o plano previa (13% acima).\nMês mais distante: jul/26, que fechou +R$ 1.339 contra +R$ 2.180 previstos.\nNesse ritmo real a meta de R$ 35 mil antecipa 3 meses: ago/27 no lugar de nov/27.\nAjustar o plano pelo real\nSaldo de partida\nR$ 14.180\ndez/26\n+R$ 2.180\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo em dez/26: R$ 16.360\njan/271 AJUSTE\n−R$ 2.620\nR$ 9.960 entra\nR$ 12.580 sai\nsaldo em jan/27: R$ 13.740\nfev/27 a out/279 MESES\n+R$ 2.180/mês\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo em out/27: R$ 33.360\nnov/27\nR$ 35.540\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo projetado no horizonte"
+  "texto": "Simulação futura\nCenários\nCenário base\n6 meses\n1 ano\n2 anos\n5 anos\nNovembro de 2027\nSaldo de partida\nSaldo atual no timtimcash\nValor manual\nDe quanto este cenário parte\nR$\nHoje o timtimcash soma R$ 116.531,56 em todas as contas\nReceitas estimadas / mês\nR$ 9.960\nEstes valores se repetem todo mês até novembro de 2027, menos nos meses que você ajustar.\nSalário\nR$\nAdicionar receita\nPreencher com média\nDespesas estimadas / mês\nR$ 7.780\nEstes valores se repetem todo mês até novembro de 2027, menos nos meses que você ajustar.\n3 categorias respondem por 70% da despesa do cenário. Mexer nelas muda o resultado; nas outras 4, quase não.\nCasa\n30% da despesa\nR$\nMercado\n22%\nR$\nEducação\n19%\nR$\nTransporte\n16%\nR$\nBares e restaurantes\n9%\nR$\nSaúde\n4%\nR$\nAssinaturas e serviços\n2%\nR$\nImpostos e Taxas\n1 ajuste · jan/27\nR$\nAdicionar despesa\nPreencher com média\nSaldo em nov/27\nR$35.540\n+R$ 1.780 por mês · 12 meses\nMeta R$ 35 mil · atinge em nov/27\nE se…\nTesta um susto sobre o cenário, sem alterar nada.\nReceita −10%\nDespesa +10%\nPerde a maior renda\nInflação 5% a.a.\nOutro valor\nCruza R$ 20 mil em abr/27\nCruza R$ 30 mil em set/27\nReceitas / mês\nR$ 9.960\nDespesas / mês\nR$ 7.780\nPlano contra realidade\nquanto o cenário conta que sobre por mês, e quanto sobrou de fato\nO plano prevê\n+R$ 2.180\npor mês\n×\nAconteceu\n+R$ 2.464\nmédia de 6 meses\njun\njul\nago\nset\nout\nnov\nprevisto\nreal\nSobra R$ 284 por mês a mais que o plano previa (13% acima).\nMês mais distante: jul/26, que fechou +R$ 1.339 contra +R$ 2.180 previstos.\nNesse ritmo real a meta de R$ 35 mil antecipa 3 meses: ago/27 no lugar de nov/27.\nAjustar o plano pelo real\nSaldo de partida\nR$ 14.180\ndez/26\n+R$ 2.180\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo em dez/26: R$ 16.360\njan/271 AJUSTE\n−R$ 2.620\nR$ 9.960 entra\nR$ 12.580 sai\nsaldo em jan/27: R$ 13.740\nfev/27 a out/279 MESES\n+R$ 2.180/mês\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo em out/27: R$ 33.360\nnov/27\nR$ 35.540\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo projetado no horizonte",
+  "_build": "2026-12-14.4 · recapturado em 15/12/2026"
  },
  "23": {
-  "modal": null,
   "titulo": [
    17,
-   860.5,
-   305,
-   890.5
-  ],
-  "abas": [
-   19,
-   936.5,
-   371,
-   976.5
-  ],
-  "busca": [
-   -5,
-   968.5,
-   395,
-   1039.5
-  ],
-  "viagem": [
-   62,
-   1110,
-   234,
-   1129.5
-  ],
-  "campo": [
-   243,
-   1095.5,
-   365,
-   1143.5
+   743.5,
+   305.0,
+   773.5
   ],
   "semmov": [
    17,
@@ -682,123 +608,88 @@
    373,
    1223.5
   ],
-  "total": [
-   1,
-   1237.5,
-   389,
-   1321
-  ],
-  "rodape": [
-   1,
-   1321,
-   389,
-   1400
-  ],
   "campo_valor": "R$ 5.300,00",
-  "texto": "Definir orçamentos\nLimite mensal de despesa e meta mensal de receita\nDespesas\nReceitas\n21 categorias\nPreencher em lote\nViagem\nmédia R$ 640\nusar R$ 700\n8 categorias sem movimento em 12 meses\nmostrar\nLIMITE TOTAL POR MÊS\n6 categorias\nR$ 10.750,00\n+R$ 6.047,97 129% acima da média de 12 meses\nCancelar\nSalvar",
-  "scrollY": 0
+  "texto": "Definir orçamentos\nLimite mensal de despesa e meta mensal de receita\nDespesas\nReceitas\nNível\nNos grupos\nNas subcategorias\nO limite de cada grupo já cobre o gasto das subcategorias dele. As subcategorias ficam só de consulta.\n19 grupos\nPreencher em lote\nViagem\nmédia R$ 640\nusar R$ 700\n8 categorias sem movimento em 12 meses\nmostrar\nLIMITE TOTAL POR MÊS\n4 grupos\nR$ 8.150,00\n+R$ 5.638,24 224% acima da média de 12 meses\nCancelar\nSalvar",
+  "scrollY": 0,
+  "viagem_linha": [
+   17,
+   1085.5,
+   373,
+   1176.5
+  ],
+  "_build": "2026-12-14.4 · recapturado em 15/12/2026"
  },
  "28a": {
   "titulo": [
    29,
-   2109.5,
-   241,
-   2132
+   2226.5,
+   241.0,
+   2249
   ],
   "editar": [
    29,
-   2174,
+   2291,
    166.1,
-   2204
-  ],
-  "a2023": [
-   29,
-   2251.8,
-   287.6,
-   2274.3
-  ],
-  "a2025": [
-   29,
-   2506.8,
-   277.8,
-   2529.3
-  ],
-  "a2026": null,
-  "desde": [
-   29,
-   2774.8,
-   277.8,
-   2794.3
-  ],
-  "nota": [
-   29,
-   2950,
-   361,
-   3016
-  ],
-  "leg": [
-   29,
-   2892,
-   361,
-   2937
+   2321
   ],
   "painel": [
    14,
-   2095,
+   2211.5,
    376,
-   3031
+   3145.5
   ],
-  "texto": "Rendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\naté hoje\n+3,0%\n+350,00\n−6,2%\n−R$ 4.067,86\nhoje 13.310,00\nDesde 2023\n+3,6%\n+1.310,00\n+4,0%\n+R$ 7.235,46\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.",
+  "texto": "Remessas\nDezembro 2026\nTodas\nas contas\n🇺🇸 USD\n🇪🇺 EUR\nInvestido no exterior\n🇺🇸\nEstados Unidos\nno patrimônio · conta de destino\nUS$13.310 na carteira hoje\n+US$ 1.310,00\n+10,9% em US$\n+R$ 7.235,46\n+12,1% em R$\nR$ 67.235,47 ao câmbio de hoje (R$ 5,0515)\nAtualizar\n· há 28 dias\nResgate\nNova remessa\nDe onde veio o resultado em reais\nRendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou.\n60 mil\nvocê enviou\n+6,6 mil\nrendimento\n+618\nefeito do câmbio\n67,2 mil\nhoje\nOs investimentos renderam +US$ 1.310,00 (+10,9%). O câmbio subiu 1,0% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,0515) e somou R$ 618. Sobrou +R$ 7.235,46 (+12,1%).\nCâmbio: onde você está\nO equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo.\nR$ 5,0515\nhoje\nR$ 4,5079\nR$ 5,00\nNo equilíbrio (R$ 4,5079)\nR$ 0\nHoje (R$ 5,0515)\n+R$ 7.235,46\nNo seu médio (R$ 5,00)\n+R$ 6.550,00\nResultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda.\nA jornada, desde jul/23\nO afastamento entre o degrau e a trajetória é o rendimento.\nenviado acumulado\ntrajetória na taxa medida\nvalor informado\n0\n5 mil\n10 mil\njul/23\nmar/25\nnov/26\nUS$ 13.310\nenviados: US$ 12.000\nPrimeira remessa\n12/07/2023\n3 anos atrás\nEnvios\n3\na cada 14 meses, em média\nMaior envio\nUS$ 4.000,00\n12/07/2023\nMédia por envio\nUS$ 4.000,00\nO degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 30/11/2026.\nRitmo do retorno\nTIR (taxa interna de retorno) das datas reais\nno período\nao ano\nao mês\n12,8%\nna moeda\n+US$ 1.310,00\nno total\n14,2%\nem reais\n+R$ 7.235,46\nno total\nDe 12/07/2023 a 30/11/2026 (3,4 anos) · capital médio US$ 10.295,88 (R$ 51.388,52)\nComo o retorno é calculado\nRendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\naté hoje\n+3,0%\n+350,00\n−6,2%\n−R$ 4.067,86\nhoje 13.310,00\nDesde 2023\n+3,6%\n+1.310,00\n+4,0%\n+R$ 7.235,46\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.\nRemetido\nUS$ 12.000,00\n3 remessas · desde jul/23\nCusto total\nR$ 60.000,00\ntudo que saiu do Brasil, com IOF\nCâmbio médio efetivo\nR$ 5,0000\ncom IOF · sem IOF R$ 5,0000\nIOF pago\nR$ 0,00\n0,00% do valor enviado\nRemessas\n3 envios · o câmbio efetivo já inclui o IOF · planilha modelo\nPor remessa\nPor ano\nExcluir as de USD\nA coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,0515 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento.\n18/04/2024\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 5,1000\nR$ 20.400,00\nR$ 20.206,00\n−1,0%\n32,3 meses\n14/03/2024\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 5,0000\nR$ 20.000,00\nR$ 20.206,00\n+1,0%\n33,5 meses\n12/07/2023\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 4,9000\nR$ 19.600,00\nR$ 20.206,00\n+3,1%\n41,6 meses\nTotal\n3 remessas\nUS$ 12.000,00\nR$ 60.000,00\nR$ 60.618,00\n+1,0%",
   "linhas": [
    [
     "rya-r",
-    "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
+    "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
     29,
-    2232,
+    2337,
     361,
-    2360
+    2470.5
    ],
    [
     "rya-r",
-    "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
+    "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
     29,
-    2360,
+    2470.5,
     361,
-    2487
+    2604
    ],
    [
     "rya-r",
     "2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00",
     29,
-    2487,
+    2604,
     361,
-    2615
+    2737.5
    ],
    [
     "rya-r corrente",
     "2026 | até hoje | +3,0% | +350,00 | −6,2% | −R$ 4.067,86 | hoje 13.310,00",
     29,
-    2615,
+    2737.5,
     361,
-    2743
+    2871
    ],
    [
     "rya-r rya-tot",
     "Desde 2023 | +3,6% | +1.310,00 | +4,0% | +R$ 7.235,46 | as taxas ao ano que o painel de rendimento já mostra",
     29,
-    2753,
+    2881,
     361,
-    2880
+    2994.5
    ],
    [
     "rya-leg",
     "a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34%",
     29,
-    2892,
+    3006.5,
     361,
-    2937
+    3051.5
    ]
-  ]
+  ],
+  "_build": "2026-12-14.4 · recapturado em 15/12/2026"
  },
  "28b": {
   "modal": null,
