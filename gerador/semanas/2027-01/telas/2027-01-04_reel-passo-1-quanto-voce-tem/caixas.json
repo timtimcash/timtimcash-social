@@ -9,13 +9,13 @@
   ],
   "patrimonio": [
    31,
-   312,
-   328,
+   312.3,
+   103.1,
    18,
    "4 contas somadas"
   ],
   "rolagem": 0,
-  "texto": "Realizado\nPrevisto\nAmbos\nPatrimônio\nR$\n112.730\n,86\nqueda de\n0,7% em relação a dez/26\n4 contas somadas\nFev/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nSem receitas no período\n100%\nReceitas R$ 0,00\nDespesas R$ 832,80\nResultado negativo do período\nR$ 832,80\nReceitas\nR$ 0\nqueda de\n100,0%\nDespesas\nR$ 832\nqueda de\n90,2%\nResultado\n−R$ 832\nqueda de\n140,9%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\nR$ 10.524,45\nDespesas\nR$ 8.487,89\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.524,45\nJan/26 a Dez/26 · meses fechados\n↓ 100,0% (este mês vs média)\nDespesa média\nR$ 8.487,89\nJan/26 a Dez/26 · meses fechados\n↓ 90,2% (este mês vs média)\nSaldo acumulado\nR$ 112.730,86\n+R$ 22.115,86\nFev/26\nJan/27\nReserva financeira\n13,3\nmeses\nR$ 112.730,86 ÷ R$ 8.487,89/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nPeríodo global\nDespesas\nR$ 832,80\n2 categorias\nMaiores despesas\nDo período\nAlimentação\n2 subcategorias\nR$ 440,80 53%\nTransporte\nR$ 392,00 47%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 112.730,86\nPOSITIVAS\nR$ 112.730,86\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 22.974,60\nConta corrente\nR$ 18.230,86\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nqua · 20 de janeiro\nsex · 15 de janeiro\nter · 12 de janeiro\ndom · 10 de janeiro"
+  "texto": "Realizado\nPrevisto\nAmbos\nPatrimônio\nR$\n112.730\n,86\nqueda de\n0,7% em relação a dez/26\n4 contas somadas\nalta de\n24,4% desde fev/26\nFev/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nSem receitas no período\n100%\nReceitas\nR$ 0,00\nqueda de\n100,0%\nDespesas\nR$ 832,80\nqueda de\n90,2%\nResultado negativo do período\nR$ 832,80\nqueda de\n140,9%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\nR$ 10.524,45\nDespesas\nR$ 8.487,89\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.524,45\nJan/26 a Dez/26 · meses fechados\n↓ 100,0% (este mês vs média)\nDespesa média\nR$ 8.487,89\nJan/26 a Dez/26 · meses fechados\n↓ 90,2% (este mês vs média)\nSaldo acumulado\nR$ 112.730,86\n+R$ 22.115,86\nFev/26\nJan/27\nReserva financeira\n13,3\nmeses\nR$ 112.730,86 ÷ R$ 8.487,89/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nJaneiro 2027\nDespesas\nR$ 832,80\n2 categorias\nMaiores despesas\nDo período\nAlimentação\n2 subcategorias\nR$ 440,80 53%\nTransporte\nR$ 392,00 47%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 112.730,86\nPOSITIVAS\nR$ 112.730,86\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 22.974,60\nConta corrente\nR$ 18.230,86\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nqua · 20 de janeiro\nsex · 15 de janeiro\nter · 12 de janeiro\ndom · 10 de janeiro"
  },
  "b0-menu-aberto.jpg": {
   "rola": [
@@ -23,7 +23,7 @@
    12,
    284,
    671,
-   "$ $ timtimcash PREMIUM Buscar transações, contas, telas… MENU Visão geral Transações Pendentes 9 Fluxo Orçamentos PREMIUM Relatórios Comparar Resultado (DRE) Simulação futura Remessas ao exterior Importar Exportar CONFIGURAR Contas e carteiras Cartões de crédito Categorias Preferências Planos CONTAS 4 + Banco na Europa R$ 11.525,40 Conta corrente R$ 18.230,86 Corretora no exterior R$ 60.000,00 Reserva R$ 22.974,60 Total geral R$ 112.730,86 4 contas"
+   "$ $ timtimcash PREMIUM Buscar no timtimcash MENU Visão geral Transações Pendentes 9 Fluxo Orçamentos PREMIUM Relatórios Comparar Resultado (DRE) Inflação pessoal Simulação futura Remessas ao exterior Importar Exportar CONFIGURAR Contas e carteiras Cartões de crédito Categorias Preferências Planos CONTAS 4 + Banco na Europa R$ 11.525,40 Conta corrente R$ 18.230,86 Corretora no exterior R$ 60.000,00 Reserva R$ 22.974,60 Total geral R$ 112.730,86 4 contas"
   ],
   "visao": [
    26,
@@ -33,7 +33,7 @@
    "Visão geral"
   ],
   "rolagem": 0,
-  "texto": "$\n$\ntimtimcash\nPREMIUM\nBuscar transações, contas, telas…\nMENU\nVisão geral\nTransações\nPendentes\n9\nFluxo\nOrçamentos\nPREMIUM\nRelatórios\nComparar\nResultado (DRE)\nSimulação futura\nRemessas ao exterior\nImportar\nExportar\nCONFIGURAR\nContas e carteiras\nCartões de crédito\nCategorias\nPreferências\nPlanos\nCONTAS\n4\n+\nBanco na Europa\nR$ 11.525,40\nConta corrente\nR$ 18.230,86\nCorretora no exterior\nR$ 60.000,00\nReserva\nR$ 22.974,60\nTotal geral\nR$ 112.730,86\n4 contas\nMA\nMarina Alves\nmarina@exemplo.com"
+  "texto": "$\n$\ntimtimcash\nPREMIUM\nBuscar no timtimcash\nMENU\nVisão geral\nTransações\nPendentes\n9\nFluxo\nOrçamentos\nPREMIUM\nRelatórios\nComparar\nResultado (DRE)\nInflação pessoal\nSimulação futura\nRemessas ao exterior\nImportar\nExportar\nCONFIGURAR\nContas e carteiras\nCartões de crédito\nCategorias\nPreferências\nPlanos\nCONTAS\n4\n+\nBanco na Europa\nR$ 11.525,40\nConta corrente\nR$ 18.230,86\nCorretora no exterior\nR$ 60.000,00\nReserva\nR$ 22.974,60\nTotal geral\nR$ 112.730,86\n4 contas\nMA\nMarina Alves\nmarina@exemplo.com"
  },
  "b-menu.jpg": {
   "contas": [
@@ -44,8 +44,8 @@
    "Contas e carteiras"
   ],
   "rolagem": 0,
-  "texto": "$\n$\ntimtimcash\nPREMIUM\nBuscar transações, contas, telas…\nMENU\nVisão geral\nTransações\nPendentes\n9\nFluxo\nOrçamentos\nPREMIUM\nRelatórios\nComparar\nResultado (DRE)\nSimulação futura\nRemessas ao exterior\nImportar\nExportar\nCONFIGURAR\nContas e carteiras\nCartões de crédito\nCategorias\nPreferências\nPlanos\nCONTAS\n4\n+\nBanco na Europa\nR$ 11.525,40\nConta corrente\nR$ 18.230,86\nCorretora no exterior\nR$ 60.000,00\nReserva\nR$ 22.974,60\nTotal geral\nR$ 112.730,86\n4 contas\nMA\nMarina Alves\nmarina@exemplo.com",
-  "rolado": 599
+  "texto": "$\n$\ntimtimcash\nPREMIUM\nBuscar no timtimcash\nMENU\nVisão geral\nTransações\nPendentes\n9\nFluxo\nOrçamentos\nPREMIUM\nRelatórios\nComparar\nResultado (DRE)\nInflação pessoal\nSimulação futura\nRemessas ao exterior\nImportar\nExportar\nCONFIGURAR\nContas e carteiras\nCartões de crédito\nCategorias\nPreferências\nPlanos\nCONTAS\n4\n+\nBanco na Europa\nR$ 11.525,40\nConta corrente\nR$ 18.230,86\nCorretora no exterior\nR$ 60.000,00\nReserva\nR$ 22.974,60\nTotal geral\nR$ 112.730,86\n4 contas\nMA\nMarina Alves\nmarina@exemplo.com",
+  "rolado": 649
  },
  "c-contas-e-carteiras.jpg": {
   "total": [
@@ -112,58 +112,58 @@
  "d-nova-conta-0.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    ""
   ],
   "tipo": [
    17,
-   131,
+   117.5,
    356,
    53,
    "Tipo Banco / Digital"
   ],
   "tipo_txt": [
    104,
-   149,
+   135.5,
    241,
    16,
    "Banco / Digital"
   ],
   "cartao": [
    17,
-   184,
+   170.5,
    356,
    53,
    "É cartão de crédito? fatura e limite ficam em Cartões"
   ],
   "saldo": [
    17,
-   237,
+   223.5,
    356,
    59,
    "Saldo atual quanto tem na conta hoje"
   ],
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 0,00"
   ],
   "incl": [
    17,
-   296,
+   282.5,
    356,
    58,
    "Incluir no patrimônio total o saldo soma ao total geral de contas"
   ],
   "folha": [
    0,
-   21.5,
+   8,
    390,
-   738.5,
+   752,
    "Nova conta Tipo Banco / Digital Banco / Digital Dinheiro / Carteira Investimento Outro É cartão de crédito? fatura e limite ficam em Cartões Saldo atual quanto tem na conta hoje Incluir no patrimônio total o saldo soma ao total geral de contas Cor Ícone Cancelar Adicionar conta"
   ],
   "rolagem": 0,
@@ -172,7 +172,7 @@
  "d-nova-conta-nome-1.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "C"
@@ -183,7 +183,7 @@
  "d-nova-conta-nome-2.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Ca"
@@ -194,7 +194,7 @@
  "d-nova-conta-nome-3.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Car"
@@ -205,7 +205,7 @@
  "d-nova-conta-nome-4.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Cart"
@@ -216,7 +216,7 @@
  "d-nova-conta-nome-5.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Carte"
@@ -227,7 +227,7 @@
  "d-nova-conta-nome-6.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Cartei"
@@ -238,7 +238,7 @@
  "d-nova-conta-nome-7.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Carteir"
@@ -249,7 +249,7 @@
  "d-nova-conta-nome-8.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Carteira"
@@ -274,9 +274,9 @@
   ],
   "folha": [
    0,
-   465.5,
+   460.5,
    390,
-   294.5,
+   299.5,
    "Tipo de conta Banco / Digital Dinheiro / Carteira Investimento Outro"
   ],
   "rolagem": 0,
@@ -285,58 +285,58 @@
  "f-tipo-escolhido.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Carteira"
   ],
   "tipo": [
    17,
-   131,
+   117.5,
    356,
    53,
    "Tipo Dinheiro / Carteira"
   ],
   "tipo_txt": [
    104,
-   149,
+   135.5,
    241,
    16,
    "Dinheiro / Carteira"
   ],
   "cartao": [
    17,
-   184,
+   170.5,
    356,
    53,
    "É cartão de crédito? fatura e limite ficam em Cartões"
   ],
   "saldo": [
    17,
-   237,
+   223.5,
    356,
    59,
    "Saldo atual quanto tem na conta hoje"
   ],
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 0,00"
   ],
   "incl": [
    17,
-   296,
+   282.5,
    356,
    58,
    "Incluir no patrimônio total o saldo soma ao total geral de contas"
   ],
   "folha": [
    0,
-   21.5,
+   8,
    390,
-   738.5,
+   752,
    "Nova conta Tipo Dinheiro / Carteira Banco / Digital Dinheiro / Carteira Investimento Outro É cartão de crédito? fatura e limite ficam em Cartões Saldo atual quanto tem na conta hoje Incluir no patrimônio total o saldo soma ao total geral de contas Cor Ícone Cancelar Adicionar conta"
   ],
   "rolagem": 0,
@@ -345,7 +345,7 @@
  "g-saldo-1.jpg": {
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 0,01"
@@ -356,7 +356,7 @@
  "g-saldo-2.jpg": {
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 0,15"
@@ -367,7 +367,7 @@
  "g-saldo-3.jpg": {
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 1,50"
@@ -378,7 +378,7 @@
  "g-saldo-4.jpg": {
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 15,00"
@@ -389,7 +389,7 @@
  "g-saldo-5.jpg": {
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 150,00"
@@ -400,58 +400,58 @@
  "h-pronto.jpg": {
   "nome_in": [
    81,
-   57,
+   43.5,
    240,
    38,
    "Carteira"
   ],
   "tipo": [
    17,
-   131,
+   117.5,
    356,
    53,
    "Tipo Dinheiro / Carteira"
   ],
   "tipo_txt": [
    104,
-   149,
+   135.5,
    241,
    16,
    "Dinheiro / Carteira"
   ],
   "cartao": [
    17,
-   184,
+   170.5,
    356,
    53,
    "É cartão de crédito? fatura e limite ficam em Cartões"
   ],
   "saldo": [
    17,
-   237,
+   223.5,
    356,
    59,
    "Saldo atual quanto tem na conta hoje"
   ],
   "saldo_in": [
    229,
-   250,
+   236.5,
    140,
    32,
    "R$ 150,00"
   ],
   "incl": [
    17,
-   296,
+   282.5,
    356,
    58,
    "Incluir no patrimônio total o saldo soma ao total geral de contas"
   ],
   "folha": [
    0,
-   21.5,
+   8,
    390,
-   738.5,
+   752,
    "Nova conta Tipo Dinheiro / Carteira Banco / Digital Dinheiro / Carteira Investimento Outro É cartão de crédito? fatura e limite ficam em Cartões Saldo atual quanto tem na conta hoje Incluir no patrimônio total o saldo soma ao total geral de contas Cor Ícone Cancelar Adicionar conta"
   ],
   "rolagem": 0,
@@ -464,7 +464,6 @@
   "saldo": "R$ 150,00",
   "tipo": "dinheiro"
  },
- "relogio": "Mon Jan 04 2027 10:00:33 GMT-0300 (Horário Padrão de Brasília)",
- "erros": [],
- "build": "2026-11-20.9"
+ "relogio": "Mon Jan 04 2027 10:00:34 GMT-0300 (Horário Padrão de Brasília)",
+ "erros": []
 }

@@ -17,6 +17,8 @@ Série "Comece 2027" (passo 1, O retrato), com o selo da equipe ja (equipes/ja/s
 Telas refeitas em 21/11/2026 no build 2026-11-20.9, com a conta no Premium, porque o menu mudou com o Premium (selo PREMIUM sob o logotipo e bloco Premium com a coroa; a lista é rolada até Contas e carteiras). Na folha Nova conta, o nome agora é digitado no título. Roteiro, textos e tempos iguais.
 
 python3 reel_04.py  |  REEL_PREVIA="0 0.5 1 2.6 4.6 7 9 10.6 12.9 15.2 17 19.5" python3 reel_04.py
+15/12/2026: telas refeitas no build 2026-12-14.4 (mesmo passo a passo; a Visão geral tem o movimento do mês num cartão só, o menu
+ganhou a Inflação pessoal e a folha Nova conta tem outra paleta de cores). Roteiro, textos e tempos iguais.
 """
 import os, sys
 from decimal import Decimal as D
