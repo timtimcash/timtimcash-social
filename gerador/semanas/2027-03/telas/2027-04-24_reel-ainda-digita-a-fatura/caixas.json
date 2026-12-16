@@ -1,0 +1,294 @@
+{
+ "a": {
+  "escolher": [
+   122.484375,
+   694,
+   250.515625,
+   50
+  ],
+  "aba": [
+   253.328125,
+   300,
+   116.671875,
+   34,
+   "Fatura",
+   "BUTTON",
+   "seg-btn active neu"
+  ],
+  "pdf": [
+   31,
+   443,
+   328,
+   180,
+   "• Você escolhe o destino: a fatura de um cartão, cada compra pela própria data, ou uma conta, como lançamentos comuns • O pagamento da fatura fica de fora, para não contar duas vezes • Estorno entra c",
+   "DIV",
+   "u-mt8"
+  ],
+  "folha": [
+   0,
+   179,
+   390,
+   581,
+   "Importar transações O formato do arquivo (.xlsx, .csv, .ofx ou .pdf) é detectado automaticamente Planilha Extrato Fatura A fatura entra pelo arquivo do banco: o PDF da fatura, de qualquer banco, o .cs"
+  ],
+  "texto": "Importar transações\nO formato do arquivo (.xlsx, .csv, .ofx ou .pdf) é detectado automaticamente\nPlanilha\nExtrato\nFatura\nA fatura entra pelo arquivo do banco: o PDF da fatura, de qualquer banco, o .csv da fatura do Nubank, o .ofx da fatura do seu cartão ou uma planilha com data, descrição e valor.\n• Você escolhe o destino: a fatura de um cartão, cada compra pela própria data, ou uma conta, como lançamentos comuns\n• O pagamento da fatura fica de fora, para não contar duas vezes\n• Estorno entra como crédito no cartão, e o que já foi importado vem desmarcado\n• O PDF é lido aqui, no seu aparelho: o arquivo não é enviado. Se tiver senha, ela é pedida na hora e não é guardada\nVocê poderá revisar e ajustar cada linha antes de confirmar.\nCancelar\nEscolher arquivo"
+ },
+ "b": {
+  "cartao": [
+   108,
+   368,
+   218,
+   15,
+   "fecha dia 3 · vence dia 10",
+   "DIV",
+   "u-hint-mt2"
+  ],
+  "botao": [
+   47,
+   334,
+   296,
+   64,
+   "1 Cartão de crédito fecha dia 3 · vence dia 10"
+  ],
+  "frase": [
+   21,
+   239,
+   348,
+   87,
+   "Este arquivo é a fatura de um cartão de crédito em PDF, com 11 lançamentos. Em qual cartão as compras entram?",
+   "DIV",
+   ""
+  ],
+  "texto": "s\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 115.036,10\nPOSITIVAS\nR$ 115.036,10\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 22.974,60\nConta corrente\nR$ 20.536,10\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\ndom · 27 de dezembro\ndom · 20 de dezembro\nsex · 18 de dezembro\nqui · 17 de dezembro\nter · 15 de dezembro\ndom · 13 de dezembro\nInsights\nAnálise automática do período\nExcelente! Receita guardada: 32%\nVocê guardou R$ 3.186,90 de R$ 9.960,00 recebidos. Continue assim!\nCasa: 34% das despesas\nConcentra R$ 2.300,00 dos seus gastos.\nFatura do cartão\nEste arquivo é a fatura de um cartão de crédito em PDF, com 11 lançamentos. Em qual cartão as compras entram?\n1\nCartão de crédito\nfecha dia 3 · vence dia 10\n2\nNuma conta, sem cartão\nlançamentos comuns: despesas da conta, como nas outras importações\nCancelar"
+ },
+ "c1": {
+  "aviso": [
+   21,
+   160.8125,
+   348,
+   216,
+   ""
+  ],
+  "resumo": [
+   36,
+   309.8125,
+   318,
+   54,
+   "11 lançamentos lidos do PDF, em 1 página. A soma das compras e dos estornos, R$ 1.947,05, confere com o total impresso na fatura.",
+   "DIV",
+   "pdf-nota ok"
+  ],
+  "titulo": [
+   62,
+   173.8125,
+   192.59375,
+   18,
+   "Fatura em PDF · Cartão de crédito",
+   "STRONG",
+   "u-text"
+  ],
+  "texto": ""
+ },
+ "c2": {
+  "rolagem": [
+   "modal-body",
+   492
+  ],
+  "linhas": [
+   [
+    "PAGAMENTO RECEBIDO",
+    62,
+    -24.1875,
+    248,
+    48,
+    18,
+    -36.1875,
+    354,
+    241.03125,
+    "Pagamento da fatura: fica de fora para não contar duas vezes 10/11/2026 Sem categoria Fica de fora Cartão de crédito"
+   ],
+   [
+    "SUPERMERCADO BOM PRECO",
+    62,
+    216.84375,
+    248,
+    48,
+    18,
+    204.84375,
+    354,
+    196.5,
+    "04/11/2026 Mercado sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "PADARIA PAO QUENTE",
+    62,
+    413.34375,
+    248,
+    48,
+    18,
+    401.34375,
+    354,
+    206,
+    "05/11/2026 Padaria e lanches sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "POSTO AVENIDA",
+    62,
+    619.34375,
+    248,
+    48,
+    18,
+    607.34375,
+    354,
+    196.5,
+    "07/11/2026 Combustível sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "FARMACIA BEM ESTAR",
+    62,
+    815.84375,
+    248,
+    48,
+    18,
+    803.84375,
+    354,
+    196.5,
+    "09/11/2026 Farmácia sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "RESTAURANTE SABOR CASEIRO",
+    62,
+    1012.34375,
+    248,
+    48,
+    18,
+    1000.34375,
+    354,
+    206,
+    "12/11/2026 Bares e restaurantes sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "SUPERMERCADO BOM PRECO",
+    62,
+    1218.34375,
+    248,
+    48,
+    18,
+    1206.34375,
+    354,
+    196.5,
+    "14/11/2026 Mercado sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "CURSO DE IDIOMAS",
+    62,
+    1414.84375,
+    248,
+    48,
+    18,
+    1402.84375,
+    354,
+    206,
+    "18/11/2026 Cursos e idiomas sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "CINEMA CENTRAL",
+    62,
+    1620.84375,
+    248,
+    48,
+    18,
+    1608.84375,
+    354,
+    206,
+    "21/11/2026 Cinema e shows sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "PIZZARIA FORNO A LENHA",
+    62,
+    1826.84375,
+    248,
+    48,
+    18,
+    1814.84375,
+    354,
+    206,
+    "25/11/2026 Bares e restaurantes sugerida Em fatura Cartão de crédito"
+   ],
+   [
+    "HOTEL PRAIA AZUL (2/3)",
+    62,
+    2032.84375,
+    248,
+    48,
+    18,
+    2020.84375,
+    354,
+    196.5,
+    "27/11/2026 Hospedagem sugerida Em fatura Cartão de crédito"
+   ]
+  ],
+  "rodape": [
+   122.484375,
+   694,
+   250.515625,
+   50,
+   "Importar 10 linhas",
+   "BUTTON",
+   "btn btn-accent"
+  ],
+  "chips": [
+   [
+    151.625,
+    323.84375,
+    100.0625,
+    36,
+    "Mercado sugerida",
+    "BUTTON"
+   ],
+   [
+    180.625,
+    329.34375,
+    46.0625,
+    25,
+    "Mercado sugerida",
+    "SPAN"
+   ],
+   [
+    151.625,
+    520.34375,
+    146.5625,
+    36,
+    "Padaria e lanches sugerida",
+    "BUTTON"
+   ],
+   [
+    180.625,
+    525.84375,
+    92.5625,
+    25,
+    "Padaria e lanches sugerida",
+    "SPAN"
+   ],
+   [
+    151.625,
+    1325.34375,
+    100.0625,
+    36,
+    "Mercado sugerida",
+    "BUTTON"
+   ],
+   [
+    180.625,
+    1330.84375,
+    46.0625,
+    25,
+    "Mercado sugerida",
+    "SPAN"
+   ]
+  ]
+ },
+ "erros": [
+  "console: Failed to load resource: the server responded with a status of 404 (Not Found)"
+ ]
+}

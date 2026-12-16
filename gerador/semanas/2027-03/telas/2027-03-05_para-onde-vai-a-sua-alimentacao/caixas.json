@@ -1,0 +1,205 @@
+{
+ "celular-visao-fevereiro-fechada.png": {
+  "maiores": [
+   29,
+   2286.1,
+   113.5,
+   19.5,
+   "Maiores despesas"
+  ],
+  "alim": [
+   29,
+   2338.1,
+   332,
+   37,
+   "Alimentação 5 subcategorias R$ 2.800,80 30%"
+  ],
+  "casa": [
+   29,
+   2401.1,
+   332,
+   30,
+   "Casa R$ 2.541,30 28%"
+  ],
+  "por_categoria": [
+   29,
+   1938.1,
+   118.3,
+   22.5,
+   "Por categoria"
+  ],
+  "lazer": [
+   29,
+   2633.1,
+   332,
+   30,
+   "Lazer e hobbies R$ 353,90 4%"
+  ],
+  "minhas": [
+   29,
+   2725.1,
+   120.8,
+   22.5,
+   "Minhas contas"
+  ],
+  "altura": 3400,
+  "texto": "Visão geral\nFevereiro 2027\nTodas\nas contas\nVocê está em fevereiro de 2027\nVoltar para hoje\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n122.170\n,76\nalta de\n8,0% em relação a fev/27\n5 contas somadas\nalta de\n28,6% desde abr/26\nAbr/26\nMar/27\nMovimento de fevereiro 2027\nGuardou 7,8% da receita\n92,2%\nReceitas\nR$ 9.960,00\nqueda de\n6,1%\nDespesas\nR$ 9.183,10\nalta de\n5,2%\nResultado do período\nR$ 776,90\nqueda de\n58,6%\nComparado com a média por mês de Mar/26 a Fev/27\n12 meses até Fev/27\nFluxo mensal\nMar/26 a Fev/27\nMédia por mês · Mar/26 a Fev/27\nReceitas\nR$ 10.604,45\nDespesas\nR$ 8.725,64\nAnálise do período\n12 meses até Fev/27, o mês escolhido no topo · meses sem lançamentos são ignorados\nReceita média\nR$ 10.604,45\nMar/26 a Fev/27 · meses fechados\n↓ 6,1% (fevereiro vs média)\nDespesa média\nR$ 8.725,64\nMar/26 a Fev/27 · meses fechados\n↑ 5,2% (fevereiro vs média)\nSaldo acumulado\nR$ 113.160,66\n+R$ 20.275,66\nMar/26\nFev/27\nReserva financeira\n13,0\nmeses\nR$ 113.160,66 ÷ R$ 8.725,64/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nFevereiro 2027\nDespesas\nR$ 9.183,10\n9 categorias\nMaiores despesas\nDo período\nAlimentação\n5 subcategorias\nR$ 2.800,80 30%\nCasa\nR$ 2.541,30 28%\nEducação\nR$ 1.450,00 16%\nTransporte\nR$ 1.212,40 13%\nCompras\nR$ 360,00 4%\nLazer e hobbies\nR$ 353,90 4%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 122.170,76\nPOSITIVAS\nR$ 122.170,76\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 27.474,60\nConta corrente\nR$ 23.125,56\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nCarteira do Carnaval\nDINHEIRO\nR$ 45,20\nÚltimas transações\nToque em uma para editar\nVer todas →\nsáb · 27 de fevereiro\nEditar\nExcluir\nNotebook\n4/10\nConta correnteCompras\n−R$ 360,00\npaga\nsex · 26 de fevereiro\nEditar\nExcluir\nConta de luz\nConta correnteCasa\n−R$ 241,30\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 301,60\npaga\nEditar\nExcluir\nAplicativo de transporte\nConta correnteTransporte\n−R$ 264,00\npaga\nqua · 24 de fevereiro\nEditar\nExcluir\nCafé\nConta correntePadaria e lanches\n−R$ 92,00\npaga\nseg · 22 de fevereiro\nEditar\nExcluir\nFarmácia\nConta correnteSaúde\n−R$ 58,60\npaga\nsáb · 20 de fevereiro\nEditar\nExcluir\nRestaurante\nConta correnteBares e restaurantes\n−R$ 142,00\npaga\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npaga\nInsights\nAnálise automática do período\nReceita guardada: 8%\nVocê guardou R$ 776,90 no período. A meta recomendada é de 20% da receita.\nAlimentação: 30% das despesas\nConcentra R$ 2.800,80 dos seus gastos.\n1 orçamento acima de 70%\nLazer e hobbies",
+  "relogio": "Fri Mar 05 2027 10:00:12 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-visao-fevereiro-alimentacao-aberta.png": {
+  "maiores": [
+   29,
+   2286.1,
+   113.5,
+   19.5,
+   "Maiores despesas"
+  ],
+  "alim": [
+   29,
+   2338.1,
+   332,
+   37,
+   "Alimentação 5 subcategorias R$ 2.800,80 30%"
+  ],
+  "casa": [
+   29,
+   2577.1,
+   332,
+   30,
+   "Casa R$ 2.541,30 28%"
+  ],
+  "por_categoria": [
+   29,
+   1938.1,
+   118.3,
+   22.5,
+   "Por categoria"
+  ],
+  "lazer": [
+   29,
+   2809.1,
+   332,
+   30,
+   "Lazer e hobbies R$ 353,90 4%"
+  ],
+  "minhas": [
+   29,
+   2901.1,
+   120.8,
+   22.5,
+   "Minhas contas"
+  ],
+  "mercado": [
+   69,
+   2401.1,
+   292,
+   30,
+   "Mercado R$ 1.911,20"
+  ],
+  "bares": [
+   69,
+   2433.1,
+   292,
+   30,
+   "Bares e restaurantes R$ 412,50"
+  ],
+  "padaria": [
+   69,
+   2465.1,
+   292,
+   30,
+   "Padaria e lanches R$ 211,80"
+  ],
+  "feira": [
+   69,
+   2497.1,
+   292,
+   30,
+   "Feira e hortifrúti R$ 188,40"
+  ],
+  "delivery": [
+   69,
+   2529.1,
+   292,
+   30,
+   "Delivery R$ 76,90"
+  ],
+  "altura": 3400,
+  "texto": "Visão geral\nFevereiro 2027\nTodas\nas contas\nVocê está em fevereiro de 2027\nVoltar para hoje\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n122.170\n,76\nalta de\n8,0% em relação a fev/27\n5 contas somadas\nalta de\n28,6% desde abr/26\nAbr/26\nMar/27\nMovimento de fevereiro 2027\nGuardou 7,8% da receita\n92,2%\nReceitas\nR$ 9.960,00\nqueda de\n6,1%\nDespesas\nR$ 9.183,10\nalta de\n5,2%\nResultado do período\nR$ 776,90\nqueda de\n58,6%\nComparado com a média por mês de Mar/26 a Fev/27\n12 meses até Fev/27\nFluxo mensal\nMar/26 a Fev/27\nMédia por mês · Mar/26 a Fev/27\nReceitas\nR$ 10.604,45\nDespesas\nR$ 8.725,64\nAnálise do período\n12 meses até Fev/27, o mês escolhido no topo · meses sem lançamentos são ignorados\nReceita média\nR$ 10.604,45\nMar/26 a Fev/27 · meses fechados\n↓ 6,1% (fevereiro vs média)\nDespesa média\nR$ 8.725,64\nMar/26 a Fev/27 · meses fechados\n↑ 5,2% (fevereiro vs média)\nSaldo acumulado\nR$ 113.160,66\n+R$ 20.275,66\nMar/26\nFev/27\nReserva financeira\n13,0\nmeses\nR$ 113.160,66 ÷ R$ 8.725,64/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nFevereiro 2027\nDespesas\nR$ 9.183,10\n9 categorias\nMaiores despesas\nDo período\nAlimentação\n5 subcategorias\nR$ 2.800,80 30%\nMercado\nR$ 1.911,20\nBares e restaurantes\nR$ 412,50\nPadaria e lanches\nR$ 211,80\nFeira e hortifrúti\nR$ 188,40\nDelivery\nR$ 76,90\nCasa\nR$ 2.541,30 28%\nEducação\nR$ 1.450,00 16%\nTransporte\nR$ 1.212,40 13%\nCompras\nR$ 360,00 4%\nLazer e hobbies\nR$ 353,90 4%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 122.170,76\nPOSITIVAS\nR$ 122.170,76\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 27.474,60\nConta corrente\nR$ 23.125,56\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nCarteira do Carnaval\nDINHEIRO\nR$ 45,20\nÚltimas transações\nToque em uma para editar\nVer todas →\nsáb · 27 de fevereiro\nEditar\nExcluir\nNotebook\n4/10\nConta correnteCompras\n−R$ 360,00\npaga\nsex · 26 de fevereiro\nEditar\nExcluir\nConta de luz\nConta correnteCasa\n−R$ 241,30\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 301,60\npaga\nEditar\nExcluir\nAplicativo de transporte\nConta correnteTransporte\n−R$ 264,00\npaga\nqua · 24 de fevereiro\nEditar\nExcluir\nCafé\nConta correntePadaria e lanches\n−R$ 92,00\npaga\nseg · 22 de fevereiro\nEditar\nExcluir\nFarmácia\nConta correnteSaúde\n−R$ 58,60\npaga\nsáb · 20 de fevereiro\nEditar\nExcluir\nRestaurante\nConta correnteBares e restaurantes\n−R$ 142,00\npaga\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npaga\nInsights\nAnálise automática do período\nReceita guardada: 8%\nVocê guardou R$ 776,90 no período. A meta recomendada é de 20% da receita.\nAlimentação: 30% das despesas\nConcentra R$ 2.800,80 dos seus gastos.\n1 orçamento acima de 70%\nLazer e hobbies",
+  "relogio": "Fri Mar 05 2027 10:00:16 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-definir-limites-subcategorias.png": {
+  "titulo": [
+   17,
+   142,
+   288,
+   30,
+   "Definir orçamentos"
+  ],
+  "nivel": [
+   55.8,
+   276,
+   317.2,
+   40,
+   "Nos grupos Nas subcategorias"
+  ],
+  "mercado": [
+   76,
+   755.5,
+   158,
+   37,
+   "Mercado média R$ 1.442"
+  ],
+  "bares": [
+   76,
+   539.5,
+   158,
+   37,
+   "Bares e restaurantes média R$ 232"
+  ],
+  "delivery": [
+   76,
+   608.5,
+   158,
+   37,
+   "Delivery média R$ 241"
+  ],
+  "padaria": [
+   76,
+   824.5,
+   158,
+   37,
+   "Padaria e lanches média R$ 151"
+  ],
+  "alim": [
+   17,
+   484,
+   356,
+   44,
+   "Alimentação soma R$ 2.600,00"
+  ],
+  "assin": [
+   62,
+   906,
+   137.3,
+   18,
+   "Assinaturas e serviços"
+  ],
+  "busca": [
+   56,
+   389,
+   302,
+   28,
+   ""
+  ],
+  "altura": 1500,
+  "texto": "Definição nas subcategorias. Os valores do outro nível ficam guardados até salvar\nDefinir orçamentos\nLimite mensal de despesa e meta mensal de receita\nDespesas\nReceitas\nNível\nNos grupos\nNas subcategorias\nCada subcategoria tem o próprio limite. O grupo mostra a soma delas.\n82 subcategorias\nPreencher em lote\nAlimentação\nsoma R$ 2.600,00\nBares e restaurantes\nmédia R$ 232\nDelivery\nmédia R$ 241\nusar R$ 250\nFeira e hortifrúti\nmédia R$ 279\nusar R$ 280\nMercado\nmédia R$ 1.442\nPadaria e lanches\nmédia R$ 151\nusar R$ 160\nAssinaturas e serviços\nsem valores\nCasa\nsem valores\nCompras\nsem valores\nCuidados pessoais\nsem valores\nDívidas e empréstimos\nsem valores\nEducação\nsem valores\nFamília e filhos\nsem valores\nImpostos e taxas\nsem valores\nInvestimentos\nsem valores\nLazer e hobbies\nsem valores\nPets\nsem valores\nPresentes e doações\nsem valores\nRoupas e calçados\nsem valores\nRoupas\nmédia R$ 279\nusar R$ 280\nSaúde\nsem valores\nTrabalho\nsem valores\nTransporte\nsem valores\nViagem\nsem valores\n76 categorias sem movimento em 12 meses\nmostrar\nLIMITE TOTAL POR MÊS\n2 subcategorias\nR$ 2.600,00\n+R$ 924,79 55% acima da média de 12 meses\nCancelar\nSalvar\nOrçamentos\nMarço 2027\nTodas\nas contas\nGasto total no período\nR$949,90\nMarço 2027\n5 de 31 dias\n16% do limite\n16% do período\nR$ 871,00 no orçamento de R$ 5.450,00\nR$ 78,90 sem limite · 8% do gasto · 1 categoria\nLimite definido\nR$ 5.450,00\n5 de 7 categorias\nUsado do limite\nR$ 871,00\n16% do limite · o período está em 16%\nSobra do limite\nR$ 4.579,00\nR$ 176 por dia nos 26 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 78,90 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nAlimentação\nR$ 487\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.300\noutro valor\nProgresso por categoria\nMarço 2027 · 5 categorias\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 5 de 31 do período), e a barra à esquerda dela está dentro do ritmo\nVÃO ESTOURAR NO RITMO ATUAL\n2 categorias\n= hoje\nMercado\nR$ 408 de R$ 2.000\n20%\nno ritmo, fecha em\nR$ 2.533\n27% ACIMA\nTransporte\nR$ 394 de R$ 1.950\n20%\nno ritmo, fecha em\nR$ 2.442\n25% ACIMA\nTRANQUILAS\n3 categorias\n= hoje\nSaúde\nR$ 68 de R$ 500\n14%\nno ritmo, fecha em\nR$ 424\n85% DO LIMITE\nBares e restaurantes\nR$ 0 de R$ 600\n0%\nLazer e hobbies\nR$ 0 de R$ 400\n0%\nMostrar as outras 1 categoria com gasto e sem limite",
+  "relogio": "Fri Mar 05 2027 10:00:15 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

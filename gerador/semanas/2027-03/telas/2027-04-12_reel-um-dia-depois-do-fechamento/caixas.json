@@ -1,0 +1,87 @@
+{
+ "faturas": [
+  [
+   "1764000000000-2027-05",
+   "2027-05-03",
+   "2027-05-10",
+   "aberta",
+   2481.5,
+   2
+  ]
+ ],
+ "um_dia_antes": [
+  {
+   "faturaRef": "1764000000000-2027-04",
+   "fechaISO": "2027-04-03",
+   "venceISO": "2027-04-10"
+  },
+  {
+   "faturaRef": "1764000000000-2027-05",
+   "fechaISO": "2027-05-03",
+   "venceISO": "2027-05-10"
+  }
+ ],
+ "celular-cartao-fatura-aberta.png": {
+  "titulo": [
+   67,
+   758,
+   249.5,
+   30,
+   "Cartão de crédito"
+  ],
+  "regra": [
+   67,
+   791,
+   249.5,
+   18,
+   "Fecha 3 · Vence 10 · paga via Conta corrente"
+  ],
+  "limite": [
+   17,
+   836,
+   356,
+   89,
+   "Limite usado R$ 2.481,50 Disponível R$ 5.518,50 de R$ 8.000,00"
+  ],
+  "fatura": [
+   18,
+   944,
+   354,
+   63,
+   "Fatura atual ABERTA 04/abr a 03/mai · vence 10/mai/27 R$ 2.481,50"
+  ],
+  "periodo": [
+   60,
+   978.5,
+   197.7,
+   16.5,
+   "04/abr a 03/mai · vence 10/mai/27"
+  ],
+  "geladeira": [
+   18,
+   1049,
+   354,
+   40,
+   "04/04/27 Geladeira nova R$ 2.400,00"
+  ],
+  "delivery": [
+   18,
+   1008,
+   354,
+   41,
+   "10/04/27 Pedido delivery R$ 81,50"
+  ],
+  "importar": [
+   17,
+   1178,
+   356,
+   46,
+   "Importar fatura"
+  ],
+  "altura": 1300,
+  "texto": "Cartão de crédito\nFecha 3 · Vence 10 · paga via Conta corrente\nLimite usado\nR$ 2.481,50\nDisponível\nR$ 5.518,50\nde R$ 8.000,00\nFatura atual\nABERTA\n04/abr a 03/mai · vence 10/mai/27\nR$ 2.481,50\n10/04/27\nPedido delivery\nR$ 81,50\n04/04/27\nGeladeira nova\nR$ 2.400,00\nMarcar como paga\nImportar fatura\nEditar\nArquivar\nVisão geral\nAbril 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n117.034\n,66\nalta de\n3,7% em relação a mar/27\n5 contas somadas\nalta de\n20,6% desde mai/26\nMai/26\nAbr/27\nMovimento de abril 2027\nPARCIAL\nGuardou 16,9% da receita\n16,9%\n83,1%\nReceitas\nR$ 9.960,00\nqueda de\n6,1%\nDespesas\nR$ 8.281,60\nqueda de\n7,4%\nResultado do período\nR$ 1.678,40\nalta de\n0,8%\nComparado com a média por mês de Abr/26 a Mar/27\nÚltimos 12 meses\nFluxo mensal\nMai/26 a Abr/27\nMédia por mês · Abr/26 a Mar/27\nReceitas\nR$ 10.604,45\nDespesas\nR$ 8.938,63\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.604,45\nAbr/26 a Mar/27 · meses fechados\n↓ 6,1% (este mês vs média)\nDespesa média\nR$ 8.938,63\nAbr/26 a Mar/27 · meses fechados\n↓ 7,4% (este mês vs média)\nSaldo acumulado\nR$ 117.034,66\n+R$ 19.969,66\nMai/26\nAbr/27\nReserva financeira\n13,1\nmeses\nR$ 117.034,66 ÷ R$ 8.938,63/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nAbril 2027\nDespesas\nR$ 8.281,60\n9 categorias\nMaiores despesas\nDo período\nCompras\nR$ 2.400,00 29%\nCasa\nR$ 2.300,00 28%\nEducação\nR$ 1.450,00 18%\nAlimentação\n2 subcategorias\nR$ 1.297,10 16%\nTransporte\nR$ 398,00 5%\nImpostos e Taxas\nR$ 215,00 3%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 117.034,66\nPOSITIVAS\nR$ 117.034,66\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 28.974,60\nConta corrente\nR$ 16.489,46\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nCarteira do Carnaval\nDINHEIRO\nR$ 45,20\nÚltimas transações\nToque em uma para editar\nVer todas →\nter · 27 de abril\nter · 20 de abril\nqui · 15 de abril\nseg · 12 de abril\ndom · 11 de abril\nsáb · 10 de abril\nInsights\nAnálise automática do período\nCompras 402% acima da média\nR$ 2.400,00 este mês vs média de R$ 477,78 (5 dos últimos 6 meses).\nReceita guardada: 17%\nVocê guardou R$ 1.678,40 no período. A meta recomendada é de 20% da receita.\nCompras: 29% das despesas\nConcentra R$ 2.400,00 dos seus gastos.",
+  "relogio": "Mon Apr 12 2027 10:00:11 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

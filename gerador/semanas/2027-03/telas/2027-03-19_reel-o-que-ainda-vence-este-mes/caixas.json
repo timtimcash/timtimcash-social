@@ -1,0 +1,79 @@
+{
+ "celular-pendentes-19-03.png": {
+  "a_pagar": [
+   15,
+   139,
+   360,
+   113,
+   "A pagar R$ 1.142 4 transações"
+  ],
+  "email": [
+   14,
+   363,
+   362,
+   120.4,
+   "Receba por e-mail o que vence no dia. Chega de manhã, nos dias com algo vencendo e enquanto houver vencidas. Ligar o aviso"
+  ],
+  "agrupar": [
+   14,
+   495.4,
+   362,
+   40,
+   "Agrupar por Data Conta"
+  ],
+  "em_dia": [
+   54,
+   558.4,
+   209.7,
+   18,
+   "Nada vencido. Tudo dentro do prazo."
+  ],
+  "a_vencer": [
+   29,
+   618.4,
+   159.8,
+   22.5,
+   "A vencer"
+  ],
+  "nuvem": [
+   15,
+   715.9,
+   360,
+   85.4,
+   "Editar Excluir Armazenamento na nuvem Conta correnteFIXAAssinaturas e serviços −R$ 42,00 pendente"
+  ],
+  "revisao": [
+   15,
+   844.3,
+   360,
+   69.2,
+   "Editar Excluir Revisão do carro Conta correnteTransporte −R$ 480,00 pendente"
+  ],
+  "dentista": [
+   15,
+   956.4,
+   360,
+   69.2,
+   "Editar Excluir Dentista Conta correnteSaúde −R$ 260,00 pendente"
+  ],
+  "notebook": [
+   15,
+   1068.6,
+   360,
+   69.2,
+   "Editar Excluir Notebook 5/10 Conta correnteCompras −R$ 360,00 pendente"
+  ],
+  "amanha": [
+   29,
+   687.9,
+   140.3,
+   18,
+   "AMANHÃ · 20/03/2027"
+  ],
+  "altura": 1235,
+  "texto": "Pendentes\nMarço 2027\nTodas\nas contas\nA pagar\nR$\n1.142\n4 transações\nA receber\nR$\n0\nTotal pendente\n4\nReceba por e-mail o que vence no dia. Chega de manhã, nos dias com algo vencendo e enquanto houver vencidas.\nLigar o aviso\nAgrupar por\nData\nConta\nNada vencido. Tudo dentro do prazo.\nA vencer\n4 transações ainda no prazo\nAMANHÃ\n· 20/03/2027\nEditar\nExcluir\nArmazenamento na nuvem\nConta correnteFIXAAssinaturas e serviços\n−R$ 42,00\npendente\nEM 4 DIAS\n· 23/03/2027\nEditar\nExcluir\nRevisão do carro\nConta correnteTransporte\n−R$ 480,00\npendente\nEM 6 DIAS\n· 25/03/2027\nEditar\nExcluir\nDentista\nConta correnteSaúde\n−R$ 260,00\npendente\n27/03/2027\nEditar\nExcluir\nNotebook\n5/10\nConta correnteCompras\n−R$ 360,00\npendente",
+  "relogio": "Fri Mar 19 2027 10:00:10 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

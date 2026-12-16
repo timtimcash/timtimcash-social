@@ -1,0 +1,44 @@
+{
+ "celular-pendentes-maio.png": {
+  "a_pagar": [
+   31,
+   201,
+   328,
+   28,
+   "A pagar"
+  ],
+  "a_receber": [
+   15,
+   300,
+   360,
+   46,
+   "A receber R$ 11.244 ,60"
+  ],
+  "restituicao": [
+   15,
+   1674.5,
+   360,
+   85.4,
+   "Editar Excluir Restituição do IR 2027 Conta correnteOutras receitas +R$ 1.284,60 pendente"
+  ],
+  "salario": [
+   15,
+   763.9,
+   360,
+   69.2,
+   "Editar Excluir Salário Conta correnteFIXA +R$ 9.960,00 pendente"
+  ],
+  "mes": [
+   62,
+   76,
+   90,
+   32,
+   "Maio 2027"
+  ],
+  "altura": 1857,
+  "texto": "Pendentes\nMaio 2027\nTodas\nas contas\nVocê está em maio de 2027\nVoltar para hoje\nA pagar\nR$\n4.444\n,80\n7 transações\nA receber\nR$\n11.244\n,60\nTotal pendente\n9\nReceba por e-mail o que vence no dia. Chega de manhã, nos dias com algo vencendo e enquanto houver vencidas.\nLigar o aviso\nAgrupar por\nData\nConta\nNada vencido. Tudo dentro do prazo.\nA vencer\n9 transações ainda no prazo\n05/05/2027\nEditar\nExcluir\nSalário\nConta correnteFIXA\n+R$ 9.960,00\npendente\n10/05/2027\nEditar\nExcluir\nAluguel\nConta correnteFIXACasa\n−R$ 2.300,00\npendente\nEditar\nExcluir\nEscola\nConta correnteFIXAEducação\n−R$ 1.450,00\npendente\nEditar\nExcluir\nIPTU 2027 · 4ª parcela\nConta correnteImpostos e Taxas\n−R$ 215,00\npendente\n12/05/2027\nEditar\nExcluir\nStreaming de vídeo\nConta correnteFIXAAssinaturas e serviços\n−R$ 55,90\npendente\n15/05/2027\nEditar\nExcluir\nStreaming de música\nConta correnteFIXAAssinaturas e serviços\n−R$ 21,90\npendente\n20/05/2027\nEditar\nExcluir\nArmazenamento na nuvem\nConta correnteFIXAAssinaturas e serviços\n−R$ 42,00\npendente\n27/05/2027\nEditar\nExcluir\nNotebook\n7/10\nConta correnteCompras\n−R$ 360,00\npendente\n31/05/2027\nEditar\nExcluir\nRestituição do IR 2027\nConta correnteOutras receitas\n+R$ 1.284,60\npendente",
+  "relogio": "Mon Apr 19 2027 10:00:12 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

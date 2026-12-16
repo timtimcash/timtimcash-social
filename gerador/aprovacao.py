@@ -99,6 +99,8 @@ dados_js = [{
     "justificativa": p["justificativa"], "tipo": p.get("tipo", "carrossel"),
     "status_atual": p.get("status_atual", ""), "status_tipo": p.get("status_tipo", ""),
     "iso": p.get("iso", ""), "titulo_curto": p.get("titulo_curto", ""),
+    # 16/12/2026 · opcionais: rotulo ("Story") para o vídeo que não é Reel e som (a prévia embutida tem a trilha)
+    "rotulo": p.get("rotulo", ""), "som": bool(p.get("som")),
 } for p in POSTS]
 
 # prévia da grade do mês (opcional): CONFIG["grade_mes"] = {"titulo", "legenda", "itens": [(rótulo, caminho, tipo)]}
@@ -396,7 +398,7 @@ function montar(){
     const capCurta = p.legenda.split("\n")[0];
     const sit = p.status_atual ? `<span class="chip sit-${esc(p.status_tipo||'mantem')}">${esc(p.status_atual)}</span>` : "";
     const midia = reel ? `
-        <div class="reelbox"><video id="vd-${k}" muted loop playsinline controls preload="none" poster="${imgs[0]}" aria-label="Reel do post ${k}"></video><span class="rtag">Reel</span></div>
+        <div class="reelbox"><video id="vd-${k}" muted loop playsinline controls preload="none" poster="${imgs[0]}" aria-label="${p.rotulo||'Reel'} do post ${k}"></video><span class="rtag">${p.rotulo||'Reel'}</span></div>
         <div class="ig-actions">${IG.heart}${IG.com}${IG.send}<div class="dots"></div>${IG.save}</div>` : `
         <div class="car">
           <div class="track" id="tr-${k}" tabindex="0" aria-label="Slides do carrossel">
@@ -420,7 +422,7 @@ function montar(){
   <div class="grid">
     <div>
       <div class="phone" aria-label="Prévia no Instagram">
-        <div class="ig-top"><span class="avatar">${SIMBOLO}</span><span class="ig-user">timtimcashcom<small>${reel?'Prévia do Reel, sem som':'Prévia do feed'}</small></span><span class="ig-more">···</span></div>${midia}
+        <div class="ig-top"><span class="avatar">${SIMBOLO}</span><span class="ig-user">timtimcashcom<small>${reel?(p.som?'Prévia do '+(p.rotulo||'Reel')+': ative o som no vídeo':'Prévia do Reel, sem som'):'Prévia do feed'}</small></span><span class="ig-more">···</span></div>${midia}
         <div class="ig-cap" id="cap-${k}"><b>timtimcashcom</b> <span class="t">${esc(capCurta)}</span> <button class="mais" type="button" data-k="${k}">… mais</button></div>
         <div class="ig-date">${esc(p.data_mockup)}</div>
       </div>
@@ -574,15 +576,15 @@ function blocoMes(){
   for(let d=1; d<=ult; d++){
     const p=porDia[d], fds=((off+d-1)%7)>=5;
     if(!p){ cels.push(`<div class="dia vazio${fds?' fds':''}"><span class="num">${d}</span></div>`); continue; }
-    const tag = p.tipo==="reel" ? '<span class="tp reel">Reel</span>' : '<span class="tp carr">Carrossel</span>';
+    const tag = p.tipo==="reel" ? '<span class="tp reel">'+(p.rotulo||'Reel')+'</span>' : '<span class="tp carr">Carrossel</span>';
     const st = p.status_tipo==="novo" ? '<span class="sn novo">novo</span>' : (p.status_tipo==="muda" ? '<span class="sn muda">muda de dia</span>' : '<span class="sn mantem">já agendado</span>');
     cels.push(`<a class="dia tem${fds?' fds':''}" href="#post-${p.n}"><span class="num">${d}</span>${tag}<span class="tt">${esc(p.titulo_curto||p.tema)}</span>${st}</a>`);
   }
   while(cels.length%7) cels.push('<div class="dia fora"></div>');
   const cab=["seg","ter","qua","qui","sex","sáb","dom"].map(x=>`<div class="cab">${x}</div>`).join("");
-  const nR=comData.filter(p=>p.tipo==="reel").length;
+  const nS=comData.filter(p=>p.rotulo==="Story").length, nR=comData.filter(p=>p.tipo==="reel").length-nS;
   let html=`<section class="mesbox" aria-label="Calendário do mês">
-    <span class="eyebrow">Calendário</span><h2>${MESES[mes][0].toUpperCase()+MESES[mes].slice(1)} de ${ano}: ${comData.length} ${comData.length===1?"post":"posts"}, ${nR} ${nR===1?"Reel":"Reels"}</h2>
+    <span class="eyebrow">Calendário</span><h2>${MESES[mes][0].toUpperCase()+MESES[mes].slice(1)} de ${ano}: ${comData.length} ${comData.length===1?"post":"posts"}, ${nR} ${nR===1?"Reel":"Reels"}${nS?" e "+nS+(nS===1?" Story":" Stories"):""}</h2>
     <div class="cal">${cab}${cels.join("")}</div>
     <p class="muted" style="margin:10px 0 0">Toque num dia para ir ao post.</p></section>`;
   if(GRADEMES){

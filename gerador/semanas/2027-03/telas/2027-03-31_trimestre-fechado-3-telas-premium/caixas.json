@@ -1,0 +1,121 @@
+{
+ "celular-relatorios-2027.png": {
+  "diag": [
+   14,
+   200,
+   362,
+   552.5,
+   "Diagnóstico de 2027 PARCIAL Em andamento · 25% decorrido · Comparado com seus últimos 12 meses Ajustar cálculo Todas as categorias Você gastou mais do que recebeu As saídas superaram as entradas em R$ 688,90 no período. O maior desvio veio de Impostos e Taxas:"
+  ],
+  "alerta": [
+   29,
+   350.5,
+   332,
+   121,
+   "Você gastou mais do que recebeu As saídas superaram as entradas em R$ 688,90 no período. O maior desvio veio de Impostos e Taxas: +R$ 1.303,25 em relação à média."
+  ],
+  "mudou": [
+   14,
+   770.5,
+   362,
+   352.5,
+   "O que mudou Maiores desvios em relação à sua média de 12 meses · média mensal × 3 meses Impostos e Taxas média R$ 362,75 · agora R$ 1.666,00 +R$ 1.303,25 +359% (4,6x) Mercado média R$ 5.097,91 · agora R$ 6.075,90 +R$ 978,00 +19% Compras média R$ 434,75 · agora"
+  ],
+  "conc": [
+   14,
+   1141,
+   362,
+   258.5,
+   "Concentração 3 categorias respondem por 70% do que você gastou Alimentação 26,8% R$ 8.180,80 Casa 24,9% R$ 7.606,50 Educação 18,2% R$ 5.576,00 Outras 7 categorias 30,1% R$ 9.205,60"
+  ],
+  "cascata": [
+   14,
+   1873,
+   362,
+   395.5,
+   "Cascata do período Da receita ao resultado · Ano 2027"
+  ],
+  "guardada": [
+   75,
+   490.5,
+   221.5,
+   19.5,
+   "Receita guardada"
+  ],
+  "reserva": [
+   274.4,
+   673.3,
+   86.6,
+   24,
+   "12,9 meses"
+  ],
+  "altura": 5964,
+  "texto": "Relatórios\nAno 2027\nTodas\nas contas\nDiagnóstico\nO que mudou\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de 2027 PARCIAL\nEm andamento · 25% decorrido · Comparado com seus últimos 12 meses\nAjustar cálculo\nTodas as categorias\nVocê gastou mais do que recebeu\nAs saídas superaram as entradas em R$ 688,90 no período. O maior desvio veio de Impostos e Taxas: +R$ 1.303,25 em relação à média.\nReceita guardada \nsua média (12m): 17,7% · meta: 20%\n−2,3%\n−20,0 p.p.\nsua média 17,7%\nDespesas do período\nsua média mensal (12m) × 3 meses: R$ 26.176,92\nR$ 30.568,90\n+16,8%\nReserva\nquanto tempo o patrimônio cobre seus gastos\n12,9 meses\nmeta 6m\nO que mudou\nMaiores desvios em relação à sua média de 12 meses · média mensal × 3 meses\nImpostos e Taxas\nmédia R$ 362,75 · agora R$ 1.666,00\n+R$ 1.303,25\n+359% (4,6x)\nMercado\nmédia R$ 5.097,91 · agora R$ 6.075,90\n+R$ 978,00\n+19%\nCompras\nmédia R$ 434,75 · agora R$ 1.369,90\n+R$ 935,15\n+215% (3,2x)\nEducação\nmédia R$ 4.656,50 · agora R$ 5.576,00\n+R$ 919,50\n+20%\nConcentração\n3 categorias respondem por 70% do que você gastou\nAlimentação\n26,8%\nR$ 8.180,80\nCasa\n24,9%\nR$ 7.606,50\nEducação\n18,2%\nR$ 5.576,00\nOutras 7 categorias\n30,1%\nR$ 9.205,60\nReceitas vs Despesas\nComparativo mensal · últimos 12 meses\nBarras\nLinha\nÚltimos 12 meses\nCascata do período\nDa receita ao resultado · Ano 2027\nReceitas por categoria\nDe onde veio o dinheiro · Ano 2027\nReceitas\nR$ 29.880,00\n1 categoria\nSalário\nR$ 29.880,00\n100,0%\nTOTAL\nR$ 29.880,00\nDespesas por categoria\nPara onde foi o dinheiro · Ano 2027\nDespesas\nR$ 30.568,90\n10 categorias\nAlimentação\nR$ 8.180,80\n26,8%\nCasa\nR$ 7.606,50\n24,9%\nEducação\nR$ 5.576,00\n18,2%\nTransporte\nR$ 4.045,40\n13,2%\nImpostos e Taxas\nR$ 1.666,00\n5,4%\nCompras\nR$ 1.369,90\n4,5%\nSaúde\nR$ 823,50\n2,7%\nLazer e hobbies\nR$ 751,70\n2,5%\nAssinaturas e serviços\nR$ 359,40\n1,2%\nPresentes e doações\nR$ 189,70\n0,6%\nTOTAL\nR$ 30.568,90\nMapa de calor\nGasto por categoria · Ano 2027 · toque numa célula\nAlimentação\nCasa\nEducação\nTransporte\nImpostos e Taxas\nCompras\nSaúde\nOutras\njan\nfev\nmar\naté 31\nabr\nmai\njun\njul\nago\nset\nout\nnov\ndez\n2,7 mil\n2,8 mil\n2,7 mil\n–\n–\n–\n–\n–\n–\n–\n–\n–\n2,5 mil\n2,5 mil\n2,5 mil\n–\n–\n–\n–\n–\n–\n–\n–\n–\n2,7 mil\n1,5 mil\n1,5 mil\n–\n–\n–\n–\n–\n–\n–\n–\n–\n1,2 mil\n1,2 mil\n1,6 mil\n–\n–\n–\n–\n–\n–\n–\n–\n–\n1,2 mil\n215\n215\n–\n–\n–\n–\n–\n–\n–\n–\n–\n360\n360\n650\n–\n–\n–\n–\n–\n–\n–\n–\n–\n143\n130\n551\n–\n–\n–\n–\n–\n–\n–\n–\n–\n325\n474\n502\n–\n–\n–\n–\n–\n–\n–\n–\n–\nTOTAL\nR$ 8,2 mil\nR$ 7,6 mil\nR$ 5,6 mil\nR$ 4 mil\nR$ 1,7 mil\nR$ 1,4 mil\nR$ 824\nR$ 1,3 mil\nAlimentação · outubro\nsem gasto no mês · média R$ 2.741,80/mês\nR$ 0,00\naté R$ 325\nR$ 325 a R$ 474\nR$ 474 a R$ 1,2 mil\nR$ 1,2 mil a R$ 2,5 mil\nacima de R$ 2,5 mil\nMarço ainda está em curso: a coluna mostra até o dia 31 e fica fora do cálculo das faixas.\nMaiores variações\nDespesas por categoria · Ano 2027 vs jan/26 a mar/26\nCompras\nnovo\nAlimentação\n+37%\nTransporte\n+30%\nEducação\n+28%\nSaúde\n−20%\nLazer e hobbies\n−46%\nRecorrentes vs pontuais\nComposição da despesa mensal · jan/27 a mar/27 · toque numa barra\nRecorrente\n84%\nRecorrente/mês\nR$ 8.596,83\nMaior compromisso\nAluguel\nRecorrente · Mar/27\nR$ 8.599,3084% do mês\nAluguelFIXA\n10/03 · Casa\nR$ 2.300,00\nEscolaFIXA\n10/03 · Educação\nR$ 1.450,00\nMercado da VilaREPETIDA\n27/03 · Mercado\nR$ 446,90\nMercado da VilaREPETIDA\n08/03 · Mercado\nR$ 431,20\nMercado da VilaREPETIDA\n01/03 · Mercado\nR$ 408,60\nCombustívelREPETIDA\n18/03 · Transporte\nR$ 402,00\nMercado da VilaREPETIDA\n15/03 · Mercado\nR$ 397,80\nCombustívelREPETIDA\n04/03 · Transporte\nR$ 394,00\nMostrar os outros 20 lançamentos · R$ 2.368,80\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza. As barras mostram só o período do topo; para reconhecer o que é conta fixa, a análise olha sempre pelo menos 12 meses.\nSazonalidade\nMédia de despesas por mês do ano · jan/27 a fev/27 (2 meses)\nSaldo acumulado\nEvolução mês a mês\nÚltimos 12 meses",
+  "relogio": "Wed Mar 31 2027 10:00:13 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-comparar-2027.png": {
+  "foco": [
+   29,
+   249,
+   332,
+   112.5,
+   "Janela em foco jan/27 a dez/27 Este mês 3 meses 6 meses No ano 12 meses Escolher meses…"
+  ],
+  "base": [
+   29,
+   371.5,
+   332,
+   112.5,
+   "Comparar com jan/26 a dez/26 Período anterior Mesmo período em 2026 Escolher datas…"
+  ],
+  "total": [
+   29,
+   1760,
+   332,
+   32,
+   "jan/27 a dez/27 R$ 30.568,90"
+  ],
+  "dif": [
+   44,
+   688.5,
+   302,
+   19.5,
+   "Diferença"
+  ],
+  "antes": [
+   29,
+   1536,
+   332,
+   32,
+   "jan/26 a dez/26 R$ 25.160,00"
+  ],
+  "lado": [
+   14,
+   903,
+   362,
+   474.5,
+   "Totais lado a lado jan/27 a dez/27 até 31 mar contra jan/26 a dez/26 até 31 mar Consolidado Mês a mês Analítico Leia assim O resultado do período piorou em R$ 4.448,90: R$ 3.760,00 em jan/26 a dez/26 até 31 mar contra −R$ 688,90 em jan/27 a dez/27 até 31 mar."
+  ],
+  "ponte": [
+   14,
+   1395.5,
+   362,
+   590.5,
+   "Ponte de variação jan/26 a dez/26 até 31 mar para jan/27 a dez/27 até 31 mar · o que causou a diferença Despesas Receitas jan/26 a dez/26 R$ 25.160,00 Alimentação +R$ 2.196,01 Compras +R$ 1.369,90 Educação +R$ 1.226,00 Transporte +R$ 937,91 Lazer e hobbies −R$"
+  ],
+  "cada": [
+   14,
+   2004,
+   362,
+   694.5,
+   "Cada categoria, nos dois períodos Despesas · maior diferença primeiro Despesas Receitas Halteres Espelhado jan/27 a dez/27, em foco jan/26 a dez/26, base subiu caiu Alimentação +37% Compras novo Educação +28% Transporte +30% Lazer e hobbies −46% Impostos e Tax"
+  ],
+  "altura": 3379,
+  "texto": "Comparar\nAno 2027\nTodas\nas contas\nDespesas\nReceitas\nTodas as categorias\nJanela em foco\njan/27 a dez/27\nEste mês\n3 meses\n6 meses\nNo ano\n12 meses\nEscolher meses…\nComparar com\njan/26 a dez/26\nPeríodo anterior\nMesmo período em 2026\nEscolher datas…\njan/27 a dez/27 está em curso, então jan/26 a dez/26 entra só até 31 de março, para a conta ser justa. Comparar os meses inteiros\njan/27 a dez/27\nR$30.568,90\nDiferença\n+R$5.408,90\n+21%\njan/26 a dez/26\nR$25.160\nA maior força foi Alimentação, +R$ 2.196. O resto subiu R$ 3.212.\nTotais lado a lado\njan/27 a dez/27 até 31 mar contra jan/26 a dez/26 até 31 mar\nConsolidado\nMês a mês\nAnalítico\nLeia assim\nO resultado do período piorou em R$ 4.448,90: R$ 3.760,00 em jan/26 a dez/26 até 31 mar contra −R$ 688,90 em jan/27 a dez/27 até 31 mar.\nPonte de variação\njan/26 a dez/26 até 31 mar para jan/27 a dez/27 até 31 mar · o que causou a diferença\nDespesas\nReceitas\njan/26 a dez/26\nR$ 25.160,00\nAlimentação\n+R$ 2.196,01\nCompras\n+R$ 1.369,90\nEducação\n+R$ 1.226,00\nTransporte\n+R$ 937,91\nLazer e hobbies\n−R$ 629,39\nDemais 5\n+R$ 308,47\njan/27 a dez/27\nR$ 30.568,90\nO eixo começa em R$ 23,2 mil, não em zero. Dois períodos seguidos costumam ser parecidos, e um eixo desde o zero achataria justamente a diferença que este gráfico existe para mostrar. As colunas de total trazem a marca do corte no pé.\nLeia assim\nAlimentação é a maior força do período: empurrou R$ 2.196,01 para cima. O saldo de todas as forças é +R$ 5.408,90.\nCada categoria, nos dois períodos\nDespesas · maior diferença primeiro\nDespesas\nReceitas\nHalteres\nEspelhado\njan/27 a dez/27, em foco\njan/26 a dez/26, base\nsubiu\ncaiu\nAlimentação\n+37%\nCompras\nnovo\nEducação\n+28%\nTransporte\n+30%\nLazer e hobbies\n−46%\nImpostos e Taxas\n+20%\nSaúde\n−20%\nPresentes e doações\nnovo\nCasa\n+0,7%\nAssinaturas e serviços\n0%\nLeia assim\nAlimentação é a maior mudança: R$ 5.984,79 em jan/26 a dez/26 até 31 mar contra R$ 8.180,80 em jan/27 a dez/27 até 31 mar. A ordem é pela diferença em reais, não pelo percentual: 200% em cima de uma base pequena mexe menos no bolso.\nQuanto em cada mês\nDespesas de cada mês · jan/27 a dez/27 contra jan/26 a dez/26\nDespesas\nReceitas\nPor período\nAcumulado\nDiferença\njan/27 a dez/27, em foco\njan/26 a dez/26, base\nacima da base\nabaixo da base\nLeia assim\nCada ponto é o total daquele mês, sem somar com os anteriores. A maior distância está em Mar/27: R$ 10.245,90, contra R$ 7.690,00 em Mar/26, +R$ 2.555,90.",
+  "relogio": "Wed Mar 31 2027 10:00:18 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

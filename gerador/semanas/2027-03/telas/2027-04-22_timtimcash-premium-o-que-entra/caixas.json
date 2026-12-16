@@ -1,0 +1,308 @@
+{
+ "celular-planos.png": {
+  "titulo": [
+   16,
+   117,
+   358,
+   28,
+   "Escolha o seu plano"
+  ],
+  "gratis": [
+   14,
+   210.5,
+   362,
+   376.6,
+   "GRÁTIS Seu plano hoje R$ 0 sem prazo Para organizar o dia a dia. Lançamentos, contas, cartões e categorias sem limite Visão geral, Transações, Pendentes e Fluxo 3 orçamentos e 3 metas Importar 1 planilha, extrato ou fatura por mês Exportar, backup e verificaçã"
+  ],
+  "premium": [
+   14,
+   605.1,
+   362,
+   700.6,
+   "TIMTIMCASH PREMIUM Veja o seu dinheiro por inteiro. Os relatórios, as análises mais fundas, a simulação do futuro e nenhum limite. Mensal R$ 14,90 por mês Cobrado todo mês Anual 2 meses grátis R$ 149 por ano Sai a R$ 12,42 por mês Tudo do Grátis, e mais: Relat"
+  ],
+  "mensal": [
+   33,
+   796.5,
+   157,
+   109.4,
+   "Mensal R$ 14,90 por mês Cobrado todo mês"
+  ],
+  "anual": [
+   213,
+   832.5,
+   131,
+   40.4,
+   "R$ 149 por ano"
+  ],
+  "mais": [
+   33,
+   923.9,
+   324,
+   19.6,
+   "Tudo do Grátis, e mais:"
+  ],
+  "assinar": [
+   33,
+   1189.9,
+   324,
+   46,
+   "Assinar o Premium"
+  ],
+  "desista": [
+   69.8,
+   1267.3,
+   250.4,
+   17.4,
+   "Desista em até 7 dias e receba tudo de volta."
+  ],
+  "antes": [
+   35,
+   1340.7,
+   320,
+   18,
+   "Antes de assinar"
+  ],
+  "remessas": [
+   59,
+   1091.3,
+   193.5,
+   19.6,
+   "Remessas ao exterior, com TIR"
+  ],
+  "importar": [
+   59,
+   1150.4,
+   297.8,
+   19.6,
+   "Importar planilhas, extratos e faturas sem limite"
+  ],
+  "relatorios": [
+   59,
+   953.4,
+   298,
+   39.1,
+   "Relatórios, Comparar, Resultado (DRE) e Diagnóstico"
+  ],
+  "altura": 1643,
+  "texto": "Planos\nPLANOS\nEscolha o seu plano\n\nSeu plano hoje: Grátis, sem prazo. Assine o Premium quando quiser.\n\nGRÁTIS\nSeu plano hoje\nR$ 0\nsem prazo\n\nPara organizar o dia a dia.\n\nLançamentos, contas, cartões e categorias sem limite\nVisão geral, Transações, Pendentes e Fluxo\n3 orçamentos e 3 metas\nImportar 1 planilha, extrato ou fatura por mês\nExportar, backup e verificação em duas etapas\n\nSem prazo e sem cartão: use pelo tempo que quiser.\n\nTIMTIMCASH PREMIUM\nVeja o seu dinheiro por inteiro.\nOs relatórios, as análises mais fundas, a simulação do futuro e nenhum limite.\nMensal\nR$ 14,90\npor mês\nCobrado todo mês\nAnual\n2 meses grátis\nR$ 149\npor ano\nSai a R$ 12,42 por mês\nTudo do Grátis, e mais:\nRelatórios, Comparar, Resultado (DRE) e Diagnóstico\nInflação pessoal, ao lado do IPCA\nSimulação futura\nOrçamentos e metas sem limite\nRemessas ao exterior, com TIR\nAviso por e-mail dos vencimentos\nImportar planilhas, extratos e faturas sem limite\nAssinar o Premium\nPagamento seguro pela Stripe\nDesista em até 7 dias e receba tudo de volta.\nAntes de assinar\nRenova sozinho, todo mês, até você cancelar.\nCancele quando quiser: o Premium segue até o fim do período pago, sem devolução proporcional.\nDesista em até 7 dias pelo próprio site e receba tudo de volta.\nSó no cartão de crédito, na página de pagamento da Stripe.\nDúvidas sobre a assinatura: contato@timtimcash.com",
+  "relogio": "Thu Apr 22 2027 10:00:11 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-comparar.png": {
+  "foco": [
+   42,
+   261,
+   306,
+   16.5,
+   "Janela em foco"
+  ],
+  "dif": [
+   44,
+   688.5,
+   302,
+   19.5,
+   "Diferença"
+  ],
+  "ponte": [
+   14,
+   1377.5,
+   362,
+   540.5,
+   "Ponte de variação mar/27 até dia 22 para abr/27 até dia 22 · o que causou a diferença Despesas Receitas mar/27 R$ 7.622,20 Alimentação +R$ 148,20 Saúde −R$ 77,80 Lazer e hobbies −R$ 100,90 Compras −R$ 289,90 Demais 5 +R$ 15,00 abr/27 R$ 7.316,80 O eixo começa "
+  ],
+  "eixo": [
+   29,
+   1754,
+   332,
+   66,
+   "O eixo começa em R$ 7,1 mil, não em zero. Dois períodos seguidos costumam ser parecidos, e um eixo desde o zero achataria justamente a diferença que este gráfico existe para mostrar. As colunas de total trazem a marca do corte no pé."
+  ],
+  "frase": [
+   29,
+   834,
+   332,
+   36,
+   "Quase toda a queda veio de Compras, −R$ 289. O resto caiu R$ 15."
+  ],
+  "altura": 3217,
+  "texto": "Comparar\nAbril 2027\nTodas\nas contas\nDespesas\nReceitas\nTodas as categorias\nJanela em foco\nabr/27\nEste mês\n3 meses\n6 meses\nNo ano\n12 meses\nEscolher meses…\nComparar com\nmar/27\nPeríodo anterior\nMesmo período em 2026\nEscolher datas…\nAbril está em curso, então março entra só até o dia 22, para a conta ser justa. Comparar os meses inteiros\nabr/27\nR$7.316,80\nDiferença\n−R$305,40\n−4%\nmar/27\nR$7.622,20\nQuase toda a queda veio de Compras, −R$ 289. O resto caiu R$ 15.\nTotais lado a lado\nabr/27 até dia 22 contra mar/27 até dia 22\nConsolidado\nAnalítico\nLeia assim\nO resultado do período melhorou em R$ 305,40: R$ 2.337,80 em mar/27 até dia 22 contra R$ 2.643,20 em abr/27 até dia 22.\nPonte de variação\nmar/27 até dia 22 para abr/27 até dia 22 · o que causou a diferença\nDespesas\nReceitas\nmar/27\nR$ 7.622,20\nAlimentação\n+R$ 148,20\nSaúde\n−R$ 77,80\nLazer e hobbies\n−R$ 100,90\nCompras\n−R$ 289,90\nDemais 5\n+R$ 15,00\nabr/27\nR$ 7.316,80\nO eixo começa em R$ 7,1 mil, não em zero. Dois períodos seguidos costumam ser parecidos, e um eixo desde o zero achataria justamente a diferença que este gráfico existe para mostrar. As colunas de total trazem a marca do corte no pé.\nLeia assim\nCompras é a maior força do período: puxou R$ 289,90 para baixo. O saldo de todas as forças é −R$ 305,40.\nCada categoria, nos dois períodos\nDespesas · maior diferença primeiro\nDespesas\nReceitas\nHalteres\nEspelhado\nabr/27, em foco\nmar/27, base\nsubiu\ncaiu\nCompras\nzerou\nAlimentação\n+8%\nLazer e hobbies\n−52%\nSaúde\n−36%\nTransporte\n+2%\nCasa\n0%\nEducação\n0%\nImpostos e Taxas\n0%\nAssinaturas e serviços\n0%\nLeia assim\nCompras é a maior mudança: R$ 289,90 em mar/27 até dia 22 contra R$ 0,00 em abr/27 até dia 22. A ordem é pela diferença em reais, não pelo percentual: 200% em cima de uma base pequena mexe menos no bolso.\nQuanto em cada dia\nDespesas de cada dia · abr/27 contra mar/27\nDespesas\nReceitas\nPor período\nAcumulado\nDiferença\nabr/27, em foco\nmar/27, base\nacima da base\nabaixo da base\nLeia assim\nCada ponto é o total daquele dia, sem somar com os anteriores. A maior distância está em 8/4: R$ 0,00, contra R$ 721,10 em 8/3, −R$ 721,10.",
+  "relogio": "Thu Apr 22 2027 10:00:11 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-simulacao.png": {
+  "titulo": [
+   29,
+   140,
+   126,
+   30,
+   "Cenário base"
+  ],
+  "saldo": [
+   29,
+   1740,
+   332,
+   19.5,
+   "Saldo em mar/28"
+  ],
+  "ese": [
+   29,
+   2104,
+   35.4,
+   18,
+   "E se…"
+  ],
+  "meta": [
+   29,
+   1832,
+   132.3,
+   24,
+   "Definir uma meta"
+  ],
+  "altura": 3205,
+  "texto": "Simulação futura\nCenários\nCenário base\n6 meses\n1 ano\n2 anos\n5 anos\nMarço de 2028\nSaldo de partida\nSaldo atual no timtimcash\nValor manual\nDe quanto este cenário parte\nR$\nHoje o timtimcash soma R$ 115.517,96 em todas as contas\nReceitas estimadas / mês\nR$ 9.960\nEstes valores se repetem todo mês até março de 2028, menos nos meses que você ajustar.\nSalário\nR$\nAdicionar receita\nPreencher com média\nDespesas estimadas / mês\nR$ 7.780\nEstes valores se repetem todo mês até março de 2028, menos nos meses que você ajustar.\n3 categorias respondem por 70% da despesa do cenário. Mexer nelas muda o resultado; nas outras 4, quase não.\nCasa\n30% da despesa\nR$\nMercado\n22%\nR$\nEducação\n19%\nR$\nTransporte\n16%\nR$\nBares e restaurantes\n9%\nR$\nSaúde\n4%\nR$\nAssinaturas e serviços\n2%\nR$\nImpostos e Taxas\n1 ajuste · jan/27\nR$\nAdicionar despesa\nPreencher com média\nSaldo em mar/28\nR$40.340\n+R$ 2.180 por mês · 12 meses\nDefinir uma meta\nE se…\nTesta um susto sobre o cenário, sem alterar nada.\nReceita −10%\nDespesa +10%\nPerde a maior renda\nInflação 5% a.a.\nOutro valor\nCruza R$ 20 mil em jun/27\nCruza R$ 30 mil em nov/27\nCruza R$ 40 mil em mar/28\nReceitas / mês\nR$ 9.960\nDespesas / mês\nR$ 7.780\nPlano contra realidade\nquanto o cenário conta que sobre por mês, e quanto sobrou de fato\nO plano prevê\n+R$ 1.380\npor mês\n×\nAconteceu\n+R$ 1.480\nmédia de 6 meses\nout\nnov\ndez\njan\nfev\nmar\nprevisto\nreal\nSobra R$ 100 por mês a mais que o plano previa (7% acima).\nMês mais distante: mar/27, que fechou −R$ 285 contra +R$ 2.180 previstos.\nAjustar o plano pelo real\nSaldo de partida\nR$ 14.180\nabr/27 a fev/2811 MESES\n+R$ 2.180/mês\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo em fev/28: R$ 38.160\nmar/28\nR$ 40.340\nR$ 9.960 entra\nR$ 7.780 sai\nsaldo projetado no horizonte",
+  "relogio": "Thu Apr 22 2027 10:00:14 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": [],
+  "grafico": [
+   29,
+   1870,
+   332,
+   210
+  ],
+  "painel": [
+   14,
+   1725,
+   362,
+   1338
+  ]
+ },
+ "celular-remessas.png": {
+  "topo": [
+   14,
+   138,
+   362,
+   360,
+   "🇺🇸 USD 🇪🇺 EUR Investido no exterior 🇺🇸 Estados Unidos no patrimônio · conta de destino US$13.540 na carteira hoje +US$ 1.540,00 +12,8% em US$ +R$ 18.353,27 +30,6% em R$ R$ 78.353,27 ao câmbio de hoje (R$ 5,7868) Atualizar · há 22 dias Resgate Nova remess"
+  ],
+  "ritmo": [
+   14,
+   1987,
+   362,
+   677.7,
+   "Ritmo do retorno TIR (taxa interna de retorno) das datas reais no período ao ano ao mês 14,9% na moeda +US$ 1.540,00 no total 35,9% em reais +R$ 18.353,27 no total De 12/07/2023 a 31/03/2027 (3,7 anos) · capital médio US$ 10.447,72 (R$ 52.155,82) Contra o CDI "
+  ],
+  "anoano": [
+   14,
+   2682.7,
+   362,
+   1067.5,
+   "Rendimento ano a ano Taxa de cada ano, em US$ e em reais Editar fechamentos 2023 +6,5% +120,00 +3,8% +R$ 343,68 aportes 4.000,00 · a R$ 4,90 · fim 4.120,00 2024 +3,6% +360,00 +34,4% +R$ 16.928,73 aportes 8.000,00 · a R$ 5,05 · fim 12.480,00 2025 +3,9% +480,00 "
+  ],
+  "altura": 4944,
+  "texto": "Remessas\nAbril 2027\nTodas\nas contas\n🇺🇸 USD\n🇪🇺 EUR\nInvestido no exterior\n🇺🇸\nEstados Unidos\nno patrimônio · conta de destino\nUS$13.540 na carteira hoje\n+US$ 1.540,00\n+12,8% em US$\n+R$ 18.353,27\n+30,6% em R$\nR$ 78.353,27 ao câmbio de hoje (R$ 5,7868)\nAtualizar\n· há 22 dias\nResgate\nNova remessa\nDe onde veio o resultado em reais\nRendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou.\n60 mil\nvocê enviou\n+8,9 mil\nrendimento\n+9,4 mil\nefeito do câmbio\n78,4 mil\nhoje\nOs investimentos renderam +US$ 1.540,00 (+12,8%). O câmbio subiu 15,7% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,7868) e somou R$ 9.442. Sobrou +R$ 18.353,27 (+30,6%).\nCâmbio: onde você está\nO equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo.\nR$ 5,7868\nhoje\nR$ 4,4313\nR$ 5,00\nR$ 6,4299\nNo equilíbrio (R$ 4,4313)\nR$ 0\nHoje (R$ 5,7868)\n+R$ 18.353,27\nNo seu médio (R$ 5,00)\n+R$ 7.700,00\nEmpata com o CDI (R$ 6,4299)\n+R$ 27.060,40\nResultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda. No câmbio de empate, a carteira renderia o mesmo que o CDI no mesmo capital e prazo; hoje está abaixo dele.\nA jornada, desde jul/23\nO afastamento entre o degrau e a trajetória é o rendimento.\nenviado acumulado\ntrajetória na taxa medida\nvalor informado\n0\n5 mil\n10 mil\njul/23\nmai/25\nmar/27\nUS$ 13.540\nenviados: US$ 12.000\nPrimeira remessa\n12/07/2023\n3 anos atrás\nEnvios\n3\na cada 15 meses, em média\nMaior envio\nUS$ 4.000,00\n12/07/2023\nMédia por envio\nUS$ 4.000,00\nO degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 31/03/2027.\nRitmo do retorno\nTIR (taxa interna de retorno) das datas reais\nno período\nao ano\nao mês\n14,9%\nna moeda\n+US$ 1.540,00\nno total\n35,9%\nem reais\n+R$ 18.353,27\nno total\nDe 12/07/2023 a 31/03/2027 (3,7 anos) · capital médio US$ 10.447,72 (R$ 52.155,82)\nContra o CDI\nBruto\nLíquido de IR\nVocê, US$\n14,9%\n+US$ 1.540,00\nabaixo, a comparação em reais\nVocê, R$\n35,9%\n+R$ 18.353,27\nCDI\n51,9%\n+R$ 27.060,40\nNo mesmo capital e no mesmo prazo, o CDI teria rendido R$ 8.707,13 a mais.\nComo o CDI entra na comparação\nComo o retorno é calculado\nRendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\n+3,2%\n+420,00\n+8,6%\n+R$ 6.124,06\nfim 13.380,00\n2027\naté hoje\n+5,0%\n+160,00\n+5,0%\n+R$ 925,89\nhoje 13.540,00\nDesde 2023\n+3,8%\n+1.540,00\n+8,6%\n+R$ 18.353,27\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.\nRemetido\nUS$ 12.000,00\n3 remessas · desde jul/23\nCusto total\nR$ 60.000,00\ntudo que saiu do Brasil, com IOF\nCâmbio médio efetivo\nR$ 5,0000\ncom IOF · sem IOF R$ 5,0000\nIOF pago\nR$ 0,00\n0,00% do valor enviado\nRemessas\n3 envios · o câmbio efetivo já inclui o IOF · planilha modelo\nPor remessa\nPor ano\nExcluir as de USD\nA coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,7868 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento.\n18/04/2024\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 5,1000\nR$ 20.400,00\nR$ 23.147,20\n+13,5%\n36,1 meses\n14/03/2024\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 5,0000\nR$ 20.000,00\nR$ 23.147,20\n+15,7%\n37,3 meses\n12/07/2023\nConta corrente\n🇺🇸\nCorretora no exterior\nUS$ 4.000,00\nR$ 4,9000\nR$ 19.600,00\nR$ 23.147,20\n+18,1%\n45,3 meses\nTotal\n3 remessas\nUS$ 12.000,00\nR$ 60.000,00\nR$ 69.441,60\n+15,7%",
+  "relogio": "Thu Apr 22 2027 10:00:15 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-inflacao.png": {
+  "altura": 4504,
+  "texto": "Inflação pessoal\nPeríodo\ndez/25 a nov/26\n12 meses\n12 meses\nNo ano\n5 anos\nTudo\nEscolher meses…\nComparar com\nSem comparação\nSem comparação\nPeríodo anterior\nEscolher início…\nSua inflação\n5,17%\nAcima da inflação oficial\n+0,35 ponto\nInflação oficial (IPCA)\n4,82%\nDe dezembro de 2025 a novembro de 2026, os preços do que você compra subiram 5,17%. A inflação oficial, o IPCA, foi de 4,82%: a sua ficou 0,35 ponto percentual acima (5,17% menos 4,82%). O que mais explica: Transportes, que subiu só 2,61% e pesa menos nos seus gastos do que na média do país (13,43% contra 20,03%).\nComo a conta é feita\nEm três passos, com os seus números\n\nA conta junta duas coisas: para onde vai o seu dinheiro e quanto os preços subiram em cada grupo de gastos que o IBGE acompanha, como alimentação, habitação e transportes. Veja no grupo em que você mais gasta, Habitação:\n\n1\nQuanto você gasta\nR$ 30,15\nde cada R$ 100 que você gastou no período foram para esse grupo\n×\n2\nQuanto os preços subiram\n3,80%\nfoi quanto os preços desse grupo subiram no país no período, segundo o IBGE\n=\n3\nQuanto pesou para você\nR$ 1,15\na mais em cada R$ 100: os R$ 30,15 passaram a custar R$ 31,30\nA mesma conta é feita nos seus 9 grupos de gastos. Somando todos, o que custava R$ 100 passou a custar R$ 105,17. Por isso a sua inflação é 5,17%.\nVer a conta de cada grupo\nPor que não é igual à inflação oficial?\n\nO IPCA faz essa mesma conta, só que com os gastos médios das famílias do país. Os seus são diferentes, e o que mais pesa na diferença é Transportes: de cada R$ 100, você gasta R$ 13,43 com esse grupo, e a média do país, R$ 20,03. Esse grupo subiu só 2,61%, menos que a inflação oficial (4,82%), e segurou o IPCA. Como você gasta menos com ele, segurou menos a sua.\n\nMês a mês\nQuanto os preços acumularam desde o começo do período\nSua inflação\nIPCA\nAcima do IPCA\nAbaixo\nDe onde vem a sua inflação\nA conta, grupo a grupo: 1 ponto é R$ 1 a mais em cada R$ 100 gastos. Abra um grupo para ver a conta dele.\nAjustar grupos\nPeso nos seus gastos\nPeso nos gastos médios do país (IPCA)\nAlimentação e bebidas\nMercado e Bares e restaurantes\n+1,98 ponto\n26,38% dos seus gastos × alta de 7,52%\nHabitação\nCasa\n+1,15 ponto\n30,15% dos seus gastos × alta de 3,80%\nEducação\nEducação\n+1,04 ponto\n17,46% dos seus gastos × alta de 5,96%\nTransportes\nTransporte\n+0,35 ponto\n13,43% dos seus gastos × alta de 2,61%\nDespesas pessoais\nLazer e hobbies e Viagem\n+0,31 ponto\n5,50% dos seus gastos × alta de 5,67%\nSaúde e cuidados pessoais\nSaúde\n+0,20 ponto\n3,81% dos seus gastos × alta de 5,12%\nComunicação\nAssinaturas e serviços\n+0,06 ponto\n1,44% dos seus gastos × alta de 4,43%\nOutros gastos\nPresentes e doações\n+0,06 ponto\n1,17% dos seus gastos × alta de 4,82%\nArtigos de residência\nCompras\n+0,02 ponto\n0,66% dos seus gastos × alta de 3,29%\nSua inflação\na soma dos 9 grupos\n5,17%\nFicaram de fora: R$ 1.390,00 em Impostos e Taxas. Não são consumo, então não entram na conta.\nNo seu bolso\nO que essa inflação quer dizer no dia a dia\nA mesma cesta custa\nR$ 408 a mais por mês\nVocê gasta em média R$ 8.304 por mês com consumo. No começo do período, as mesmas compras custavam perto de R$ 7.896.\nReajuste que empata\n5,17%\nÉ quanto a sua renda precisa ter subido no período para você comprar as mesmas coisas de antes.\nR$ 100 do começo do período\nR$ 95,08 hoje\nDinheiro parado desde dezembro de 2025 compra hoje menos: cada R$ 100 valem o que R$ 95,08 valiam.\nTeve reajuste no período? Veja se ele cobriu a sua inflação.\n%\nDigite o percentual do seu reajuste de salário, aluguel recebido ou outra renda.\nLimites da conta e fontes\n\nÉ uma estimativa. A conta usa a alta média dos preços no país, medida pelo IBGE, e não o preço que você pagou em cada compra. Ela também considera que você dividiu os seus gastos do mesmo jeito o período inteiro.\n\nEntram só os gastos de consumo já pagos. Investimentos, dívidas, impostos e doações ficam de fora. Categoria sem grupo de preços próprio acompanha a inflação oficial. Em Ajustar grupos você muda o grupo de qualquer categoria.\n\nOs números aparecem arredondados. Refazendo a conta à mão, pode sobrar um centésimo em algum grupo.\n\nFonte: IBGE, pelas séries do Banco Central do Brasil (SGS 433 e 1635 a 1643). IPCA publicado até novembro de 2026; índices conferidos em 14/12/2026 às 11h09. Peso de cada grupo no IPCA: IBGE, novembro de 2026. A variação acumulada pode diferir em centésimos da divulgada pelo IBGE, por arredondamento.",
+  "relogio": "Thu Apr 22 2027 10:00:11 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": [],
+  "rsm": [
+   29,
+   348,
+   332,
+   347
+  ],
+  "frase": [
+   29,
+   587,
+   332,
+   108
+  ],
+  "graf": [
+   14,
+   1648.390625,
+   362,
+   352.5
+  ],
+  "kpi": [
+   [
+    "Sua inflação | 5,17%",
+    29,
+    348,
+    332,
+    74.5
+   ],
+   [
+    "Acima da inflação oficial | +0,35 ponto",
+    29,
+    430.5,
+    332,
+    74.5
+   ],
+   [
+    "Inflação oficial (IPCA) | 4,82%",
+    29,
+    513,
+    332,
+    52
+   ],
+   [
+    "De dezembro de 2025 a novembro de 2026, os preços do que você compra subiram 5,17%. A inflação oficial, o IPCA, foi de 4,82%: a sua ficou 0,35 ponto percentual acima (5,17% menos 4,82%). O que mais explica: Transportes, que subiu só 2,61% e pesa menos nos seus gastos do que na média do país (13,43% contra 20,03%).",
+    29,
+    587,
+    332,
+    108
+   ]
+  ],
+  "ipt": "Período\ndez/25 a nov/26\n12 meses\n12 meses\nNo ano\n5 anos\nTudo\nEscolher meses…\nComparar com\nSem comparação\nSem comparação\nPeríodo anterior\nEscolher início…\nSua inflação\n5,17%\nAcima da inflação oficial\n+0,35 ponto\nInflação oficial (IPCA)\n4,82%\nDe dezembro de 2025 a novembro de 2026, os preços do que você compra subiram 5,17%. A inflação oficial, o IPCA, foi de 4,82%: a sua ficou 0,35 ponto percentual acima (5,17% menos 4,82%). O que mais explica: Transportes, que subiu só 2,61% e pesa menos nos seus gastos do que na média do país (13,43% contra 20,03%).\nComo a conta é feita\nEm três passos, com os seus números\n\nA conta junta duas coisas: para onde vai o seu dinheiro e quanto os preços subiram em cada grupo de gastos que o IBGE acompanha, como alimentação, habitação e transportes. Veja no grupo em que você mais gasta, Habitação:\n\n1\nQuanto você gasta\nR$ 30,15\nde cada R$ 100 que você gastou no período foram para esse grupo\n×\n2\nQuanto os preços subiram\n3,80%\nfoi quanto os preços desse grupo subiram no país no período, segundo o IBGE\n=\n3\nQuanto pesou para você\nR$ 1,15\na mais em cada R$ 100: os R$ 30,15 passaram a custar R$ 31,30\nA mesma conta é feita nos seus 9 grupos de gastos. Somando todos, o que custava R$ 100 passou a custar R$ 105,17. Por isso a sua inflação é 5,17%.\nVer a conta de cada grupo\nPor que não é igual à inflação oficial?\n\nO IPCA faz essa mesma conta, só que com os gastos médios das famílias do país. Os seus são diferentes, e o que mais pesa na diferença é Transportes:"
+ },
+ "celular-relatorios-marco.png": {
+  "diag": [
+   14,
+   248,
+   362,
+   534.5,
+   "Diagnóstico de março 2027 Comparado com seus últimos 12 meses Ajustar cálculo Todas as categorias Você gastou mais do que recebeu As saídas superaram as entradas em R$ 285,90 no período. O maior desvio veio de Transporte: +R$ 459,05 em relação à média. Receita"
+  ],
+  "cascata": [
+   14,
+   1885,
+   362,
+   395.5,
+   "Cascata do período Da receita ao resultado · Março 2027"
+  ],
+  "mudou": [
+   14,
+   800.5,
+   362,
+   334.5,
+   "O que mudou Maiores desvios em relação à sua média de 12 meses Transporte média R$ 1.184,95 · agora R$ 1.644,00 +R$ 459,05 +39% Compras média R$ 199,08 · agora R$ 649,90 +R$ 450,82 +226% (3,3x) Saúde média R$ 268,09 · agora R$ 550,60 +R$ 282,51 +105% (2,1x) Ba"
+  ],
+  "conc": [
+   14,
+   1153,
+   362,
+   258.5,
+   "Concentração 3 categorias respondem por 67% do que você gastou Alimentação 26,3% R$ 2.697,20 Casa 24,8% R$ 2.536,80 Transporte 16,0% R$ 1.644,00 Outras 7 categorias 32,9% R$ 3.367,90"
+  ],
+  "bares": [
+   29,
+   1058.5,
+   332,
+   61.5,
+   "Bares e restaurantes média R$ 648,93 · agora R$ 820,40 +R$ 171,47 +26%"
+  ],
+  "altura": 5869,
+  "texto": "Relatórios\nMarço 2027\nTodas\nas contas\nVocê está em março de 2027\nVoltar para hoje\nDiagnóstico\nO que mudou\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de março 2027\nComparado com seus últimos 12 meses\nAjustar cálculo\nTodas as categorias\nVocê gastou mais do que recebeu\nAs saídas superaram as entradas em R$ 285,90 no período. O maior desvio veio de Transporte: +R$ 459,05 em relação à média.\nReceita guardada \nsua média (12m): 15,7% · meta: 20%\n−2,9%\n−18,6 p.p.\nsua média 15,7%\nDespesas do período\nsua média mensal (12m): R$ 8.938,63\nR$ 10.245,90\n+14,6%\nReserva\nquanto tempo o patrimônio cobre seus gastos\n12,9 meses\nmeta 6m\nO que mudou\nMaiores desvios em relação à sua média de 12 meses\nTransporte\nmédia R$ 1.184,95 · agora R$ 1.644,00\n+R$ 459,05\n+39%\nCompras\nmédia R$ 199,08 · agora R$ 649,90\n+R$ 450,82\n+226% (3,3x)\nSaúde\nmédia R$ 268,09 · agora R$ 550,60\n+R$ 282,51\n+105% (2,1x)\nBares e restaurantes\nmédia R$ 648,93 · agora R$ 820,40\n+R$ 171,47\n+26%\nConcentração\n3 categorias respondem por 67% do que você gastou\nAlimentação\n26,3%\nR$ 2.697,20\nCasa\n24,8%\nR$ 2.536,80\nTransporte\n16,0%\nR$ 1.644,00\nOutras 7 categorias\n32,9%\nR$ 3.367,90\nReceitas vs Despesas\nComparativo mensal · 12 meses até Mar/27\nBarras\nLinha\n12 meses até Mar/27\nCascata do período\nDa receita ao resultado · Março 2027\nReceitas por categoria\nDe onde veio o dinheiro · Março 2027\nReceitas\nR$ 9.960,00\n1 categoria\nSalário\nR$ 9.960,00\n100,0%\nTOTAL\nR$ 9.960,00\nDespesas por categoria\nPara onde foi o dinheiro · Março 2027\nDespesas\nR$ 10.245,90\n10 categorias\nAlimentação\nR$ 2.697,20\n26,3%\nCasa\nR$ 2.536,80\n24,8%\nTransporte\nR$ 1.644,00\n16,0%\nEducação\nR$ 1.450,00\n14,2%\nCompras\nR$ 649,90\n6,3%\nSaúde\nR$ 550,60\n5,4%\nImpostos e Taxas\nR$ 215,00\n2,1%\nLazer e hobbies\nR$ 192,90\n1,9%\nPresentes e doações\nR$ 189,70\n1,9%\nAssinaturas e serviços\nR$ 119,80\n1,2%\nTOTAL\nR$ 10.245,90\nMapa de calor\nGasto por categoria · Últimos 6 meses · toque numa célula\nAlimentação\nCasa\nEducação\nTransporte\nCompras\nImpostos e Taxas\nLazer e hobbies\nOutras\nout/26\nnov/26\ndez/26\njan\nfev\nmar\n2,4 mil\n2,8 mil\n2,7 mil\n2,7 mil\n2,8 mil\n2,7 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n1,5 mil\n1,5 mil\n1,5 mil\n2,7 mil\n1,5 mil\n1,5 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,6 mil\n–\n659\n360\n360\n360\n650\n–\n–\n–\n1,2 mil\n215\n215\n215\n308\n92\n205\n354\n193\n444\n247\n2,3 mil\n263\n250\n860\nTOTAL\nR$ 16,1 mil\nR$ 15,1 mil\nR$ 9,9 mil\nR$ 7,7 mil\nR$ 2,4 mil\nR$ 1,7 mil\nR$ 1,4 mil\nR$ 4,4 mil\nAlimentação · fevereiro\n30% das despesas do mês · média R$ 2.683,00/mês\nR$ 2.800,80\naté R$ 263\nR$ 263 a R$ 860\nR$ 860 a R$ 1,5 mil\nR$ 1,5 mil a R$ 2,5 mil\nacima de R$ 2,5 mil\nMaiores variações\nDespesas por categoria · Março 2027 vs fev/27\nSaúde\n+324%\nCompras\n+81%\nTransporte\n+36%\nAlimentação\n−4%\nLazer e hobbies\n−45%\nRecorrentes vs pontuais\nComposição da despesa mensal · últimos 12 meses até mar/27 · toque numa barra\nRecorrente\n91%\nRecorrente/mês\nR$ 8.168,47\nMaior compromisso\nAluguel\nRecorrente · Mar/27\nR$ 8.599,3084% do mês\nAluguelFIXA\n10/03 · Casa\nR$ 2.300,00\nEscolaFIXA\n10/03 · Educação\nR$ 1.450,00\nMercado da VilaREPETIDA\n27/03 · Mercado\nR$ 446,90\nMercado da VilaREPETIDA\n08/03 · Mercado\nR$ 431,20\nMercado da VilaREPETIDA\n01/03 · Mercado\nR$ 408,60\nCombustívelREPETIDA\n18/03 · Transporte\nR$ 402,00\nMercado da VilaREPETIDA\n15/03 · Mercado\nR$ 397,80\nCombustívelREPETIDA\n04/03 · Transporte\nR$ 394,00\nMostrar os outros 20 lançamentos · R$ 2.368,80\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.\nSazonalidade\nMédia de despesas por mês do ano · out/25 a mar/27 (18 meses)\nSaldo acumulado\nEvolução mês a mês\n12 meses até Mar/27",
+  "relogio": "Thu Apr 22 2027 10:00:13 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

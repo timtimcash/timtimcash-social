@@ -1,0 +1,51 @@
+{
+ "celular-transacoes-1-antes.png": {
+  "busca": [
+   68,
+   404.1,
+   276,
+   38,
+   ""
+  ],
+  "altura": 1000,
+  "texto": "Transações\nMarço 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n116.414\n,26\nem 31/03/2027\nVer detalhes\nTransações\n24 transações20 pagas4 pendentes844 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nsáb · 27 de março\nEditar\nExcluir\nNotebook\n5/10\nConta correnteCompras\n−R$ 360,00\npendente\nqui · 25 de março\nEditar\nExcluir\nDentista\nConta correnteSaúde\n−R$ 260,00\npendente\nter · 23 de março\nEditar\nExcluir\nRevisão do carro\nConta correnteTransporte\n−R$ 480,00\npendente\nsáb · 20 de março\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npendente\nseg · 15 de março\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 397,80\npaga\nEditar\nExcluir\nStreaming de música\nConta corrente\nFixaAssinaturas e serviços\n−R$ 21,90\npaga\ndom · 14 de março\nEditar\nExcluir\nCinema\nConta correnteLazer e hobbies\n−R$ 88,00\npaga\nsáb · 13 de março\nEditar\nExcluir\nPadaria\nConta correnteBares e restaurantes\n−R$ 124,60\npaga\nsex · 12 de março\nEditar\nExcluir\nPedido delivery\nConta correnteBares e restaurantes\n−R$ 69,50\npaga\nEditar\nExcluir\nStreaming de vídeo\nConta corrente\nFixaAssinaturas e serviços\n−R$ 55,90\npaga\nqui · 11 de março\nEditar\nExcluir\nEstacionamento\nConta correnteTransporte\n−R$ 92,00\npaga\nqua · 10 de março\nEditar\nExcluir\nIPTU 2027 · 2ª parcela\nConta correnteImpostos e Taxas\n−R$ 215,00\npaga\nEditar\nExcluir\nEscola\nConta corrente\nFixaEducação\n−R$ 1.450,00\npaga\nEditar\nExcluir\nAluguel\nConta corrente\nFixaCasa\n−R$ 2.300,00\npaga\nter · 9 de março\nEditar\nExcluir\nFarmácia\nConta correnteSaúde\n−R$ 54,70\npaga\nseg · 8 de março\nEditar\nExcluir\nLiquidificador · loja online\nConta correnteCompras\n−R$ 289,90\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 431,20\npaga\nsáb · 6 de março\nEditar\nExcluir\nRestaurante\nConta correnteBares e restaurantes\n−R$ 166,00\npaga\nsex · 5 de março\nqui · 4 de março\nqua · 3 de março\nter · 2 de março\nseg · 1 de março",
+  "relogio": "Mon Mar 15 2027 10:00:09 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ },
+ "celular-transacoes-2-busca.png": {
+  "busca": [
+   68,
+   422.1,
+   252,
+   38,
+   "liquidificador"
+  ],
+  "resumo": [
+   29,
+   329.6,
+   332,
+   131.5,
+   "Transações filtrado 1 transação1 paga0 pendentessomam R$ 289,90844 no histórico Selecionar"
+  ],
+  "item": [
+   15,
+   740.6,
+   360,
+   72,
+   "Liquidificador · loja online Conta correnteCompras −R$ 289,90 paga"
+  ],
+  "dia": [
+   15,
+   706.1,
+   360,
+   33.5,
+   "seg · 8 de março"
+  ],
+  "altura": 1000,
+  "texto": "Transações\nMarço 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n116.414\n,26\nem 31/03/2027\nVer detalhes\nTransações filtrado\n1 transação1 paga0 pendentessomam R$ 289,90844 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nAgir sobre a transação filtrada\nRecategorizar todas\nTrocar conta\nLimpar filtro\nseg · 8 de março\nEditar\nExcluir\nLiquidificador · loja online\nConta correnteCompras\n−R$ 289,90\npaga\n1 transação no filtro",
+  "relogio": "Mon Mar 15 2027 10:00:12 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

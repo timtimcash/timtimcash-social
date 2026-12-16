@@ -1,0 +1,93 @@
+{
+ "celular-calculadoras-corrigir.png": {
+  "abas": [
+   20,
+   567.3,
+   171,
+   44,
+   "Corrigir valor"
+  ],
+  "valor": [
+   83.4,
+   726.8,
+   251.6,
+   56,
+   "100,00"
+  ],
+  "de": [
+   40,
+   1057.1,
+   150,
+   46,
+   "jan/2017"
+  ],
+  "ate": [
+   200,
+   1057.1,
+   150,
+   46,
+   "nov/2026"
+  ],
+  "resultado": [
+   39,
+   1295.3,
+   199.9,
+   16.5,
+   "VALOR CORRIGIDO PELO IPCA"
+  ],
+  "frase": [
+   39,
+   1418.8,
+   312,
+   67.4,
+   "Os preços subiram 61,95% no período: R$ 100,00 de jan/2017 valem R$ 161,95 em nov/2026."
+  ],
+  "fator": [
+   55,
+   1598.2,
+   280,
+   44.5,
+   "Fator de correção 1,6195106"
+  ],
+  "outros": [
+   39,
+   1900.7,
+   214.6,
+   20.3,
+   "O mesmo valor por outros índices"
+  ],
+  "igpm": [
+   29,
+   1979.2,
+   332,
+   52.3,
+   "IGP-M R$ 190,44 +90,44%"
+  ],
+  "cdi": [
+   29,
+   1927,
+   332,
+   52.3,
+   "CDI R$ 241,56 +141,56%"
+  ],
+  "poup": [
+   29,
+   2031.5,
+   332,
+   52.3,
+   "Poupança R$ 177,62 +77,62%"
+  ],
+  "ipca_chip": [
+   72,
+   1325.8,
+   192.6,
+   18,
+   "jan/2017 a nov/2026 · 119 meses"
+  ],
+  "altura": 6183,
+  "texto": "$\n$\ntimtimcash\nEntrar\nCriar conta\nCALCULADORAS\nCorrija valores e simule juros\ncom números oficiais.\n\nInflação, Selic, CDI e poupança, além de financiamento, aplicação mensal e valor futuro. Grátis, sem cadastro, com os índices do Banco Central, do IBGE e da FGV.\n\nÍndices atualizados em 15/12/2026\nAs regras do Banco Central do Brasil\nIPCA\n12 meses\n4,82%\n↑ 0,19 p.p.\naté nov/26\nIGP-M\n12 meses\n6,26%\n↑ 1,02 p.p.\naté nov/26\nSelic\nmeta ao ano\n13,75%\n↓ 0,25 p.p.\ndesde 17/09\nCDI\nao ano\n13,65%\n1,07% ao mês\nem 14/12\nPoupança\nao mês\n0,67%\n8,34% ao ano\nem 14/12\nCorrigir valor\nAplicação mensal\nFinanciamento\nValor futuro\nValor\nR$\nCorrigir pelo\nIPCA\nIGP-M\nINPC\nSelic\nCDI\nPoupança\nOutros\nIGP-DI (FGV)\nIPCA-E (IBGE)\nIPC-Brasil (FGV)\nIPC-Fipe (Fipe)\nTR\nTaxa legal\n\nIBGE · A inflação oficial do país.\n\nPeríodo\nDe\njan/2017\nAté\nnov/2026\n12 meses\n5 anos\n10 anos\nDesde o Real\n\nSoma a variação de cada mês, do mês inicial ao final, os dois incluídos, pela regra do Banco Central do Brasil.\n\nVALOR CORRIGIDO PELO IPCA\njan/2017 a nov/2026 · 119 meses\nR$\n161\n,95\n↑ 61,95%\n\nOs preços subiram 61,95% no período: R$ 100,00 de jan/2017 valem R$ 161,95 em nov/2026.\n\nValor informado\nR$ 100,00\nCorreção\n+ R$ 61,95\nFator de correção\n1,6195106\nR$ 100\nR$ 125\nR$ 150\njan/2017\nnov/2026\nO mesmo valor por outros índices\nCDI\nR$ 241,56\n+141,56%\nIGP-M\nR$ 190,44\n+90,44%\nPoupança\nR$ 177,62\n+77,62%\nIPCA\nR$ 161,95\n+61,95%\nINPC\nR$ 160,38\n+60,38%\nCopiar resultado\nCopiar link\n\nFonte: IBGE, série 433 do Banco Central (SGS). Índices atualizados em 15/12/2026.\n\nMemória de cálculo\nExcel\nTRANSPARÊNCIA\nFontes e metodologia\nInflação\n\nA variação de cada mês, do mês inicial ao final, os dois incluídos, pela regra do Banco Central do Brasil. O fator sai com 7 casas e o valor corrigido é o valor vezes o fator.\n\nJuros e poupança\n\nSelic e CDI pela taxa de cada dia útil; poupança e TR pelo rendimento de cada aniversário; taxa legal em juros simples, com o mês incompleto pelos dias corridos (Resolução CMN 5.171/2024).\n\nFinanciamento e aplicação\n\nTabela Price com a 1ª prestação um mês depois; na aplicação, o depósito no início de cada mês. Sem seguros, tarifas e impostos.\n\nDe onde vêm os números\n\nDa API oficial do Banco Central do Brasil, o Sistema Gerenciador de Séries Temporais (SGS), que publica também os índices do IBGE, da FGV, da Fipe e da B3. A cópia é automática, todo dia às 10h07 e às 20h07 (horário de Brasília).\n\nO número de cada série abre os últimos valores direto no Banco Central.\n\nIPCA\nIBGE · mensal\nsérie 433\nINPC\nIBGE · mensal\nsérie 188\nIPCA-E\nIBGE · mensal\nsérie 10764\nIGP-M\nFGV · mensal\nsérie 28655\nIGP-DI\nFGV · mensal\nsérie 190\nIPC-Brasil\nFGV · mensal\nsérie 191\nIPC-Fipe\nFipe · mensal\nsérie 193\nSelic\nBanco Central · diária\nsérie 11\nSelic, meta do Copom\nBanco Central · a cada reunião\nsérie 432\nCDI\nB3 · diária\nsérie 12\nPoupança\nBanco Central · diária\nsérie 195\nPoupança até 03/05/2012\nBanco Central · diária\nsérie 25\nTR\nBanco Central · diária\nsérie 226\nTaxa legal\nBanco Central · mensal\nsérie 29543\nFontes oficiais\nBanco Central do Brasil · Dados Abertos\nIBGE · FGV · Fipe · B3\n\nOs resultados são uma referência e não substituem o cálculo do seu banco, de um contrato ou de um processo. O timtimcash não tem ligação com o Banco Central.\n\nDÚVIDAS\nPerguntas frequentes\nQual índice usar para corrigir um valor?\nO que é o fator de correção?\nComo a poupança rende?\nPor que o resultado pode ser diferente do meu banco?\nDe onde vêm os números e quando são atualizados?\nQuer ver para onde vai o seu dinheiro todo mês?\n\nO timtimcash organiza receitas, despesas, cartões e investimentos num lugar só. Comece grátis, sem prazo.\n\nCriar conta grátis\n$\n$\ntimtimcash\n\nSite de finanças pessoais com a profundidade que você precisa.\n\n@timtimcashcom\nPRODUTO\nRecursos\nComparar\nComo funciona\nPlanos\nCalculadoras\nFAQ\nSUPORTE\ncontato@timtimcash.com\nReportar problema\nLEGAL\nPrivacidade\nTermos de uso\nLGPD\n© 2026 timtimcash. Todos os direitos reservados.\nContato: contato@timtimcash.com\nValor corrigido: R$ 161,95",
+  "relogio": "Wed Mar 03 2027 10:00:12 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": []
+ }
+}

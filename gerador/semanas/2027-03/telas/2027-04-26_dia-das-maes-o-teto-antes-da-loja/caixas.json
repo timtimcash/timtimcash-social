@@ -1,0 +1,52 @@
+{
+ "celular-definir-limites-presentes.png": {
+  "titulo": [
+   17,
+   743.5,
+   288,
+   30,
+   "Definir orçamentos"
+  ],
+  "nivel": [
+   55.8,
+   877.5,
+   317.2,
+   40,
+   "Nos grupos Nas subcategorias"
+  ],
+  "busca": [
+   56,
+   990.5,
+   274,
+   28,
+   "Presentes"
+  ],
+  "linha": [
+   17,
+   1085.5,
+   356,
+   91,
+   "Presentes e doações média R$ 447 usar R$ 450"
+  ],
+  "total": [
+   1,
+   1237.5,
+   388,
+   83.5,
+   "LIMITE TOTAL POR MÊS 4 grupos R$ 3.150,00 +R$ 910,57 41% acima da média de 12 meses"
+  ],
+  "salvar": [
+   122.5,
+   1334,
+   250.5,
+   50,
+   "Salvar"
+  ],
+  "altura": 1400,
+  "texto": "Definir orçamentos\nLimite mensal de despesa e meta mensal de receita\nDespesas\nReceitas\nNível\nNos grupos\nNas subcategorias\nO limite de cada grupo já cobre o gasto das subcategorias dele. As subcategorias ficam só de consulta.\n19 grupos\nPreencher em lote\nPresentes e doações\nmédia R$ 447\nusar R$ 450\n8 categorias sem movimento em 12 meses\nmostrar\nLIMITE TOTAL POR MÊS\n4 grupos\nR$ 3.150,00\n+R$ 910,57 41% acima da média de 12 meses\nCancelar\nSalvar\nOrçamentos\nAbril 2027\nTodas\nas contas\nGasto total no período\nR$8.039,10\nAbril 2027\n26 de 30 dias\n73% do limite\n87% do período\nR$ 3.954,30 no orçamento de R$ 5.450,00\nR$ 4.084,80 sem limite · 51% do gasto · 4 categorias\nLimite definido\nR$ 5.450,00\n5 de 9 categorias\nUsado do limite\nR$ 3.954,30\n73% do limite · o período está em 87%\nSobra do limite\nR$ 1.495,70\nR$ 373 por dia nos 4 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 4.084,80 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nAlimentação\nR$ 2.582\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.400\noutro valor\nCasa\nR$ 2.300\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nEducação\nR$ 1.450\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.600\noutro valor\nProgresso por categoria\nAbril 2027 · 5 categorias\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 26 de 30 do período), e a barra à esquerda dela está dentro do ritmo\nJÁ PASSARAM DO LIMITE\n1 categoria\n= hoje\nBares e restaurantes\nR$ 751 de R$ 600\n125%\nExcedeu em R$ 151\ne, no ritmo, fecha em\nR$ 866\n44% ACIMA\nVÃO ESTOURAR NO RITMO ATUAL\n1 categoria\n= hoje\nMercado\nR$ 1.831 de R$ 2.000\n92%\nno ritmo, fecha em\nR$ 2.113\n6% ACIMA\nNO LIMITE\n1 categoria\n= hoje\nLazer e hobbies\nR$ 332 de R$ 400\n83%\nno ritmo, fecha em\nR$ 383\nNO LIMITE\nTRANQUILAS\n2 categorias\n= hoje\nTransporte\nR$ 903 de R$ 1.950\n46%\nno ritmo, fecha em\nR$ 1.041\n53% DO LIMITE\nSaúde\nR$ 136 de R$ 500\n27%\nno ritmo, fecha em\nR$ 157\n32% DO LIMITE\nMostrar as outras 4 categorias com gasto e sem limite",
+  "relogio": "Mon Apr 26 2027 10:00:16 GMT-0300 (Horário Padrão de Brasília)",
+  "build": "2026-12-14.4",
+  "erros": [],
+  "campo_valor": "R$ 300,00"
+ }
+}
