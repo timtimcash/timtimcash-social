@@ -735,7 +735,8 @@ def capa_29(T):
     corpo = f"""<div class='eyebrow'>Planejamento</div>
 <div class='h1' style='font-size:100px'>Quanto do seu gasto se repete?</div>
 <div style='margin-top:52px'>{anel_29()}</div>"""
-    return capa("papel", corpo, 1, T)
+    # 16/12/2026: capa em verde suave (era papel). Com o Reel de 15/01 fora da grade, a capa de 11/01 (papel) ficaria a 3 posts desta.
+    return capa("suave", corpo, 1, T)
 
 
 def post_29():
