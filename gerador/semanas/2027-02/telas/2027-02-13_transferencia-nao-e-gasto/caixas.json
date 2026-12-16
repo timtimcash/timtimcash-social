@@ -2,14 +2,14 @@
  "1302_visao_fev": {
   "Movimento de fevereiro 2027": {
    "x": 31,
-   "y": 432,
+   "y": 432.25,
    "w": 328,
    "h": 40,
    "tag": "DIV"
   },
   "Guardou": {
    "x": 31,
-   "y": 478,
+   "y": 478.25,
    "w": 328,
    "h": 18,
    "tag": "DIV"
@@ -18,14 +18,15 @@
   "Despesas R$": null,
   "Resultado do período": {
    "x": 31,
-   "y": 587,
-   "w": 122.75,
-   "h": 18,
+   "y": 627.5,
+   "w": 154.453125,
+   "h": 19.5,
    "tag": "SPAN"
   },
   "PARCIAL": null,
   "_rolagem": 0,
-  "_texto": "Visão geral | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | Mar/26 | Fev/27 | Movimento de fevereiro 2027 | PARCIAL | Guardou 33,6% da receita | 33,6% | 66,4% | Receitas R$ 9.960,00 | Despesas R$ 6.610,10 | Resultado do período | R$ 3.349,90 | Receitas | R$ 9.960 | queda de | 5,7% | Despesas | R$ 6.610 | queda de | 23,4% | Resultado | R$ 3.349 | alta de | 73,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | ↓ 5,7% (este mês vs média) | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechado"
+  "_texto": "Visão geral | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | alta de | 24,6% desde mar/26 | Mar/26 | Fev/27 | Movimento de fevereiro 2027 | PARCIAL | Guardou 33,6% da receita | 33,6% | 66,4% | Receitas | R$ 9.960,00 | queda de | 5,7% | Despesas | R$ 6.610,10 | queda de | 23,4% | Resultado do período | R$ 3.349,90 | alta de | 73,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | ↓ 5,7% (este mês vs média) | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechados | ↓ 23,4% (este mês vs média) | Saldo acumulado | R$ 115.733,66 | +R$ 22.848,66 | Mar/26 | Fev/27 | Reserva financeira | 13,4 | meses | R$ 115.733,66 ÷ R$ 8.631,22/mês (despesa média) | média de 12 meses com movimento | Por categoria | Despesas do período | Despesas | Receitas | Fevereiro 2027 | Despesas | R$ 6.610,10 | 8 categorias | Maiores despesas | Do período | Casa | R$ 2.300,00 35% | Alimentação | 2 subcategorias | R$ 1.697,60 26% | Educação | R$ 1.450,00 22% | Transporte | R$ 550,40 8% | Lazer e hobbies | R$ 269,90 4% | Impostos e Taxas | R$ 215,00 3% | Minhas contas | Saldos em tempo real | + Nova conta | PATRIMÔNIO TOTAL | R$ 115.733,66 | POSITIVAS | R$ 115.733,66 | Corretora no exterior | INVESTIMENTO | R$ 60.000,00 | Reserva | INVESTIMENTO | R$ 25.974,60 | Conta corrente | R$ 18.188,46 | Banco na Europa | INVESTIMENTO | R$ 11.525,40 | Carteira do Carnaval | DINHEIRO | R$ 45,20 | Últimas transações | Toque em uma para editar | Ver todas → | sáb · 27 de fevereiro | sáb · 20 de fevereiro | seg · 15 de fevereiro | sáb · 13 de fevereiro | sex · 12 de fevereiro | qua · 10 de fevereiro | Insights | Análise automática do período | Excelente! Receita guardada: 34% | Você guardou R$ 3.349,90 de R$ 9.960,00 recebidos. Continue assim! | Casa: 35% das despesas | Concentra R$ 2.300,00 dos seus gastos.",
+  "_build": "2026-12-14.4"
  },
  "1302_transf_fev": {
   "Fevereiro 2027": {
@@ -42,43 +43,60 @@
    "h": 48,
    "tag": "BUTTON"
   },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
+  "Agir sobre": null,
   "sex · 5 de fevereiro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 642.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
   "Aplicação na reserva": {
    "x": 81,
-   "y": 754.1875,
+   "y": 688.59375,
    "w": 142.09375,
    "h": 16.796875,
    "tag": "SPAN"
   },
   "qui · 4 de fevereiro": {
    "x": 15,
-   "y": 802.59375,
+   "y": 753.078125,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
   "Dinheiro para a folia": {
    "x": 81,
-   "y": 866.6875,
+   "y": 815.578125,
    "w": 134.171875,
    "h": 16.796875,
    "tag": "SPAN"
   },
+  "_titulo": [
+   29,
+   329.6,
+   197.3,
+   79.5,
+   "Transações filtrado 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico"
+  ],
+  "_busca": [
+   29,
+   421.1,
+   332,
+   40,
+   ""
+  ],
+  "_cabeca": [
+   15,
+   311.6,
+   360,
+   279.5,
+   "Transações filtrado 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
   "_rolagem": 0,
-  "_resumo": "2 transações · 2 pagas · 0 pendentes · somam R$ 2.000,00"
+  "_resumo": "2 transações · 2 pagas · 0 pendentes · somam R$ 2.000,00",
+  "_texto": "Transações | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 115.733 | ,66 | em 28/02/2027 | Ver detalhes | Transações filtrado | 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Limpar filtro | sex · 5 de fevereiro | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qui · 4 de fevereiro | Editar | Excluir | Dinheiro para a folia | Conta corrente→Carteira do Carnaval | Transf. | R$ 500,00",
+  "_build": "2026-12-14.4"
  },
  "1302_reserva_2026": {
   "Ano 2026": {
@@ -95,48 +113,65 @@
    "h": 48,
    "tag": "BUTTON"
   },
-  "Agir sobre": {
-   "x": 33,
-   "y": 620.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
+  "Agir sobre": null,
   "seg · 7 de dezembro": {
    "x": 15,
-   "y": 724.09375,
+   "y": 708.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
   "sex · 6 de novembro": {
    "x": 15,
-   "y": 820.59375,
+   "y": 819.078125,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
   "ter · 6 de outubro": {
    "x": 15,
-   "y": 933.09375,
+   "y": 946.0625,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   97.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico"
+  ],
+  "_busca": [
+   29,
+   487.1,
+   332,
+   40,
+   ""
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   297.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
   "_rolagem": 0,
-  "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 18.000,00"
+  "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 18.000,00",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Limpar filtro | seg · 7 de dezembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de novembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | ter · 6 de outubro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | dom · 6 de setembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qui · 6 de agosto, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | seg · 6 de julho, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sáb · 6 de junho, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qua · 6 de maio, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | seg · 6 de abril, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de março, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de fevereiro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | ter · 6 de janeiro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00",
+  "_build": "2026-12-14.4"
  },
  "1302_visao_2026": {
   "Movimento de 2026": {
    "x": 31,
-   "y": 432,
+   "y": 480.25,
    "w": 328,
    "h": 40,
    "tag": "DIV"
   },
   "Guardou": {
    "x": 31,
-   "y": 478,
+   "y": 526.25,
    "w": 328,
    "h": 18,
    "tag": "DIV"
@@ -145,13 +180,15 @@
   "Despesas R$": null,
   "Resultado do período": {
    "x": 31,
-   "y": 587,
-   "w": 122.75,
-   "h": 18,
+   "y": 675.5,
+   "w": 144.515625,
+   "h": 19.5,
    "tag": "SPAN"
   },
+  "PARCIAL": null,
   "_rolagem": 0,
-  "_texto": "Visão geral | Ano 2026 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | Mar/26 | Fev/27 | Movimento de 2026 | Guardou 19,4% da receita | 19,4% | 80,6% | Receitas R$ 126.293,36 | Despesas R$ 101.854,70 | Resultado do período | R$ 24.438,66 | Receitas | R$ 126.293 | alta de | 17,3% | Despesas | R$ 101.854 | alta de | 23,7% | Resultado | R$ 24.438 | queda de | 11,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechados | Saldo acumulado | R$ 115.733,66 | +R$ 22."
+  "_texto": "Visão geral | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | alta de | 24,6% desde mar/26 | Mar/26 | Fev/27 | Movimento de 2026 | Guardou 19,4% da receita | 19,4% | 80,6% | Receitas | R$ 126.293,36 | alta de | 17,3% | Despesas | R$ 101.854,70 | alta de | 23,7% | Resultado do período | R$ 24.438,66 | queda de | 11,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Ano de 2026 | Fluxo mensal | Jan/26 a Dez/26 | Média por mês · Jan/26 a Dez/26 | Receitas | R$ 10.524,45 | Despesas | R$ 8.487,89 | Análise do período | Ano de 2026, escolhido no topo · meses sem lançamentos são ignorados | Receita média | R$ 10.524,45 | Jan/26 a Dez/26 · meses fechados | Despesa média | R$ 8.487,89 | Jan/26 a Dez/26 · meses fechados | Saldo acumulado | R$ 113.563,66 | +R$ 24.378,66 | Jan/26 | Dez/26 | Reserva financeira | 13,4 | meses | R$ 113.563,66 ÷ R$ 8.487,89/mês (despesa média) | média de 12 meses com movimento | Por categoria | Despesas do período | Despesas | Receitas | Ano de 2026 | Despesas | R$ 101.854,70 | 12 categorias | Maiores despesas | Do período | Casa | R$ 30.054,00 30% | Alimentação | 2 subcategorias | R$ 26.522,22 26% | Educação | R$ 17.400,00 17% | Transporte | R$ 13.281,49 13% | Lazer e hobbies | R$ 4.358,65 4% | Saúde | R$ 3.429,44 3% | Minhas contas | Saldos em tempo real | + Nova conta | PATRIMÔNIO TOTAL | R$ 115.733,66 | POSITIVAS | R$ 115.733,66 | Corretora no exterior | INVESTIMENTO | R$ 60.000,00 | Reserva | INVESTIMENTO | R$ 25.974,60 | Conta corrente | R$ 18.188,46 | Banco na Europa | INVESTIMENTO | R$ 11.525,40 | Carteira do Carnaval | DINHEIRO | R$ 45,20 | Últimas transações | Toque em uma para editar | Ver todas → | ter · 29 de dezembro, 2026 | seg · 28 de dezembro, 2026 | dom · 27 de dezembro, 2026 | sáb · 26 de dezembro, 2026 | qui · 24 de dezembro, 2026 | qua · 23 de dezembro, 2026 | Insights | Análise automática do período | Receita guardada: 19% | Você guardou R$ 24.438,66 no período. A meta recomendada é de 20% da receita. | Casa: 30% das despesas | Concentra R$ 30.054,00 dos seus gastos. | 1 orçamento acima de 70% | Lazer e hobbies",
+  "_build": "2026-12-14.4"
  },
  "1302_transferencia": {
   "Nova transação": {

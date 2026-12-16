@@ -7,50 +7,50 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
   "Exame de rotina": {
    "x": 81,
-   "y": 760,
+   "y": 807.09375,
    "w": 107.421875,
    "h": 16.796875,
    "tag": "SPAN"
   },
-  "Farmácia": null,
   "qui · 24 de setembro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 754.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
-  "sex · 11 de dezembro": null,
-  "_rolagem": 0,
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   79.5,
+   "Transações filtrado 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico"
+  ],
   "busca": [
-   68,
-   422,
-   276,
-   38
+   29,
+   469,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   279.5,
+   "Transações filtrado 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
   ],
   "filtros": [
-   32,
-   540,
-   79,
-   36
+   29,
+   523,
+   120,
+   38
   ],
-  "_resumo": "1 transação · 1 paga · 0 pendentes · somam R$ 150,00"
+  "_rolagem": 0,
+  "_resumo": "1 transação · 1 paga · 0 pendentes · somam R$ 150,00",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre a transação filtrada | Recategorizar todas | Trocar conta | Limpar filtro | qui · 24 de setembro, 2026 | Editar | Excluir | Exame de rotina | Conta correnteSaúde | −R$ 150,00 | paga",
+  "_build": "2026-12-14.4"
  },
  "1102_farmacia": {
   "Ano 2026": {
@@ -60,50 +60,50 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
-  "Exame de rotina": null,
   "Farmácia": {
    "x": 81,
-   "y": 760,
+   "y": 807.09375,
    "w": 63,
    "h": 16.796875,
    "tag": "SPAN"
   },
-  "qui · 24 de setembro": null,
   "sex · 11 de dezembro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 754.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
-  "_rolagem": 0,
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   79.5,
+   "Transações filtrado 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico"
+  ],
   "busca": [
-   68,
-   422,
-   276,
-   38
+   29,
+   469,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   279.5,
+   "Transações filtrado 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
   ],
   "filtros": [
-   32,
-   540,
-   79,
-   36
+   29,
+   523,
+   120,
+   38
   ],
-  "_resumo": "23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44"
+  "_rolagem": 0,
+  "_resumo": "23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 23 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | sex · 11 de dezembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 66,80 | paga | seg · 23 de novembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 72,40 | paga | seg · 9 de novembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 54,90 | paga | qui · 22 de outubro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 81,90 | paga | qui · 8 de outubro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 62,40 | paga | qui · 17 de setembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 74,30 | paga | ter · 8 de setembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 58,90 | paga | sáb · 22 de agosto, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 163,70 | paga | sáb · 8 de agosto, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 212,86 | paga | qua · 22 de julho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 157,81 | paga | qua · 8 de julho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 193,59 | paga | seg · 22 de junho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 152,09 | paga | seg · 8 de junho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 205,92 | paga | sex · 22 de maio, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 173,09 | paga | sex · 8 de maio, 2026 | qua · 22 de abril, 2026 | qua · 8 de abril, 2026 | dom · 22 de março, 2026 | dom · 8 de março, 2026 | dom · 22 de fevereiro, 2026 | dom · 8 de fevereiro, 2026 | qui · 22 de janeiro, 2026 | qui · 8 de janeiro, 2026",
+  "_build": "2026-12-14.4"
  },
  "1102_educacao": {
   "Ano 2026": {
@@ -113,42 +113,55 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 620.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
   "Escola": {
    "x": 81,
-   "y": 777.1875,
+   "y": 818.59375,
    "w": 44.421875,
    "h": 16.796875,
    "tag": "SPAN"
   },
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   97.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico"
+  ],
+  "busca": [
+   29,
+   487,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   297.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico Selecionar 1 1 categoria Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
+  "filtros": [
+   29,
+   541,
+   123,
+   38
+  ],
   "_rolagem": 0,
   "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00",
-  "_texto": "Transações | Ano 2026 | Todas | as contas | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00 · 815 no histórico | Selecionar | 1 | 1 categoria | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 12 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | qui · 10 de dezembro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de novembro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | sáb · 10 de outubro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | qui · 10 de setembro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | seg · 10 de agosto, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sex · 10 de julho, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | qua · 10 de junho, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | dom · 10 de maio, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sex · 10 de abril, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de março, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de fevereiro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sáb · 10 de janeiro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga"
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico | Selecionar | 1 | 1 categoria | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 12 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | qui · 10 de dezembro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | ter · 10 de novembro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | sáb · 10 de outubro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | qui · 10 de setembro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | seg · 10 de agosto, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sex · 10 de julho, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | qua · 10 de junho, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | dom · 10 de maio, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sex · 10 de abril, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | ter · 10 de março, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | ter · 10 de fevereiro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sáb · 10 de janeiro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga",
+  "_build": "2026-12-14.4"
  },
  "1302_visao_fev": {
   "Movimento de fevereiro 2027": {
    "x": 31,
-   "y": 432,
+   "y": 432.25,
    "w": 328,
    "h": 40,
    "tag": "DIV"
   },
   "Guardou": {
    "x": 31,
-   "y": 478,
+   "y": 478.25,
    "w": 328,
    "h": 18,
    "tag": "DIV"
@@ -157,14 +170,15 @@
   "Despesas R$": null,
   "Resultado do período": {
    "x": 31,
-   "y": 587,
-   "w": 122.75,
-   "h": 18,
+   "y": 627.5,
+   "w": 154.453125,
+   "h": 19.5,
    "tag": "SPAN"
   },
   "PARCIAL": null,
   "_rolagem": 0,
-  "_texto": "Visão geral | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | Mar/26 | Fev/27 | Movimento de fevereiro 2027 | PARCIAL | Guardou 33,6% da receita | 33,6% | 66,4% | Receitas R$ 9.960,00 | Despesas R$ 6.610,10 | Resultado do período | R$ 3.349,90 | Receitas | R$ 9.960 | queda de | 5,7% | Despesas | R$ 6.610 | queda de | 23,4% | Resultado | R$ 3.349 | alta de | 73,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | ↓ 5,7% (este mês vs média) | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechado"
+  "_texto": "Visão geral | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | alta de | 24,6% desde mar/26 | Mar/26 | Fev/27 | Movimento de fevereiro 2027 | PARCIAL | Guardou 33,6% da receita | 33,6% | 66,4% | Receitas | R$ 9.960,00 | queda de | 5,7% | Despesas | R$ 6.610,10 | queda de | 23,4% | Resultado do período | R$ 3.349,90 | alta de | 73,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | ↓ 5,7% (este mês vs média) | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechados | ↓ 23,4% (este mês vs média) | Saldo acumulado | R$ 115.733,66 | +R$ 22.848,66 | Mar/26 | Fev/27 | Reserva financeira | 13,4 | meses | R$ 115.733,66 ÷ R$ 8.631,22/mês (despesa média) | média de 12 meses com movimento | Por categoria | Despesas do período | Despesas | Receitas | Fevereiro 2027 | Despesas | R$ 6.610,10 | 8 categorias | Maiores despesas | Do período | Casa | R$ 2.300,00 35% | Alimentação | 2 subcategorias | R$ 1.697,60 26% | Educação | R$ 1.450,00 22% | Transporte | R$ 550,40 8% | Lazer e hobbies | R$ 269,90 4% | Impostos e Taxas | R$ 215,00 3% | Minhas contas | Saldos em tempo real | + Nova conta | PATRIMÔNIO TOTAL | R$ 115.733,66 | POSITIVAS | R$ 115.733,66 | Corretora no exterior | INVESTIMENTO | R$ 60.000,00 | Reserva | INVESTIMENTO | R$ 25.974,60 | Conta corrente | R$ 18.188,46 | Banco na Europa | INVESTIMENTO | R$ 11.525,40 | Carteira do Carnaval | DINHEIRO | R$ 45,20 | Últimas transações | Toque em uma para editar | Ver todas → | sáb · 27 de fevereiro | sáb · 20 de fevereiro | seg · 15 de fevereiro | sáb · 13 de fevereiro | sex · 12 de fevereiro | qua · 10 de fevereiro | Insights | Análise automática do período | Excelente! Receita guardada: 34% | Você guardou R$ 3.349,90 de R$ 9.960,00 recebidos. Continue assim! | Casa: 35% das despesas | Concentra R$ 2.300,00 dos seus gastos.",
+  "_build": "2026-12-14.4"
  },
  "1302_transf_fev": {
   "Fevereiro 2027": {
@@ -181,43 +195,60 @@
    "h": 48,
    "tag": "BUTTON"
   },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
+  "Agir sobre": null,
   "sex · 5 de fevereiro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 642.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
   "Aplicação na reserva": {
    "x": 81,
-   "y": 754.1875,
+   "y": 688.59375,
    "w": 142.09375,
    "h": 16.796875,
    "tag": "SPAN"
   },
   "qui · 4 de fevereiro": {
    "x": 15,
-   "y": 802.59375,
+   "y": 753.078125,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
   "Dinheiro para a folia": {
    "x": 81,
-   "y": 866.6875,
+   "y": 815.578125,
    "w": 134.171875,
    "h": 16.796875,
    "tag": "SPAN"
   },
+  "_titulo": [
+   29,
+   329.6,
+   197.3,
+   79.5,
+   "Transações filtrado 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico"
+  ],
+  "_busca": [
+   29,
+   421.1,
+   332,
+   40,
+   ""
+  ],
+  "_cabeca": [
+   15,
+   311.6,
+   360,
+   279.5,
+   "Transações filtrado 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
   "_rolagem": 0,
-  "_resumo": "2 transações · 2 pagas · 0 pendentes · somam R$ 2.000,00"
+  "_resumo": "2 transações · 2 pagas · 0 pendentes · somam R$ 2.000,00",
+  "_texto": "Transações | Fevereiro 2027 | Todas | as contas | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 115.733 | ,66 | em 28/02/2027 | Ver detalhes | Transações filtrado | 2 transações2 pagas0 pendentessomam R$ 2.000,00818 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Limpar filtro | sex · 5 de fevereiro | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qui · 4 de fevereiro | Editar | Excluir | Dinheiro para a folia | Conta corrente→Carteira do Carnaval | Transf. | R$ 500,00",
+  "_build": "2026-12-14.4"
  },
  "1302_reserva_2026": {
   "Ano 2026": {
@@ -234,48 +265,65 @@
    "h": 48,
    "tag": "BUTTON"
   },
-  "Agir sobre": {
-   "x": 33,
-   "y": 620.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
+  "Agir sobre": null,
   "seg · 7 de dezembro": {
    "x": 15,
-   "y": 724.09375,
+   "y": 708.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
   "sex · 6 de novembro": {
    "x": 15,
-   "y": 820.59375,
+   "y": 819.078125,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
   "ter · 6 de outubro": {
    "x": 15,
-   "y": 933.09375,
+   "y": 946.0625,
    "w": 360,
    "h": 49.5,
    "tag": "DIV"
   },
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   97.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico"
+  ],
+  "_busca": [
+   29,
+   487.1,
+   332,
+   40,
+   ""
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   297.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
   "_rolagem": 0,
-  "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 18.000,00"
+  "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 18.000,00",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações12 pagas0 pendentessomam R$ 18.000,00818 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Limpar filtro | seg · 7 de dezembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de novembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | ter · 6 de outubro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | dom · 6 de setembro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qui · 6 de agosto, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | seg · 6 de julho, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sáb · 6 de junho, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | qua · 6 de maio, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | seg · 6 de abril, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de março, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | sex · 6 de fevereiro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00 | ter · 6 de janeiro, 2026 | Editar | Excluir | Aplicação na reserva | Conta corrente→Reserva | Transf. | R$ 1.500,00",
+  "_build": "2026-12-14.4"
  },
  "1302_visao_2026": {
   "Movimento de 2026": {
    "x": 31,
-   "y": 432,
+   "y": 480.25,
    "w": 328,
    "h": 40,
    "tag": "DIV"
   },
   "Guardou": {
    "x": 31,
-   "y": 478,
+   "y": 526.25,
    "w": 328,
    "h": 18,
    "tag": "DIV"
@@ -284,13 +332,15 @@
   "Despesas R$": null,
   "Resultado do período": {
    "x": 31,
-   "y": 587,
-   "w": 122.75,
-   "h": 18,
+   "y": 675.5,
+   "w": 144.515625,
+   "h": 19.5,
    "tag": "SPAN"
   },
+  "PARCIAL": null,
   "_rolagem": 0,
-  "_texto": "Visão geral | Ano 2026 | Todas | as contas | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | Mar/26 | Fev/27 | Movimento de 2026 | Guardou 19,4% da receita | 19,4% | 80,6% | Receitas R$ 126.293,36 | Despesas R$ 101.854,70 | Resultado do período | R$ 24.438,66 | Receitas | R$ 126.293 | alta de | 17,3% | Despesas | R$ 101.854 | alta de | 23,7% | Resultado | R$ 24.438 | queda de | 11,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Últimos 12 meses | Fluxo mensal | Mar/26 a Fev/27 | Média por mês · Fev/26 a Jan/27 | Receitas | R$ 10.564,45 | Despesas | R$ 8.631,22 | Análise do período | Últimos 12 meses · meses sem lançamentos são ignorados | Receita média | R$ 10.564,45 | Fev/26 a Jan/27 · meses fechados | Despesa média | R$ 8.631,22 | Fev/26 a Jan/27 · meses fechados | Saldo acumulado | R$ 115.733,66 | +R$ 22."
+  "_texto": "Visão geral | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Patrimônio | R$ | 115.733 | ,66 | alta de | 3,0% em relação a jan/27 | 5 contas somadas | alta de | 24,6% desde mar/26 | Mar/26 | Fev/27 | Movimento de 2026 | Guardou 19,4% da receita | 19,4% | 80,6% | Receitas | R$ 126.293,36 | alta de | 17,3% | Despesas | R$ 101.854,70 | alta de | 23,7% | Resultado do período | R$ 24.438,66 | queda de | 11,3% | Comparado com a média por mês de Fev/26 a Jan/27 | Ano de 2026 | Fluxo mensal | Jan/26 a Dez/26 | Média por mês · Jan/26 a Dez/26 | Receitas | R$ 10.524,45 | Despesas | R$ 8.487,89 | Análise do período | Ano de 2026, escolhido no topo · meses sem lançamentos são ignorados | Receita média | R$ 10.524,45 | Jan/26 a Dez/26 · meses fechados | Despesa média | R$ 8.487,89 | Jan/26 a Dez/26 · meses fechados | Saldo acumulado | R$ 113.563,66 | +R$ 24.378,66 | Jan/26 | Dez/26 | Reserva financeira | 13,4 | meses | R$ 113.563,66 ÷ R$ 8.487,89/mês (despesa média) | média de 12 meses com movimento | Por categoria | Despesas do período | Despesas | Receitas | Ano de 2026 | Despesas | R$ 101.854,70 | 12 categorias | Maiores despesas | Do período | Casa | R$ 30.054,00 30% | Alimentação | 2 subcategorias | R$ 26.522,22 26% | Educação | R$ 17.400,00 17% | Transporte | R$ 13.281,49 13% | Lazer e hobbies | R$ 4.358,65 4% | Saúde | R$ 3.429,44 3% | Minhas contas | Saldos em tempo real | + Nova conta | PATRIMÔNIO TOTAL | R$ 115.733,66 | POSITIVAS | R$ 115.733,66 | Corretora no exterior | INVESTIMENTO | R$ 60.000,00 | Reserva | INVESTIMENTO | R$ 25.974,60 | Conta corrente | R$ 18.188,46 | Banco na Europa | INVESTIMENTO | R$ 11.525,40 | Carteira do Carnaval | DINHEIRO | R$ 45,20 | Últimas transações | Toque em uma para editar | Ver todas → | ter · 29 de dezembro, 2026 | seg · 28 de dezembro, 2026 | dom · 27 de dezembro, 2026 | sáb · 26 de dezembro, 2026 | qui · 24 de dezembro, 2026 | qua · 23 de dezembro, 2026 | Insights | Análise automática do período | Receita guardada: 19% | Você guardou R$ 24.438,66 no período. A meta recomendada é de 20% da receita. | Casa: 30% das despesas | Concentra R$ 30.054,00 dos seus gastos. | 1 orçamento acima de 70% | Lazer e hobbies",
+  "_build": "2026-12-14.4"
  },
  "1302_transferencia": {
   "Nova transação": {
@@ -376,14 +426,14 @@
   },
   "Nada vencido": {
    "x": 54,
-   "y": 375,
+   "y": 427,
    "w": 83.53125,
    "h": 15,
    "tag": "B"
   },
   "A vencer": {
    "x": 29,
-   "y": 434,
+   "y": 486,
    "w": 159.5,
    "h": 22.5,
    "tag": "H2"
@@ -391,76 +441,83 @@
   "EM 4 DIAS": null,
   "10/02/2027": {
    "x": 29,
-   "y": 606.296875,
+   "y": 667.6875,
    "w": 72.0625,
    "h": 18,
    "tag": "SPAN"
   },
   "Aluguel": {
-   "x": 75,
-   "y": 646.296875,
-   "w": 89.328125,
+   "x": 73,
+   "y": 710.6875,
+   "w": 185.09375,
    "h": 16.796875,
    "tag": "DIV"
   },
   "Escola": {
-   "x": 75,
-   "y": 707.09375,
-   "w": 89.328125,
+   "x": 73,
+   "y": 797.0625,
+   "w": 185.09375,
    "h": 16.796875,
    "tag": "DIV"
   },
   "IPTU 2027": {
-   "x": 75,
-   "y": 767.890625,
-   "w": 101.796875,
+   "x": 73,
+   "y": 883.4375,
+   "w": 197.5625,
    "h": 16.796875,
    "tag": "DIV"
   },
   "12/02/2027": {
    "x": 29,
-   "y": 829.078125,
+   "y": 968.8125,
    "w": 71.625,
    "h": 18,
    "tag": "SPAN"
   },
   "15/02/2027": {
    "x": 29,
-   "y": 931.875,
+   "y": 1097.1875,
    "w": 71.5,
    "h": 18,
    "tag": "SPAN"
   },
   "20/02/2027": {
    "x": 29,
-   "y": 1034.671875,
+   "y": 1225.5625,
    "w": 74.46875,
    "h": 18,
    "tag": "SPAN"
   },
   "27/02/2027": {
    "x": 29,
-   "y": 1137.46875,
+   "y": 1353.9375,
    "w": 73.46875,
    "h": 18,
    "tag": "SPAN"
   },
   "Notebook": {
-   "x": 75,
-   "y": 1177.46875,
-   "w": 101.796875,
+   "x": 73,
+   "y": 1396.9375,
+   "w": 64.875,
    "h": 16.796875,
-   "tag": "DIV"
+   "tag": "SPAN"
   },
   "_rolagem": 0,
-  "_texto": "Pendentes | Fevereiro 2027 | Todas | as contas | A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Nada vencido. Tudo dentro do prazo. | A vencer | 8 transações ainda no prazo | EM 4 DIAS | · 05/02/2027 | Editar | Excluir | Salário | FIXA·Salário·Conta corrente | +R$ 9.960,00 | pendente | 10/02/2027 | Editar | Excluir | Aluguel | FIXA·Casa·Conta corrente | −R$ 2.300,00 | pendente | Editar | Excluir | Escola | FIXA·Educação·Conta corrente | −R$ 1.450,00 | pendente | Editar | Excluir | IPTU 2027 · 1ª parcela | Impostos e Taxas·Conta corrente | −R$ 215,00 | pendente | 12/02/2027 | Editar | Excluir | Streaming de vídeo | FIXA·Assinaturas e serviços·Conta corrente | −R$ 55,90 | pendente | 15/02/2027 | Editar | Excluir | Streaming de música | FIXA·Assinaturas e serviços·Conta corrente | −R$ 21,90 | pendente | 20/02/2027 | Editar | Excluir | Armazenamento na nuvem | FIXA·Assinaturas e serviços·Conta corrente | −R$ 42,00 | pendente | 27/02/2027 | Editar | Excluir | Notebook (4/10) | 4/10·Compras·Conta corrente | −R$ 360,00 | pendente"
+  "_texto": "Pendentes | Fevereiro 2027 | Todas | as contas | A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Agrupar por | Data | Conta | Nada vencido. Tudo dentro do prazo. | A vencer | 8 transações ainda no prazo | EM 4 DIAS | · 05/02/2027 | Editar | Excluir | Salário | Conta correnteFIXA | +R$ 9.960,00 | pendente | 10/02/2027 | Editar | Excluir | Aluguel | Conta correnteFIXACasa | −R$ 2.300,00 | pendente | Editar | Excluir | Escola | Conta correnteFIXAEducação | −R$ 1.450,00 | pendente | Editar | Excluir | IPTU 2027 · 1ª parcela | Conta correnteImpostos e Taxas | −R$ 215,00 | pendente | 12/02/2027 | Editar | Excluir | Streaming de vídeo | Conta correnteFIXAAssinaturas e serviços | −R$ 55,90 | pendente | 15/02/2027 | Editar | Excluir | Streaming de música | Conta correnteFIXAAssinaturas e serviços | −R$ 21,90 | pendente | 20/02/2027 | Editar | Excluir | Armazenamento na nuvem | Conta correnteFIXAAssinaturas e serviços | −R$ 42,00 | pendente | 27/02/2027 | Editar | Excluir | Notebook | 4/10 | Conta correnteCompras | −R$ 360,00 | pendente",
+  "_linha_iptu": {
+   "x": 15,
+   "y": 868.4,
+   "w": 360,
+   "h": 85.4
+  },
+  "_build": "2026-12-14.4"
  },
  "0402_menu": {
   "Investido no exterior": {
    "x": 29,
    "y": 153,
    "w": 332,
-   "h": 45.5,
+   "h": 47,
    "tag": "DIV"
   },
   "Importar planilha": {
@@ -479,19 +536,18 @@
   },
   "Atualizar": {
    "x": 29,
-   "y": 315,
+   "y": 316.5,
    "w": 152.265625,
    "h": 30,
    "tag": "BUTTON"
   },
   "Resgate": {
    "x": 94.265625,
-   "y": 373,
+   "y": 374.5,
    "w": 50.46875,
    "h": 16,
    "tag": "SPAN"
   },
-  "_rolagem": 0,
   "menu": [
    107,
    188,
@@ -508,73 +564,27 @@
    14,
    138,
    362,
-   280
-  ]
+   282
+  ],
+  "_rolagem": 0,
+  "_build": "2026-12-14.4"
  },
  "0402_modal": {
   "Importar planilha": {
    "x": 17,
-   "y": 363,
+   "y": 324.125,
    "w": 288.609375,
    "h": 30,
    "tag": "H2"
   },
   "A planilha precisa": {
    "x": 36,
-   "y": 458,
+   "y": 419.125,
    "w": 318,
    "h": 36,
    "tag": "DIV"
   },
-  "Data": {
-   "x": 36,
-   "y": 504,
-   "w": 46.84375,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Conta de origem": {
-   "x": 88.84375,
-   "y": 504,
-   "w": 108.453125,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Valor em moeda": {
-   "x": 36,
-   "y": 534.5,
-   "w": 107.1875,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "TOTAL em R$": {
-   "x": 149.1875,
-   "y": 534.5,
-   "w": 92.515625,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "IOF": {
-   "x": 36,
-   "y": 565,
-   "w": 39.515625,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Moeda": {
-   "x": 81.515625,
-   "y": 565,
-   "w": 58.3125,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "As cinco primeiras": {
-   "x": 36,
-   "y": 599.5,
-   "w": 318,
-   "h": 148.5,
-   "tag": "DIV"
-  },
+  "As cinco primeiras": null,
   "Baixar modelo em Excel": {
    "x": 36,
    "y": 760,
@@ -589,14 +599,15 @@
    "h": 50,
    "tag": "BUTTON"
   },
-  "_rolagem": 0,
   "sheet": [
    0,
-   341,
+   302,
    390,
-   559
+   598
   ],
-  "_texto": "Importar planilha | Confira o formato; se quiser, baixe o modelo pronto. | A planilha precisa de uma linha por remessa, com estas colunas: | Data | Conta de origem | Conta de destino | Valor em moeda | TOTAL em R$ | Valor em R$ | IOF | Moeda | As cinco primeiras são obrigatórias (no lugar do total, dá para informar Valor em R$ e IOF, que o timtimcash soma). As contas viram a transferência entre elas, já vinculada à remessa; conta que não existir é criada na hora. A planilha registra só envios: resgates entram pelo botão Resgate. Sem a coluna Moeda, tudo entra como dólar. Números no formato brasileiro (1.234,56) e datas dd/mm/aaaa. Aceita .xlsx, .xls e .csv, inclusive a planilha que você já usa; faltando as contas, dá para escolhê-las na revisão, sem refazer o arquivo. | Baixar modelo em Excel | Cancelar | Escolher arquivo"
+  "_texto": "Importar planilha | Confira o formato; se quiser, baixe o modelo pronto. | A planilha precisa de uma linha por remessa, com estas colunas: | Data | Conta de origem | Conta de destino | Valor em moeda | TOTAL em R$ | Valor em R$ | IOF | Moeda | Obrigatórias: as cinco primeiras. No lugar do total, dá para informar Valor em R$ e IOF, que o timtimcash soma. | Contas: viram a transferência entre elas, já vinculada à remessa. Conta que não existir é criada na hora; faltando as contas, dá para escolhê-las na revisão, sem refazer o arquivo. | Só envios: resgates entram pelo botão Resgate. | Moeda: sem a coluna, tudo entra como dólar. | Formato: números como 1.234,56 e datas dd/mm/aaaa, em .xlsx, .xls ou .csv, inclusive a planilha que você já usa. | Baixar modelo em Excel | Cancelar | Escolher arquivo",
+  "_rolagem": 0,
+  "_build": "2026-12-14.4"
  },
  "0402_revisao": {
   "modal": [
@@ -720,118 +731,148 @@
  "0402_depois": {
   "Rendimento ano a ano": {
    "x": 29,
-   "y": 2109.5,
+   "y": 2226.5,
    "w": 211.984375,
    "h": 22.5,
    "tag": "H2"
   },
   "Taxa de cada ano": {
    "x": 29,
-   "y": 2135,
+   "y": 2252,
    "w": 211.984375,
    "h": 18,
    "tag": "DIV"
   },
   "Editar fechamentos": {
    "x": 29,
-   "y": 2174,
+   "y": 2291,
    "w": 137.078125,
    "h": 30,
    "tag": "BUTTON"
   },
   "2023": {
    "x": 29,
-   "y": 2251.75,
-   "w": 258.59375,
+   "y": 2382.5,
+   "w": 148,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2024": {
    "x": 29,
-   "y": 2379.25,
-   "w": 241.875,
+   "y": 2516,
+   "w": 147.875,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2025": {
    "x": 29,
-   "y": 2506.75,
-   "w": 248.828125,
+   "y": 2649.5,
+   "w": 148,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2026": {
    "x": 29,
-   "y": 2634.25,
-   "w": 196.0625,
+   "y": 2783,
+   "w": 102.0625,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2027": {
    "x": 29,
-   "y": 2736,
-   "w": 164.984375,
+   "y": 2900.5,
+   "w": 70.984375,
    "h": 38.5,
    "tag": "SPAN"
   },
   "Desde 2023": {
    "x": 29,
-   "y": 2866.25,
-   "w": 248.828125,
+   "y": 3064,
+   "w": 148,
    "h": 19.5,
    "tag": "SPAN"
   },
   "Remetido": {
    "x": 29,
-   "y": 3155.5,
+   "y": 3312,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "Custo total": {
    "x": 200,
-   "y": 3155.5,
+   "y": 3312,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "Câmbio médio efetivo": {
    "x": 29,
-   "y": 3242.5,
+   "y": 3399,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "IOF pago": {
    "x": 200,
-   "y": 3242.5,
+   "y": 3399,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
-  "aportes 4.000,00": null,
-  "aportes 8.000,00": null,
-  "fim 12.960,00": null,
-  "_rolagem": 0,
   "painel_ano": [
    14,
-   2095,
+   2212,
    362,
-   1028
+   1068
   ],
-  "custos": [
-   14,
-   3141,
-   362,
-   178
+  "linhas_ano": [
+   [
+    29,
+    2337,
+    332,
+    134,
+    "2023 +6,5% +120,00 +3,8% +R$ 343,68 aportes 4.000,00 · a R$ 4,90 · fim 4.120,00"
+   ],
+   [
+    29,
+    2470,
+    332,
+    134,
+    "2024 +3,6% +360,00 +34,4% +R$ 16.928,73 aportes 8.000,00 · a R$ 5,05 · fim 12.480,00"
+   ],
+   [
+    29,
+    2604,
+    332,
+    134,
+    "2025 +3,9% +480,00 −7,7% −R$ 5.969,09 fim 12.960,00"
+   ],
+   [
+    29,
+    2738,
+    332,
+    134,
+    "2026 +3,2% +420,00 falta o câmbio de 31/12 fim 13.380,00"
+   ],
+   [
+    29,
+    2871,
+    332,
+    134,
+    "2027 até hoje +7,0% +70,00 falta o câmbio do ano anterior hoje 13.450,00"
+   ],
+   [
+    29,
+    3014,
+    332,
+    114,
+    "Desde 2023 +3,8% +1.450,00 +4,1% +R$ 7.942,68 as taxas ao ano que o painel de rendimento já mostra"
+   ]
   ],
-  "chips": [
-   29,
-   153,
-   332,
-   30
-  ],
-  "_texto": "Remessas | Fevereiro 2027 | Todas | as contas | 🇪🇺 EUR | 🇺🇸 USD | Investido no exterior | 🇺🇸 | Estados Unidos | no patrimônio · conta de destino | US$13.450 na carteira hoje | +US$ 1.450,00 | +12,1% em US$ | +R$ 7.942,68 | +13,2% em R$ | R$ 67.942,68 ao câmbio de hoje (R$ 5,0515) | Atualizar | · há 6 dias | Resgate | Nova remessa | De onde veio o resultado em reais | Rendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou. | 60 mil | você enviou | +7,3 mil | rendimento | +618 | efeito do câmbio | 67,9 mil | hoje | Os investimentos renderam +US$ 1.450,00 (+12,1%). O câmbio subiu 1,0% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,0515) e somou R$ 618. Sobrou +R$ 7.942,68 (+13,2%). | Câmbio: onde você está | O equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo. | R$ 5,0515 | hoje | R$ 4,461 | R$ 5,00 | No equilíbrio (R$ 4,461) | R$ 0 | Hoje (R$ 5,0515) | +R$ 7.942,68 | No seu médio (R$ 5,00) | +R$ 7.250,00 | Resultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda. | A jornada, desde jul/23 | O afastamento entre o degrau e a trajetória é o rendimento. | enviado acumulado | trajetória na taxa medida | valor informado | 0 | 5 mil | 10 mil | jul/23 | abr/25 | jan/27 | US$ 13.450 | enviados: US$ 12.000 | Primeira remessa | 12/07/2023 | 3 anos atrás | Envios | 3 | a cada 14 meses, em média | Maior envio | 4.000,00 | 12/07/2023 | Média por envio | 4.000,00 | O degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 29/01/2027. | Ritmo do retorno | TIR (taxa interna de retorno) das datas reais | no período | ao ano | ao mês | 14,1% | na moeda | +US$ 1.450,00no total | 15,5% | em reais | +R$ 7.942,68no total | De 12/07/2023 a 29/01/2027 (3,6 anos) · capital médio US$ 10.374,71 (R$ 51.786,89) | Como o retorno é calculado | Rendimento ano a ano | Taxa de cada ano, em US$ e em reais | Editar fechamentos | 2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00 | 2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00 | 2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00 | 2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00 | 2027 | até hoje | +7,0% | +70,00 | falta o câmbio do ano anterior | hoje 13.450,00 | Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra | a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34% | Em US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze. | Remetido | US$ 12.000,00 | 3 remessas · desde jul/23 | Custo total | R$ 60.000,00 | tudo que saiu do Brasil, com IOF | Câmbio médio efetivo | R$ 5,0000 | com IOF · sem IOF R$ 5,0000 | IOF pago | R$ 0,00 | 0,00% do valor enviado | Remessas | 3 envios · o câmbio efetivo já inclui o IOF · planilha modelo | Por remessa | Por ano | Excluir as de USD | A coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,0515 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento. | 18/04/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,1000 | R$ 20.400,00 | R$ 20.206,00 | −1,0% | 33,6 meses | 14/03/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,0000 | R$ 20.000,00 | R$ 20.206,00 | +1,0% | 34,7 meses | 12/07/2023 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 4,9000 | R$ 19.600,00 | R$ 20.206,00 | +3,1% | 42,8 meses | Total | 3 remessas | US$ 12.000,00 | R$ 60.000,00 | R$ 60.618,00 | +1,0%"
+  "_rolagem": 0,
+  "_texto": "Remessas | Fevereiro 2027 | Todas | as contas | 🇪🇺 EUR | 🇺🇸 USD | Investido no exterior | 🇺🇸 | Estados Unidos | no patrimônio · conta de destino | US$13.450 na carteira hoje | +US$ 1.450,00 | +12,1% em US$ | +R$ 7.942,68 | +13,2% em R$ | R$ 67.942,68 ao câmbio de hoje (R$ 5,0515) | Atualizar | · há 6 dias | Resgate | Nova remessa | De onde veio o resultado em reais | Rendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou. | 60 mil | você enviou | +7,3 mil | rendimento | +618 | efeito do câmbio | 67,9 mil | hoje | Os investimentos renderam +US$ 1.450,00 (+12,1%). O câmbio subiu 1,0% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,0515) e somou R$ 618. Sobrou +R$ 7.942,68 (+13,2%). | Câmbio: onde você está | O equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo. | R$ 5,0515 | hoje | R$ 4,461 | R$ 5,00 | No equilíbrio (R$ 4,461) | R$ 0 | Hoje (R$ 5,0515) | +R$ 7.942,68 | No seu médio (R$ 5,00) | +R$ 7.250,00 | Resultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda. | A jornada, desde jul/23 | O afastamento entre o degrau e a trajetória é o rendimento. | enviado acumulado | trajetória na taxa medida | valor informado | 0 | 5 mil | 10 mil | jul/23 | abr/25 | jan/27 | US$ 13.450 | enviados: US$ 12.000 | Primeira remessa | 12/07/2023 | 3 anos atrás | Envios | 3 | a cada 14 meses, em média | Maior envio | US$ 4.000,00 | 12/07/2023 | Média por envio | US$ 4.000,00 | O degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 29/01/2027. | Ritmo do retorno | TIR (taxa interna de retorno) das datas reais | no período | ao ano | ao mês | 14,1% | na moeda | +US$ 1.450,00 | no total | 15,5% | em reais | +R$ 7.942,68 | no total | De 12/07/2023 a 29/01/2027 (3,6 anos) · capital médio US$ 10.374,71 (R$ 51.786,89) | Como o retorno é calculado | Rendimento ano a ano | Taxa de cada ano, em US$ e em reais | Editar fechamentos | 2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00 | 2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00 | 2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00 | 2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00 | 2027 | até hoje | +7,0% | +70,00 | falta o câmbio do ano anterior | hoje 13.450,00 | Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra | a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34% | Em US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze. | Remetido | US$ 12.000,00 | 3 remessas · desde jul/23 | Custo total | R$ 60.000,00 | tudo que saiu do Brasil, com IOF | Câmbio médio efetivo | R$ 5,0000 | com IOF · sem IOF R$ 5,0000 | IOF pago | R$ 0,00 | 0,00% do valor enviado | Remessas | 3 envios · o câmbio efetivo já inclui o IOF · planilha modelo | Por remessa | Por ano | Excluir as de USD | A coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,0515 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento. | 18/04/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,1000 | R$ 20.400,00 | R$ 20.206,00 | −1,0% | 33,6 meses | 14/03/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,0000 | R$ 20.000,00 | R$ 20.206,00 | +1,0% | 34,7 meses | 12/07/2023 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 4,9000 | R$ 19.600,00 | R$ 20.206,00 | +3,1% | 42,8 meses | Total | 3 remessas | US$ 12.000,00 | R$ 60.000,00 | R$ 60.618,00 | +1,0%",
+  "_build": "2026-12-14.4"
  },
  "0602_presentes": {
   "Ano 2026": {
@@ -1066,7 +1107,7 @@
   "Categoria": {
    "x": 67,
    "y": 714,
-   "w": 132.046875,
+   "w": 135.953125,
    "h": 24,
    "tag": "DIV"
   },
@@ -1085,7 +1126,7 @@
    "h": 19.5,
    "tag": "DIV"
   },
-  "Lançamentos automáticos": {
+  "Repete todo ano": {
    "x": 23,
    "y": 995.5,
    "w": 344,
@@ -1101,19 +1142,14 @@
   },
   "_rolagem": 0,
   "sheet": [
-   1,
-   335,
-   388,
-   57
+   0,
+   320,
+   390,
+   780
   ],
-  "fixa": [
-   23,
-   942,
-   344,
-   48
-  ],
-  "_texto": "Nova transação | Despesa | Receita | Transferência | Valor | R$ |   | Data | 20/01/2028 | Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e Taxas | Pago via | Conta corrente | Recorrência | Única | Fixa | Parcelada | Diário | Semanal | Quinzenal | Mensal | Bimestral | Trimestral | Semestral | Anual | Lançamentos automáticos · anual | Cancelar | Lançar despesa",
-  "_valor": "1.236,00"
+  "_texto": "Nova transação | Despesa | Receita | Transferência | Valor | R$ | Data | 20/01/2028 | Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e taxas | Pago via | Conta corrente | Recorrência | Única | Fixa | Parcelada | Diário | Semanal | Quinzenal | Mensal | Bimestral | Trimestral | Semestral | Anual | Repete todo ano até jan/2047 (20 anos) | Cancelar | Lançar despesa",
+  "_valor": "1.236,00",
+  "_build": "2026-12-14.4"
  },
  "0402_revisao_celular": {
   "Revisar importação": {

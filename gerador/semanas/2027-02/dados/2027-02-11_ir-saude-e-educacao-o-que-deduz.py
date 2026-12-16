@@ -72,9 +72,9 @@ POST = {
         ("Receita Federal · Perguntas frequentes do IRPF (teste de Covid em farmácia; uniforme, material, transporte, idioma e cursinho; música, dança e esportes; declarar o total da educação)", "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/perguntas-frequentes/imposto-de-renda/dirpf"),
     ],
     "telas": [
-        "telas/celular-busca-exame-2026-11-02.png · Transações no celular (390 × 1000 em escala 3), relógio em 11/02/2027 10:00, build 2026-10-19.5, cópia da conta igual à base: período “Ano atual” e a seta para Ano 2026, busca “exame”: “1 transação · 1 paga · 0 pendentes · somam R$ 150,00 · 815 no histórico”; 24/09/2026 “Exame de rotina” −R$ 150,00 · slide 5 (recorte do resumo à busca)",
-        "telas/celular-busca-farmacia-2026-11-02.png · a mesma tela, busca “farmácia”: “23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44” · slide 5 (recorte do resumo à busca) e número do slide 3",
-        "telas/celular-educacao-2026-11-02.png · a mesma tela, sem busca, com a categoria Educação: “12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00” (Escola, R$ 1.450 por mês) · número do slide 4 (a tela não aparece no carrossel)",
+        "telas/celular-busca-exame-2026-11-02.png · Transações no celular (390 × 1000 em escala 3), relógio em 11/02/2027 10:00, build 2026-10-19.5, cópia da conta igual à base: período “Ano atual” e a seta para Ano 2026, busca “exame”: “1 transação · 1 paga · 0 pendentes · somam R$ 150,00 · 815 no histórico”; 24/09/2026 “Exame de rotina” −R$ 150,00 · slide 5 (recorte do resumo à busca) (refeita em 16/12/2026 no build 2026-12-14.4: a faixa “Você está em 2026” no topo e a busca ao lado do resumo)",
+        "telas/celular-busca-farmacia-2026-11-02.png · a mesma tela, busca “farmácia”: “23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44” · slide 5 (recorte do resumo à busca) e número do slide 3 (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-educacao-2026-11-02.png · a mesma tela, sem busca, com a categoria Educação: “12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00” (Escola, R$ 1.450 por mês) · número do slide 4 (a tela não aparece no carrossel) (refeita em 16/12/2026 no build 2026-12-14.4; o filtro de categoria agora se confirma em “Confirmar”)",
     ],
 }
 

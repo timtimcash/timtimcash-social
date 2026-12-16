@@ -71,10 +71,10 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-visao-geral-ambos-26-02.png · Visão geral no celular, Fevereiro 2027, toque em “Ambos”, relógio em 26/02/2027 10:00, build 2026-10-19.5, conta de base (390 × 1700 em escala 3) · slide 2 (recorte de Receitas, Despesas e Resultado)",
-        "telas/celular-pendentes-26-02.png · Menu › Pendentes, a mesma sessão · slide 3 (recorte de A pagar a A vencer)",
-        "telas/celular-relatorios-26-02.png · Menu › Relatórios, relógio em 26/02/2027 10:00 (390 × 2200 em escala 3) · slides 4 (Diagnóstico: o resumo e a Receita guardada) e 5 (O que mudou: Mercado e Saúde)",
-        "telas/celular-orcamentos-26-02.png · Menu › Orçamentos, relógio em 26/02/2027 10:00 (390 × 3000 em escala 3) · slide 6 (Progresso por categoria, faixa Já passaram do limite)",
+        "telas/celular-visao-geral-ambos-26-02.png · Visão geral no celular, Fevereiro 2027, toque em “Ambos”, relógio em 26/02/2027 10:00, build 2026-10-19.5, conta de base (390 × 1700 em escala 3) · slide 2 (recorte de Receitas, Despesas e Resultado) (refeita em 16/12/2026 no build 2026-12-14.4: Receitas, Despesas e Resultado em linhas; recorte pelos três números)",
+        "telas/celular-pendentes-26-02.png · Menu › Pendentes, a mesma sessão · slide 3 (recorte de A pagar a A vencer) (refeita em 16/12/2026 no build 2026-12-14.4: com Agrupar por Data | Conta; o convite do aviso por e-mail fechado em “Agora não”)",
+        "telas/celular-relatorios-26-02.png · Menu › Relatórios, relógio em 26/02/2027 10:00 (390 × 2200 em escala 3) · slides 4 (Diagnóstico: o resumo e a Receita guardada) e 5 (O que mudou: Mercado e Saúde) (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-orcamentos-26-02.png · Menu › Orçamentos, relógio em 26/02/2027 10:00 (390 × 3000 em escala 3) · slide 6 (Progresso por categoria, faixa Já passaram do limite) (refeita em 16/12/2026 no build 2026-12-14.4)",
     ],
 }
 

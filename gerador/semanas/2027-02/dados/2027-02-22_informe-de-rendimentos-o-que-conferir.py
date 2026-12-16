@@ -82,7 +82,7 @@ POST = {
         ("Receita Federal · Tabelas de 2026 (redução e tabela anual)", "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/tabelas/2026"),
     ],
     "telas": [
-        "telas/celular-transacoes-salario-2026-22-02.png · Transações no celular, relógio em 22/02/2027 10:00, build 2026-10-19.5, conta de base (390 × 1500 em escala 3): toque no período, “Ano atual” e a seta para Ano 2026; a busca “salário” digitada letra a letra; resumo “14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico” · slide 6 (recortes da barra do período e do cabeçalho com o resumo e a busca)",
+        "telas/celular-transacoes-salario-2026-22-02.png · Transações no celular, relógio em 22/02/2027 10:00, build 2026-10-19.5, conta de base (390 × 1500 em escala 3): toque no período, “Ano atual” e a seta para Ano 2026; a busca “salário” digitada letra a letra; resumo “14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico” · slide 6 (recortes da barra do período e do cabeçalho com o resumo e a busca) (refeita em 16/12/2026 no build 2026-12-14.4: a faixa “Você está em 2026” no topo da tela, fora do recorte da barra do período)",
     ],
 }
 

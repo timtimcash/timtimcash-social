@@ -4,7 +4,7 @@
    "x": 29,
    "y": 153,
    "w": 332,
-   "h": 45.5,
+   "h": 47,
    "tag": "DIV"
   },
   "Importar planilha": {
@@ -23,19 +23,18 @@
   },
   "Atualizar": {
    "x": 29,
-   "y": 315,
+   "y": 316.5,
    "w": 152.265625,
    "h": 30,
    "tag": "BUTTON"
   },
   "Resgate": {
    "x": 94.265625,
-   "y": 373,
+   "y": 374.5,
    "w": 50.46875,
    "h": 16,
    "tag": "SPAN"
   },
-  "_rolagem": 0,
   "menu": [
    107,
    188,
@@ -52,73 +51,27 @@
    14,
    138,
    362,
-   280
-  ]
+   282
+  ],
+  "_rolagem": 0,
+  "_build": "2026-12-14.4"
  },
  "0402_modal": {
   "Importar planilha": {
    "x": 17,
-   "y": 363,
+   "y": 324.125,
    "w": 288.609375,
    "h": 30,
    "tag": "H2"
   },
   "A planilha precisa": {
    "x": 36,
-   "y": 458,
+   "y": 419.125,
    "w": 318,
    "h": 36,
    "tag": "DIV"
   },
-  "Data": {
-   "x": 36,
-   "y": 504,
-   "w": 46.84375,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Conta de origem": {
-   "x": 88.84375,
-   "y": 504,
-   "w": 108.453125,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Valor em moeda": {
-   "x": 36,
-   "y": 534.5,
-   "w": 107.1875,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "TOTAL em R$": {
-   "x": 149.1875,
-   "y": 534.5,
-   "w": 92.515625,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "IOF": {
-   "x": 36,
-   "y": 565,
-   "w": 39.515625,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "Moeda": {
-   "x": 81.515625,
-   "y": 565,
-   "w": 58.3125,
-   "h": 24.5,
-   "tag": "SPAN"
-  },
-  "As cinco primeiras": {
-   "x": 36,
-   "y": 599.5,
-   "w": 318,
-   "h": 148.5,
-   "tag": "DIV"
-  },
+  "As cinco primeiras": null,
   "Baixar modelo em Excel": {
    "x": 36,
    "y": 760,
@@ -133,14 +86,15 @@
    "h": 50,
    "tag": "BUTTON"
   },
-  "_rolagem": 0,
   "sheet": [
    0,
-   341,
+   302,
    390,
-   559
+   598
   ],
-  "_texto": "Importar planilha | Confira o formato; se quiser, baixe o modelo pronto. | A planilha precisa de uma linha por remessa, com estas colunas: | Data | Conta de origem | Conta de destino | Valor em moeda | TOTAL em R$ | Valor em R$ | IOF | Moeda | As cinco primeiras são obrigatórias (no lugar do total, dá para informar Valor em R$ e IOF, que o timtimcash soma). As contas viram a transferência entre elas, já vinculada à remessa; conta que não existir é criada na hora. A planilha registra só envios: resgates entram pelo botão Resgate. Sem a coluna Moeda, tudo entra como dólar. Números no formato brasileiro (1.234,56) e datas dd/mm/aaaa. Aceita .xlsx, .xls e .csv, inclusive a planilha que você já usa; faltando as contas, dá para escolhê-las na revisão, sem refazer o arquivo. | Baixar modelo em Excel | Cancelar | Escolher arquivo"
+  "_texto": "Importar planilha | Confira o formato; se quiser, baixe o modelo pronto. | A planilha precisa de uma linha por remessa, com estas colunas: | Data | Conta de origem | Conta de destino | Valor em moeda | TOTAL em R$ | Valor em R$ | IOF | Moeda | Obrigatórias: as cinco primeiras. No lugar do total, dá para informar Valor em R$ e IOF, que o timtimcash soma. | Contas: viram a transferência entre elas, já vinculada à remessa. Conta que não existir é criada na hora; faltando as contas, dá para escolhê-las na revisão, sem refazer o arquivo. | Só envios: resgates entram pelo botão Resgate. | Moeda: sem a coluna, tudo entra como dólar. | Formato: números como 1.234,56 e datas dd/mm/aaaa, em .xlsx, .xls ou .csv, inclusive a planilha que você já usa. | Baixar modelo em Excel | Cancelar | Escolher arquivo",
+  "_rolagem": 0,
+  "_build": "2026-12-14.4"
  },
  "0402_revisao": {
   "modal": [
@@ -264,118 +218,148 @@
  "0402_depois": {
   "Rendimento ano a ano": {
    "x": 29,
-   "y": 2109.5,
+   "y": 2226.5,
    "w": 211.984375,
    "h": 22.5,
    "tag": "H2"
   },
   "Taxa de cada ano": {
    "x": 29,
-   "y": 2135,
+   "y": 2252,
    "w": 211.984375,
    "h": 18,
    "tag": "DIV"
   },
   "Editar fechamentos": {
    "x": 29,
-   "y": 2174,
+   "y": 2291,
    "w": 137.078125,
    "h": 30,
    "tag": "BUTTON"
   },
   "2023": {
    "x": 29,
-   "y": 2251.75,
-   "w": 258.59375,
+   "y": 2382.5,
+   "w": 148,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2024": {
    "x": 29,
-   "y": 2379.25,
-   "w": 241.875,
+   "y": 2516,
+   "w": 147.875,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2025": {
    "x": 29,
-   "y": 2506.75,
-   "w": 248.828125,
+   "y": 2649.5,
+   "w": 148,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2026": {
    "x": 29,
-   "y": 2634.25,
-   "w": 196.0625,
+   "y": 2783,
+   "w": 102.0625,
    "h": 22.5,
    "tag": "SPAN"
   },
   "2027": {
    "x": 29,
-   "y": 2736,
-   "w": 164.984375,
+   "y": 2900.5,
+   "w": 70.984375,
    "h": 38.5,
    "tag": "SPAN"
   },
   "Desde 2023": {
    "x": 29,
-   "y": 2866.25,
-   "w": 248.828125,
+   "y": 3064,
+   "w": 148,
    "h": 19.5,
    "tag": "SPAN"
   },
   "Remetido": {
    "x": 29,
-   "y": 3155.5,
+   "y": 3312,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "Custo total": {
    "x": 200,
-   "y": 3155.5,
+   "y": 3312,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "Câmbio médio efetivo": {
    "x": 29,
-   "y": 3242.5,
+   "y": 3399,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
   "IOF pago": {
    "x": 200,
-   "y": 3242.5,
+   "y": 3399,
    "w": 161,
    "h": 16.5,
    "tag": "DIV"
   },
-  "aportes 4.000,00": null,
-  "aportes 8.000,00": null,
-  "fim 12.960,00": null,
-  "_rolagem": 0,
   "painel_ano": [
    14,
-   2095,
+   2212,
    362,
-   1028
+   1068
   ],
-  "custos": [
-   14,
-   3141,
-   362,
-   178
+  "linhas_ano": [
+   [
+    29,
+    2337,
+    332,
+    134,
+    "2023 +6,5% +120,00 +3,8% +R$ 343,68 aportes 4.000,00 · a R$ 4,90 · fim 4.120,00"
+   ],
+   [
+    29,
+    2470,
+    332,
+    134,
+    "2024 +3,6% +360,00 +34,4% +R$ 16.928,73 aportes 8.000,00 · a R$ 5,05 · fim 12.480,00"
+   ],
+   [
+    29,
+    2604,
+    332,
+    134,
+    "2025 +3,9% +480,00 −7,7% −R$ 5.969,09 fim 12.960,00"
+   ],
+   [
+    29,
+    2738,
+    332,
+    134,
+    "2026 +3,2% +420,00 falta o câmbio de 31/12 fim 13.380,00"
+   ],
+   [
+    29,
+    2871,
+    332,
+    134,
+    "2027 até hoje +7,0% +70,00 falta o câmbio do ano anterior hoje 13.450,00"
+   ],
+   [
+    29,
+    3014,
+    332,
+    114,
+    "Desde 2023 +3,8% +1.450,00 +4,1% +R$ 7.942,68 as taxas ao ano que o painel de rendimento já mostra"
+   ]
   ],
-  "chips": [
-   29,
-   153,
-   332,
-   30
-  ],
-  "_texto": "Remessas | Fevereiro 2027 | Todas | as contas | 🇪🇺 EUR | 🇺🇸 USD | Investido no exterior | 🇺🇸 | Estados Unidos | no patrimônio · conta de destino | US$13.450 na carteira hoje | +US$ 1.450,00 | +12,1% em US$ | +R$ 7.942,68 | +13,2% em R$ | R$ 67.942,68 ao câmbio de hoje (R$ 5,0515) | Atualizar | · há 6 dias | Resgate | Nova remessa | De onde veio o resultado em reais | Rendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou. | 60 mil | você enviou | +7,3 mil | rendimento | +618 | efeito do câmbio | 67,9 mil | hoje | Os investimentos renderam +US$ 1.450,00 (+12,1%). O câmbio subiu 1,0% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,0515) e somou R$ 618. Sobrou +R$ 7.942,68 (+13,2%). | Câmbio: onde você está | O equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo. | R$ 5,0515 | hoje | R$ 4,461 | R$ 5,00 | No equilíbrio (R$ 4,461) | R$ 0 | Hoje (R$ 5,0515) | +R$ 7.942,68 | No seu médio (R$ 5,00) | +R$ 7.250,00 | Resultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda. | A jornada, desde jul/23 | O afastamento entre o degrau e a trajetória é o rendimento. | enviado acumulado | trajetória na taxa medida | valor informado | 0 | 5 mil | 10 mil | jul/23 | abr/25 | jan/27 | US$ 13.450 | enviados: US$ 12.000 | Primeira remessa | 12/07/2023 | 3 anos atrás | Envios | 3 | a cada 14 meses, em média | Maior envio | 4.000,00 | 12/07/2023 | Média por envio | 4.000,00 | O degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 29/01/2027. | Ritmo do retorno | TIR (taxa interna de retorno) das datas reais | no período | ao ano | ao mês | 14,1% | na moeda | +US$ 1.450,00no total | 15,5% | em reais | +R$ 7.942,68no total | De 12/07/2023 a 29/01/2027 (3,6 anos) · capital médio US$ 10.374,71 (R$ 51.786,89) | Como o retorno é calculado | Rendimento ano a ano | Taxa de cada ano, em US$ e em reais | Editar fechamentos | 2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00 | 2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00 | 2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00 | 2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00 | 2027 | até hoje | +7,0% | +70,00 | falta o câmbio do ano anterior | hoje 13.450,00 | Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra | a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34% | Em US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze. | Remetido | US$ 12.000,00 | 3 remessas · desde jul/23 | Custo total | R$ 60.000,00 | tudo que saiu do Brasil, com IOF | Câmbio médio efetivo | R$ 5,0000 | com IOF · sem IOF R$ 5,0000 | IOF pago | R$ 0,00 | 0,00% do valor enviado | Remessas | 3 envios · o câmbio efetivo já inclui o IOF · planilha modelo | Por remessa | Por ano | Excluir as de USD | A coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,0515 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento. | 18/04/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,1000 | R$ 20.400,00 | R$ 20.206,00 | −1,0% | 33,6 meses | 14/03/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,0000 | R$ 20.000,00 | R$ 20.206,00 | +1,0% | 34,7 meses | 12/07/2023 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 4,9000 | R$ 19.600,00 | R$ 20.206,00 | +3,1% | 42,8 meses | Total | 3 remessas | US$ 12.000,00 | R$ 60.000,00 | R$ 60.618,00 | +1,0%"
+  "_rolagem": 0,
+  "_texto": "Remessas | Fevereiro 2027 | Todas | as contas | 🇪🇺 EUR | 🇺🇸 USD | Investido no exterior | 🇺🇸 | Estados Unidos | no patrimônio · conta de destino | US$13.450 na carteira hoje | +US$ 1.450,00 | +12,1% em US$ | +R$ 7.942,68 | +13,2% em R$ | R$ 67.942,68 ao câmbio de hoje (R$ 5,0515) | Atualizar | · há 6 dias | Resgate | Nova remessa | De onde veio o resultado em reais | Rendimento dos investimentos convertido no câmbio de hoje, e o efeito do câmbio sobre o que você enviou. | 60 mil | você enviou | +7,3 mil | rendimento | +618 | efeito do câmbio | 67,9 mil | hoje | Os investimentos renderam +US$ 1.450,00 (+12,1%). O câmbio subiu 1,0% desde o câmbio médio do que ainda está lá fora (R$ 5,00 → R$ 5,0515) e somou R$ 618. Sobrou +R$ 7.942,68 (+13,2%). | Câmbio: onde você está | O equilíbrio é o câmbio que zera o resultado em reais: abaixo dele, prejuízo. | R$ 5,0515 | hoje | R$ 4,461 | R$ 5,00 | No equilíbrio (R$ 4,461) | R$ 0 | Hoje (R$ 5,0515) | +R$ 7.942,68 | No seu médio (R$ 5,00) | +R$ 7.250,00 | Resultado em reais da carteira de hoje em cada cotação. No seu câmbio médio, o resultado em reais igualaria o retorno na moeda. | A jornada, desde jul/23 | O afastamento entre o degrau e a trajetória é o rendimento. | enviado acumulado | trajetória na taxa medida | valor informado | 0 | 5 mil | 10 mil | jul/23 | abr/25 | jan/27 | US$ 13.450 | enviados: US$ 12.000 | Primeira remessa | 12/07/2023 | 3 anos atrás | Envios | 3 | a cada 14 meses, em média | Maior envio | US$ 4.000,00 | 12/07/2023 | Média por envio | US$ 4.000,00 | O degrau soma as remessas nas datas reais. A linha tracejada não é medição nova: é a mesma TIR (taxa interna de retorno) de Ritmo do retorno, desenhada como trajetória de taxa constante. O timtimcash conhece o valor da carteira só no ponto verde, informado em 29/01/2027. | Ritmo do retorno | TIR (taxa interna de retorno) das datas reais | no período | ao ano | ao mês | 14,1% | na moeda | +US$ 1.450,00 | no total | 15,5% | em reais | +R$ 7.942,68 | no total | De 12/07/2023 a 29/01/2027 (3,6 anos) · capital médio US$ 10.374,71 (R$ 51.786,89) | Como o retorno é calculado | Rendimento ano a ano | Taxa de cada ano, em US$ e em reais | Editar fechamentos | 2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00 | 2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00 | 2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00 | 2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00 | 2027 | até hoje | +7,0% | +70,00 | falta o câmbio do ano anterior | hoje 13.450,00 | Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra | a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34% | Em US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze. | Remetido | US$ 12.000,00 | 3 remessas · desde jul/23 | Custo total | R$ 60.000,00 | tudo que saiu do Brasil, com IOF | Câmbio médio efetivo | R$ 5,0000 | com IOF · sem IOF R$ 5,0000 | IOF pago | R$ 0,00 | 0,00% do valor enviado | Remessas | 3 envios · o câmbio efetivo já inclui o IOF · planilha modelo | Por remessa | Por ano | Excluir as de USD | A coluna Hoje em R$ converte a mesma quantia em USD pela cotação de R$ 5,0515 que você informou. O percentual compara com o que a remessa custou: ele mede a variação do câmbio, não o rendimento do investimento. | 18/04/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,1000 | R$ 20.400,00 | R$ 20.206,00 | −1,0% | 33,6 meses | 14/03/2024 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 5,0000 | R$ 20.000,00 | R$ 20.206,00 | +1,0% | 34,7 meses | 12/07/2023 | Conta corrente | 🇺🇸 | Corretora no exterior | US$ 4.000,00 | R$ 4,9000 | R$ 19.600,00 | R$ 20.206,00 | +3,1% | 42,8 meses | Total | 3 remessas | US$ 12.000,00 | R$ 60.000,00 | R$ 60.618,00 | +1,0%",
+  "_build": "2026-12-14.4"
  },
  "0402_revisao_celular": {
   "Revisar importação": {

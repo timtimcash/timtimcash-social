@@ -165,7 +165,7 @@ GUARDOU26 = (RES26_REAL / R26 * 100).quantize(D("0.1"), ROUND_HALF_UP)
 assert GUARDOU26 == D("11.4") and (RES26_PREV / R26 * 100).quantize(D("0.1"), ROUND_HALF_UP) == D("7.8")
 no_texto("2602_ambos", "Com os pendentes, R$ 113.160,66", "Faltam R$ 360,00", "96% já aconteceu", "Deve fechar em R$ 776,90")
 no_texto("2602_pendentes", "A pagar", "1 transação", "Nada vencido. Tudo dentro do prazo.", "AMANHÃ", "27/02/2027",
-         "Notebook (4/10)", "−R$ 360,00")
+         "Notebook | 4/10", "−R$ 360,00")                       # build 2026-12-14.4: a parcela vem num selo
 no_texto("2602_relatorios", "Abaixo do seu padrão", "−6,9 pontos percentuais", "Você costuma guardar 18,3% da receita.",
          "O maior desvio veio de Mercado: +R$ 453,50 em relação à média.", "sua média (12m): 18,3% · meta: 20%", "11,4%",
          "Mercado | média R$ 1.646,10 · agora R$ 2.099,60 | +R$ 453,50 | +28%",
@@ -367,8 +367,8 @@ def r0(v):
 assert (r0(JUROS_CARA), r0(JUROS_MENOR), r0(DIF_JUROS), r0(JUROS_SO_PARCELAS)) == ("R$ 1.764", "R$ 1.893", "R$ 129", "R$ 3.284")
 # tela de 24/02 numa conta separada (variantes.py, so_dividas): só a Conta corrente e as 3 dívidas, nada da conta principal
 no_texto("2402_pendentes", "A pagar | R$ | 788 | ,72 | 3 transações", "Nada vencido. Tudo dentro do prazo.", "3 transações ainda no prazo",
-         "Crediário da loja · 3% ao mês (1/10)", "−R$ 93,78", "Empréstimo pessoal · 7% ao mês (1/12)", "−R$ 377,71",
-         "Financiamento do carro · 2% ao mês (1/24)", "−R$ 317,23")
+         "Crediário da loja · 3% ao mês | 1/10", "−R$ 93,78", "Empréstimo pessoal · 7% ao mês | 1/12", "−R$ 377,71",     # build 2026-12-14.4: a parcela vem à parte
+         "Financiamento do carro · 2% ao mês | 1/24", "−R$ 317,23")
 assert "Notebook" not in CX["2402_pendentes"]["texto"]
 assert sum(PARC.values()) == D("788.72")
 
@@ -561,16 +561,17 @@ def post_fim_do_mes():
     T = 7
     s = [capa_cinco(T)]
     arq = tela(P26, "celular-visao-geral-ambos-26-02.png")
+    _k26 = CX["2602_ambos"]["kpis_comp"]        # os cartões Receitas, Despesas e Resultado de "Com os pendentes" (build 2026-12-14.4)
     s.append(pergunta(1, "Visão geral, em Ambos", "Quanto sobrou?",
                       f"{reais(RES26_REAL)} até hoje. Com a parcela de amanhã, o mês fecha em <b style='color:{BRAND_DARK}'>{reais(RES26_PREV)}</b>.",
-                      recorte(arq, px(778), px(1066), largura=700, x0=px(14), x1=px(376)), 2, T))
+                      recorte(arq, px(_k26[1][1]), px(_k26[3][1] + _k26[3][3]), largura=700, x0=px(14), x1=px(376)), 2, T))
 
     arq = tela(P26, "celular-pendentes-26-02.png")
     c = CX["2602_pendentes"]
     y0, y1 = c["painel:A pagar"][1] - 4, c["painel:A vencer"][1] + c["painel:A vencer"][3] + 6
     s.append(pergunta(2, "Pendentes", "O que ainda vence?",
                       "Só a parcela do notebook, amanhã: R$ 360. Nada vencido.",
-                      recorte(arq, px(y0), px(y1), largura=520, x0=px(10), x1=px(380)), 3, T))
+                      recorte(arq, px(y0), px(y1), largura=455, x0=px(10), x1=px(380)), 3, T))
 
     arq = tela(P26, "celular-relatorios-26-02.png")
     c = CX["2602_relatorios"]
@@ -725,8 +726,8 @@ def post_exterior():
 from datetime import date
 ULTIMO_UTIL = max(d for d in (date(2027, 2, k) for k in range(1, 29)) if d.weekday() < 5)
 assert ULTIMO_UTIL == date(2027, 2, 26)
-no_texto("2202_salario", "Ano 2026", "14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico",
-         "13º salário · 2ª parcela", "+R$ 2.433,36", "13º salário · 1ª parcela", "+R$ 4.980,00", "+R$ 9.480,00")
+no_texto("2202_salario", "Ano 2026", "13º salário · 2ª parcela", "+R$ 2.433,36", "13º salário · 1ª parcela", "+R$ 4.980,00", "+R$ 9.480,00")
+assert CX["2202_salario"]["_resumo"] == "14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico"   # build 2026-12-14.4
 _est22, _ = ESTADO.gerar("2027-02-22")
 SAL26 = [t for t in _est22["txs"] if t["data"].startswith("2026") and t["tipo"] == "receita" and t.get("categoria") == "Salário"]
 assert len(SAL26) == 14 and sum(D(str(t["valor"])) for t in SAL26) == D("125973.36")
@@ -848,12 +849,13 @@ def post_informe():
         cls="h3", estilo_p="font-size:34px;margin-top:20px") + v_reducao(), 5, T))
 
     arq = tela(P22, "celular-transacoes-salario-2026-22-02.png")
+    _cb22, _bs22 = CX["2202_salario"]["sel:cabeca"], CX["2202_salario"]["sel:busca"]      # 312 a 486 até 15/12/2026
     s.append(slide("light", EXTRA_F + topo(
         "No timtimcash", "O que caiu na conta em 2026.",
         "Em Transações, o Ano 2026 e a busca “salário” somam o que entrou, com o 13º: R$ 125.973,36.",
         cls="h3", estilo_p="font-size:33px;margin-top:20px")
         + f"""<div class='visual' style='margin-top:28px'><div class='dupla'>{recorte(arq, px(60), px(118), largura=700, x0=px(10), x1=px(380), raio=30)}
-{recorte(arq, px(312), px(486), largura=700, x0=px(10), x1=px(380))}</div>{NOTA_TELA}
+{recorte(arq, px(_cb22[1] - 2), px(_bs22[1] + _bs22[3] + 8), largura=700, x0=px(10), x1=px(380))}</div>{NOTA_TELA}
 {aviso("O timtimcash organiza os números e não faz a declaração. Confira o seu caso com um contador.")}</div>""", 6, T))
 
     s.append(fechamento_verde("Informe na mão, números no lugar.",

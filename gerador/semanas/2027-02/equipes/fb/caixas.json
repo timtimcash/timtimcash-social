@@ -1,10 +1,10 @@
 {
  "2402_pendentes": {
   "Pendentes": [
-   64,
-   25,
-   85,
-   26
+   -274,
+   298,
+   256,
+   48
   ],
   "A pagar": [
    31,
@@ -27,7 +27,7 @@
   "Total pendente": [
    63,
    313,
-   99,
+   98,
    17
   ],
   "Nada vencido": [
@@ -40,26 +40,28 @@
    29,
    434,
    160,
-   23
+   22
   ],
   "Crediário": [
-   75,
-   544,
-   111,
-   17
+   73,
+   546,
+   164,
+   34
   ],
   "Empréstimo": [
-   75,
-   646,
-   102,
-   17
+   73,
+   690,
+   155,
+   34
   ],
   "Financiamen": [
-   75,
-   749,
-   102,
-   17
+   73,
+   834,
+   153,
+   34
   ],
+  "texto": "Pendentes\nFevereiro 2027\nTodas\nas contas\nA pagar\nR$\n788\n,72\n3 transações\nA receber\nR$\n0\nTotal pendente\n3\nNada vencido. Tudo dentro do prazo.\nA vencer\n3 transações ainda no prazo\nAMANHÃ\n· 25/02/2027\nEditar\nExcluir\nCrediário da loja · 3% ao mês\n1/10\nConta correnteDívidas e empréstimos\n−R$ 93,78\npendente\nEM 2 DIAS\n· 26/02/2027\nEditar\nExcluir\nEmpréstimo pessoal · 7% ao mês\n1/12\nConta correnteDívidas e empréstimos\n−R$ 377,71\npendente\nEM 4 DIAS\n· 28/02/2027\nEditar\nExcluir\nFinanciamento do carro · 2% ao mês\n1/24\nConta correnteDívidas e empréstimos\n−R$ 317,23\npendente",
+  "_build": "2026-12-14.4",
   "painel:A pagar": [
    14,
    138,
@@ -70,16 +72,15 @@
    14,
    415,
    362,
-   383
-  ],
-  "texto": "Pendentes\nFevereiro 2027\nTodas\nas contas\nA pagar\nR$\n788\n,72\n3 transações\nA receber\nR$\n0\nTotal pendente\n3\nNada vencido. Tudo dentro do prazo.\nA vencer\n3 transações ainda no prazo\nAMANHÃ\n· 25/02/2027\nEditar\nExcluir\nCrediário da loja · 3% ao mês (1/10)\n1/10·Dívidas e empréstimos·Conta corrente\n−R$ 93,78\npendente\nEM 2 DIAS\n· 26/02/2027\nEditar\nExcluir\nEmpréstimo pessoal · 7% ao mês (1/12)\n1/12·Dívidas e empréstimos·Conta corrente\n−R$ 377,71\npendente\nEM 4 DIAS\n· 28/02/2027\nEditar\nExcluir\nFinanciamento do carro · 2% ao mês (1/24)\n1/24·Dívidas e empréstimos·Conta corrente\n−R$ 317,23\npendente"
+   506
+  ]
  },
  "2602_ambos": {
   "Visão geral": [
-   64,
-   25,
-   90,
-   26
+   -274,
+   198,
+   256,
+   48
   ],
   "Fevereiro 2027": [
    62,
@@ -128,51 +129,51 @@
   "Despesas R$": null,
   "Resultado do período": [
    31,
-   587,
-   123,
-   18
+   628,
+   230,
+   20
   ],
   "Resultado previsto": null,
   "Comparado com a média": null,
   "Com os pendentes": [
    31,
-   712,
+   759,
    191,
    18
   ],
   "Concluído": [
    29,
-   814,
+   860,
    58,
    18
   ],
   "Faltam": [
    29,
-   911,
+   958,
    102,
    18
   ],
   "Deve fechar em": [
    29,
-   1009,
+   1056,
    138,
-   17
+   16
   ],
   "Fluxo mensal": [
    29,
-   1095,
+   1142,
    332,
-   23
+   22
   ],
   "painel:Movimento de fevereiro 2027": [
    14,
    192,
    362,
-   432
+   478
   ],
   "painel:Com os pendentes": [
    14,
-   642,
+   688,
    362,
    421
   ],
@@ -182,14 +183,41 @@
    362,
    40
   ],
-  "texto": "Visão geral\nFevereiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n113.520\n,66\nalta de\n1,0% em relação a jan/27\n5 contas somadas\nMar/26\nFev/27\nMovimento de fevereiro 2027\nPARCIAL\nGuardou 11,4% da receita\n88,6%\nReceitas R$ 9.960,00\nDespesas R$ 8.823,10\nResultado do período\nR$ 1.136,90\nPatrimônio\nR$\n113.520\n,66\nCom os pendentes, R$ 113.160,66\n−R$ 360,00 pendentes\nReceitas\nR$\n9.960\nConcluído\n100% já aconteceu\nDespesas\nR$\n8.823\n,10\nFaltam R$ 360,00\n96% já aconteceu\nResultado\nR$\n1.136\n,90\nDeve fechar em R$ 776,90\nÚltimos 12 meses\nFluxo mensal\nMar/26 a Fev/27\nMédia por mês · Fev/26 a Jan/27\nReceitas\nR$ 10.564,45\nDespesas\nR$ 8.631,22\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.564,45\nFev/26 a Jan/27 · meses fechados\n↓ 5,7% (este mês vs média)\nDespesa média\nR$ 8.631,22\nFev/26 a Jan/27 · meses fechados\n↑ 2,2% (este mês vs média)\nSaldo acumulado\nR$ 113.520,66\n+R$ 20.635,66\nMar/26\nFev/27\nReserva financeira\n13,2\nmeses\nR$ 113.520,66 ÷ R$ 8.631,22/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nPeríodo global\nDespesas\nR$ 8.823,10\n9 categorias\nTop saídas\nMaiores despesas do período\nCasa\nR$ 2.541,30 29%\nMercado\nR$ 2.099,60 24%\nEducação\nR$ 1.450,00 16%\nTransporte\nR$ 1.212,40 14%\nBares e restaurantes\nR$ 701,20 8%\nLazer e hobbies\nR$ 353,90 4%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 113.520,66\nPOSITIVAS\nR$ 113.520,66\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 25.974,60\nConta corrente\nR$ 15.975,46\nBanco na Europa\nINVEST"
+  "texto": "Visão geral\nFevereiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n113.520\n,66\nalta de\n1,0% em relação a jan/27\n5 contas somadas\nalta de\n22,2% desde mar/26\nMar/26\nFev/27\nMovimento de fevereiro 2027\nPARCIAL\nGuardou 11,4% da receita\n88,6%\nReceitas\nR$ 9.960,00\nDespesas\nR$ 8.823,10\nResultado do período\nR$ 1.136,90\nPatrimônio\nR$\n113.520\n,66\nCom os pendentes, R$ 113.160,66\n−R$ 360,00 pendentes\nReceitas\nR$\n9.960\nConcluído\n100% já aconteceu\nDespesas\nR$\n8.823\n,10\nFaltam R$ 360,00\n96% já aconteceu\nResultado\nR$\n1.136\n,90\nDeve fechar em R$ 776,90\nÚltimos 12 meses\nFluxo mensal\nMar/26 a Fev/27\nMédia por mês · Fev/26 a Jan/27\nReceitas\nR$ 10.564,45\nDespesas\nR$ 8.631,22\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.564,45\nFev/26 a Jan/27 · meses fechados\n↓ 5,7% (este mês vs média)\nDespesa média\nR$ 8.631,22\nFev/26 a Jan/27 · meses fechados\n↑ 2,2% (este mês vs média)\nSaldo acumulado\nR$ 113.520,66\n+R$ 20.635,66\nMar/26\nFev/27\nReserva financeira\n13,2\nmeses\nR$ 113.520,66 ÷ R$ 8.631,22/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nFevereiro 2027\nDespesas\nR$ 8.823,10\n8 categorias\nMaiores despesas\nDo período\nAlimentação\n2 subcategorias\nR$ 2.800,80 32%\nCasa\nR$ 2.541,30 29%\nEducação\nR$ 1.450,00 16%\nTransporte\nR$ 1.212,40 14%\nLazer e hobbies\nR$ 353,90 4%\nImpostos e Taxas\nR$ 215,00 2%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 113.520,66\nPOSITIVAS\nR$ 113.520,66\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 25.974,60\nConta corrente\nR$ 15.975,46\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nCarteira do Carnaval\nDINHEIRO\nR$ 45,20\nÚltimas transações\nToque em uma para editar\nVer todas →\nsáb · 27 de fevereiro\nEditar\nExcluir\nNotebook\n4/10\nConta correnteCompras\n−R$ 360,00\npendente\nsex · 26 de fevereiro\nEditar\nExcluir\nConta de luz\nConta correnteCasa\n−R$ 241,30\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 301,60\npaga\nEditar\nExcluir\nAplicativo de transporte\nConta correnteTransporte\n−R$ 264,00\npaga\nqua · 24 de fevereiro\nEditar\nExcluir\nCafé\nConta correnteBares e restaurantes\n−R$ 92,00\npaga\nseg · 22 de fevereiro\nEditar\nExcluir\nFarmácia\nConta correnteSaúde\n−R$ 58,60\npaga\nsáb · 20 de fevereiro\nEditar\nExcluir\nRestaurante\nConta correnteBares e restaurantes\n−R$ 142,00\npaga\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npaga\nInsights\nAnálise automática do período\nReceita guardada: 11%\nVocê guardou R$ 1.136,90 no período. A meta recomendada é de 20% da receita.\nAlimentação: 32% das despesas\nConcentra R$ 2.800,80 dos seus gastos.\n1 orçamento acima de 70%\nLazer e hobbies",
+  "_build": "2026-12-14.4",
+  "kpis_comp": [
+   [
+    15,
+    689.3,
+    360,
+    134.6
+   ],
+   [
+    15,
+    823.8,
+    360,
+    97.4
+   ],
+   [
+    15,
+    921.2,
+    360,
+    97.4
+   ],
+   [
+    15,
+    1018.6,
+    360,
+    89.4
+   ]
+  ]
  },
  "2602_pendentes": {
   "Pendentes": [
-   64,
-   25,
-   85,
-   26
+   -274,
+   298,
+   256,
+   48
   ],
   "A pagar": [
    31,
@@ -212,26 +240,26 @@
   "Total pendente": [
    63,
    313,
-   99,
+   98,
    17
   ],
   "Nada vencido": [
    54,
-   375,
+   427,
    84,
    15
   ],
   "A vencer": [
    29,
-   434,
+   486,
    151,
-   23
+   22
   ],
   "AMANHÃ": null,
   "Notebook": [
-   75,
-   544,
-   102,
+   73,
+   598,
+   65,
    17
   ],
   "painel:A pagar": [
@@ -242,40 +270,41 @@
   ],
   "painel:A vencer": [
    14,
-   415,
+   467,
    362,
-   177
+   187
   ],
-  "texto": "Pendentes\nFevereiro 2027\nTodas\nas contas\nA pagar\nR$\n360\n1 transação\nA receber\nR$\n0\nTotal pendente\n1\nNada vencido. Tudo dentro do prazo.\nA vencer\n1 transação ainda no prazo\nAMANHÃ\n· 27/02/2027\nEditar\nExcluir\nNotebook (4/10)\n4/10·Compras·Conta corrente\n−R$ 360,00\npendente"
+  "texto": "Pendentes\nFevereiro 2027\nTodas\nas contas\nA pagar\nR$\n360\n1 transação\nA receber\nR$\n0\nTotal pendente\n1\nAgrupar por\nData\nConta\nNada vencido. Tudo dentro do prazo.\nA vencer\n1 transação ainda no prazo\nAMANHÃ\n· 27/02/2027\nEditar\nExcluir\nNotebook\n4/10\nConta correnteCompras\n−R$ 360,00\npendente",
+  "_build": "2026-12-14.4"
  },
  "2602_relatorios": {
   "Diagnóstico de fevereiro 2027": [
    29,
    215,
    332,
-   23
+   22
   ],
   "Em andamento": [
    29,
-   241,
+   240,
    332,
    48
   ],
   "Ajustar cálculo": [
    29,
-   301,
+   300,
    145,
    36
   ],
   "Abaixo do seu padrão": [
    109,
-   363,
-   240,
-   42
+   364,
+   160,
+   38
   ],
   "Você costuma guardar": [
    109,
-   407,
+   406,
    240,
    54
   ],
@@ -300,19 +329,19 @@
   "sua média 18,3%": [
    56,
    562,
-   79,
-   15
+   87,
+   16
   ],
   "Despesas do período": [
    75,
-   590,
-   183,
+   592,
+   182,
    20
   ],
   "Reserva": [
-   75,
-   671,
-   187,
+   -232,
+   1549,
+   202,
    20
   ],
   "O que mudou": [
@@ -323,31 +352,31 @@
   ],
   "Maiores desvios": [
    29,
-   811,
+   812,
    300,
    18
   ],
   "Mercado": [
    70,
-   868,
+   857,
    203,
    21
   ],
   "Saúde": [
    70,
-   929,
+   918,
    203,
    21
   ],
   "Viagem": [
    70,
-   991,
+   980,
    203,
    21
   ],
   "Compras": [
    70,
-   1052,
+   1042,
    203,
    21
   ],
@@ -361,15 +390,17 @@
    14,
    200,
    362,
-   552
+   554
   ],
   "painel:Maiores desvios em relação": [
    14,
-   770,
+   772,
    362,
-   347
+   334
   ],
-  "texto": "Relatórios\nFevereiro 2027\nTodas\nas contas\nDiagnóstico\nO que mudou\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de fevereiro 2027 PARCIAL\nEm andamento · 94% decorrido · Comparado com seus últimos 12 meses\nAjustar cálculo\nTodas as categorias\n11%\nAbaixo do seu padrão · −6,9 pontos percentuais\nVocê costuma guardar 18,3% da receita. O maior desvio veio de Mercado: +R$ 453,50 em relação à média.\nReceita guardada \nsua média (12m): 18,3% · meta: 20%\n11,4%\n−6,9 p.p.\nsua média 18,3%\nDespesas do período\nsua média mensal (12m): R$ 8.631,22\nR$ 8.823,10\n+2,2%\nReserva\nquanto tempo o patrimônio cobre seus gastos\n13,2 meses\nmeta 6m\nO que mudou\nMaiores desvios em relação à sua média de 12 meses\nMercado\nmédia R$ 1.646,10 · agora R$ 2.099,60\n+R$ 453,50\n+28%\nSaúde\nmédia R$ 268,11 · agora R$ 129,90\n−R$ 138,21\n−52%\nViagem\nmédia R$ 127,50 · agora R$ 0,00\n−R$ 127,50\nzerou\nCompras\nmédia R$ 114,92 · agora R$ 0,00\n−R$ 114,92\nzerou\nConcentração\n3 categorias respondem por 69% do que você gastou\nCasa\n28,8%\nR$ 2.541,30\nMercado\n23,8%\nR$ 2.099,60\nEducação\n16,4%\nR$ 1.450,00\nOutras 6 categorias\n31,0%\nR$ 2.732,20\nReceitas vs Despesas\nComparativo mensal · últimos 12 meses\nBarras\nLinha\nÚltimos 12 meses\nCascata do período\nDa receita ao resultado · Fevereiro 2027\nReceitas por categoria\n1 categoria · Total R$ 9.960,00\nSalário\nR$ 9.960,00\n100,0%\nTOTAL\nR$ 9.960,00\nDespesas por categoria\n9 categorias · Total R$ 8.823,10\nDespesas\nR$ 8.823,10\n9 categorias\nCasa\nR$ 2.541,30\n28,8%\nMercado\nR$ 2.099,60\n23,8%\nEducação\nR$ 1.450,00\n16,4%\nTransporte\nR$ 1.212,40\n13,7%\nBares e restaurantes\nR$ 701,20\n7,9%\nLazer e hobbies\nR$ 353,90\n4,0%\nImpostos e Taxas\nR$ 215,00\n2,4%\nSaúde\nR$ 129,90\n1,5%\nAssinaturas e serviços\nR$ 119,80\n1,4%\nTOTAL\nR$ 8.823,10\nMapa de calor\nGasto por categoria · Últimos 6 meses · toque numa célula\nCasa\nMercado\nEducação\nTransporte\nBares e restaurantes\nImpostos e Taxas\nCompras\nOutras\nset/26\nout/26\nnov/26\ndez/26\njan\nfev\naté 26\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n1,7 mil\n1,7 mil\n1,8 mil\n2,3 mil\n2,1 mil\n2,1 mil\n1,5 mil\n1,5 mil\n1,5 mil\n1,5 mil\n2,7 mil\n1,5 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n672\n681\n929\n447\n583\n701\n–\n–\n–\n–\n1,2 mil\n215\n–\n–\n659\n360\n360\n–\n403\n659\n555\n2,4 mil\n468\n604\nTOTAL\nR$ 15,1 mil\nR$ 11,8 mil\nR$ 9,9 mil\nR$ 7,3 mil\nR$ 4 mil\nR$ 1,5 mil\nR$ 1,4 mil\nR$ 5,1 mil\nEducação · janeiro\n24% das despesas do mês · média R$ 1.654,33/mês\nR$ 2.676,00\naté R$ 583\nR$ 583 a R$ 1,2 mil\nR$ 1,2 mil a R$ 1,5 mil\nR$ 1,5 mil a R$ 2,4 mil\nacima de R$ 2,4 mil\nFevereiro ainda está em curso: a coluna mostra até o dia 26 e fica fora do cálculo das faixas.\nMaiores variações\nDespesas por categoria · Fevereiro 2027 vs 1 jan - 26 jan\nLazer e hobbies\n+285%\nBares e restaurantes\n+42%\nMercado\n+18%\nCasa\n+10%\nEducação\n−46%\nImpostos e Taxas\n−83%\nRecorrentes vs pontuais\nComposição da despesa mensal · últimos 12 meses até fev/27 · toque numa barra\nRecorrente\n93%\nRecorrente/mês\nR$ 8.062,70\nMaior compromisso\nAluguel\nEn"
+  "texto": "Relatórios\nFevereiro 2027\nTodas\nas contas\nDiagnóstico\nO que mudou\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de fevereiro 2027 PARCIAL\nEm andamento · 93% decorrido · Comparado com seus últimos 12 meses\nAjustar cálculo\nTodas as categorias\n11%\nAbaixo do seu padrão\n−6,9 pontos percentuais\nVocê costuma guardar 18,3% da receita. O maior desvio veio de Mercado: +R$ 453,50 em relação à média.\nReceita guardada \nsua média (12m): 18,3% · meta: 20%\n11,4%\n−6,9 p.p.\nsua média 18,3%\nDespesas do período\nsua média mensal (12m): R$ 8.631,22\nR$ 8.823,10\n+2,2%\nReserva\nquanto tempo o patrimônio cobre seus gastos\n13,2 meses\nmeta 6m\nO que mudou\nMaiores desvios em relação à sua média de 12 meses\nMercado\nmédia R$ 1.646,10 · agora R$ 2.099,60\n+R$ 453,50\n+28%\nSaúde\nmédia R$ 268,11 · agora R$ 129,90\n−R$ 138,21\n−52%\nViagem\nmédia R$ 127,50 · agora R$ 0,00\n−R$ 127,50\nzerou\nCompras\nmédia R$ 114,92 · agora R$ 0,00\n−R$ 114,92\nzerou\nConcentração\n3 categorias respondem por 77% do que você gastou\nAlimentação\n31,7%\nR$ 2.800,80\nCasa\n28,8%\nR$ 2.541,30\nEducação\n16,4%\nR$ 1.450,00\nOutras 5 categorias\n23,0%\nR$ 2.031,00\nReceitas vs Despesas\nComparativo mensal · últimos 12 meses\nBarras\nLinha\nÚltimos 12 meses\nCascata do período\nDa receita ao resultado · Fevereiro 2027\nReceitas por categoria\nDe onde veio o dinheiro · Fevereiro 2027\nSalário\nR$ 9.960,00\n100,0%\nTOTAL\nR$ 9.960,00\nDespesas por categoria\nPara onde foi o dinheiro · Fevereiro 2027\nDespesas\nR$ 8.823,10\n8 categorias\nAlimentação\nR$ 2.800,80\n31,7%\nCasa\nR$ 2.541,30\n28,8%\nEducação\nR$ 1.450,00\n16,4%\nTransporte\nR$ 1.212,40\n13,7%\nLazer e hobbies\nR$ 353,90\n4,0%\nImpostos e Taxas\nR$ 215,00\n2,4%\nSaúde\nR$ 129,90\n1,5%\nAssinaturas e serviços\nR$ 119,80\n1,4%\nTOTAL\nR$ 8.823,10\nMapa de calor\nGasto por categoria · Últimos 6 meses · toque numa célula\nAlimentação\nCasa\nEducação\nTransporte\nImpostos e Taxas\nCompras\nLazer e hobbies\nOutras\nset/26\nout/26\nnov/26\ndez/26\njan\nfev\naté 26\n2,4 mil\n2,4 mil\n2,8 mil\n2,7 mil\n2,7 mil\n2,8 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n2,5 mil\n1,5 mil\n1,5 mil\n1,5 mil\n1,5 mil\n2,7 mil\n1,5 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n1,2 mil\n–\n–\n–\n–\n1,2 mil\n215\n–\n–\n659\n360\n360\n–\n–\n215\n308\n92\n205\n354\n403\n444\n247\n2,3 mil\n263\n250\nTOTAL\nR$ 15,8 mil\nR$ 15,1 mil\nR$ 9,9 mil\nR$ 7,3 mil\nR$ 1,5 mil\nR$ 1,4 mil\nR$ 1,2 mil\nR$ 3,9 mil\nAlimentação · fevereiro\n32% das despesas do mês · média R$ 2.596,40/mês\nR$ 2.800,80\naté R$ 360\nR$ 360 a R$ 1,2 mil\nR$ 1,2 mil a R$ 1,5 mil\nR$ 1,5 mil a R$ 2,5 mil\nacima de R$ 2,5 mil\nFevereiro ainda está em curso: a coluna mostra até o dia 26 e fica fora do cálculo das faixas.\nMaiores variações\nDespesas por categoria · Fevereiro 2027 vs 1 jan a 26 jan\nLazer e hobbies\n+285%\nAlimentação\n+23%\nCasa\n+10%\nTransporte\n+2%\nEducação\n−46%\nImpostos e Taxas\n−83%\nRecorrentes vs pontuais\nComposição da despesa mensal · últimos 12 meses até fev/27 · toque numa barra\nRecorrente\n93%\nRecorrente/mês\nR$ 8.062,70\nMaior compromisso\nAluguel\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.\nSazonalidade\nMédia de despesas por mês do ano · out/25 a jan/27 (16 meses)\nSaldo acumulado\nEvolução mês a mês\nÚltimos 12 meses",
+  "_build": "2026-12-14.4",
+  "_desvios": []
  },
  "2602_orcamentos": {
   "Gasto total no período": [
@@ -382,50 +413,50 @@
    46,
    374,
    131,
-   17
+   16
   ],
   "Usado do limite": [
    213,
    374,
    131,
-   17
+   16
   ],
   "Sobra do limite": [
    46,
-   481,
+   484,
    298,
-   17
+   16
   ],
   "R$ 476": null,
   "Onde definir limite primeiro": [
    30,
-   602,
+   606,
    330,
    21
   ],
   "Progresso por categoria": [
    29,
-   1040,
+   1044,
    168,
-   23
+   22
   ],
   "a marca vertical": [
    38,
-   1161,
+   1154,
    323,
    33
   ],
   "JÁ PASSARAM DO LIMITE": null,
   "Bares e restaurantes": [
    71,
-   1251,
-   138,
+   1243,
+   123,
    21
   ],
   "Excedeu em R$ 101": null,
   "Mercado": [
    71,
-   1390,
+   1382,
    59,
    21
   ],
@@ -433,26 +464,26 @@
   "NO LIMITE": null,
   "Lazer e hobbies": [
    71,
-   1578,
+   1570,
    105,
    21
   ],
   "TRANQUILAS": null,
   "Transporte": [
    71,
-   1744,
+   1736,
    73,
    21
   ],
   "Saúde": [
    71,
-   1861,
+   1853,
    43,
    21
   ],
   "Mostrar as outras": [
    29,
-   1955,
+   1947,
    332,
    54
   ],
@@ -460,47 +491,47 @@
    14,
    138,
    362,
-   431
+   435
   ],
   "painel:Progresso por categoria": [
    14,
-   1025,
+   1029,
    362,
-   999
+   987
   ],
   "itens": [
    [
     "Bares e restaurantes",
     29,
-    1239,
+    1231,
     332,
     126
    ],
    [
     "Mercado",
     29,
-    1378,
+    1370,
     332,
     126
    ],
    [
     "Lazer e hobbies",
     29,
-    1566,
+    1558,
     332,
     103
    ],
    [
     "Transporte",
     29,
-    1732,
+    1724,
     332,
     103
    ],
    [
     "Saúde",
     29,
-    1849,
+    1841,
     332,
     94
    ]
@@ -509,89 +540,99 @@
    [
     "Já passaram do limite",
     29,
-    1206,
-    152,
+    1199,
+    332,
     17
    ],
    [
     "No limite",
     29,
-    1534,
-    62,
+    1526,
+    332,
     17
    ],
    [
     "Tranquilas",
     29,
-    1699,
-    79,
+    1692,
+    332,
     17
    ]
   ],
-  "texto": "Orçamentos\nFevereiro 2027\nTodas\nas contas\nGasto total no período\nR$8.823,10\nFevereiro 2027\n26 de 28 dias · 93% do período\n83% do limite\n93% do período\nR$ 4.497,00 no orçamento de R$ 5.450,00\nR$ 4.326,10 sem limite · 49% do gasto · 4 categorias\nLimite definido\nR$ 5.450,00\n5 de 9 categorias\nUsado do limite\nR$ 4.497,00\n83% do limite · o período está em 93%\nSobra do limite\nR$ 953,00\nR$ 476 por dia nos 2 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 4.326,10 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nCasa\nR$ 2.541\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nEducação\nR$ 1.450\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.600\noutro valor\nImpostos e Taxas\nR$ 215\nno período\nsugestão pela média de 1 mês\nUsar\nR$ 1.200\noutro valor\nProgresso por categoria\nFevereiro 2027 · 5 categorias\nRisco\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 26 de 28 do período), e a barra à esquerda dela está dentro do ritmo\nJÁ PASSARAM DO LIMITE\n2 categorias\n= hoje\nBares e restaurantes\nR$ 701 de R$ 600\n117%\nExcedeu em R$ 101\ne, no ritmo, fecha em\nR$ 755\n26% ACIMA\nMercado\nR$ 2.099 de R$ 2.000\n105%\nExcedeu em R$ 99\ne, no ritmo, fecha em\nR$ 2.261\n13% ACIMA\nNO LIMITE\n1 categoria\n= hoje\nLazer e hobbies\nR$ 353 de R$ 400\n88%\nno ritmo, fecha em\nR$ 381\nNO LIMITE\nTRANQUILAS\n2 categorias\n= hoje\nTransporte\nR$ 1.212 de R$ 1.950\n62%\nno ritmo, fecha em\nR$ 1.305\n67% DO LIMITE\nSaúde\nR$ 129 de R$ 500\n26%\nno ritmo, fecha em\nR$ 139\n28% DO LIMITE\nMostrar as outras 4 categorias com gasto e sem limite"
+  "texto": "Orçamentos\nFevereiro 2027\nTodas\nas contas\nGasto total no período\nR$8.823,10\nFevereiro 2027\n26 de 28 dias\n83% do limite\n93% do período\nR$ 4.497,00 no orçamento de R$ 5.450,00\nR$ 4.326,10 sem limite · 49% do gasto · 4 categorias\nLimite definido\nR$ 5.450,00\n5 de 9 categorias\nUsado do limite\nR$ 4.497,00\n83% do limite · o período está em 93%\nSobra do limite\nR$ 953,00\nR$ 476 por dia nos 2 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 4.326,10 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nAlimentação\nR$ 2.800\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.300\noutro valor\nCasa\nR$ 2.541\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nEducação\nR$ 1.450\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.600\noutro valor\nProgresso por categoria\nFevereiro 2027 · 5 categorias\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 26 de 28 do período), e a barra à esquerda dela está dentro do ritmo\nJÁ PASSARAM DO LIMITE\n2 categorias\n= hoje\nBares e restaurantes\nR$ 701 de R$ 600\n117%\nExcedeu em R$ 101\ne, no ritmo, fecha em\nR$ 755\n26% ACIMA\nMercado\nR$ 2.099 de R$ 2.000\n105%\nExcedeu em R$ 99\ne, no ritmo, fecha em\nR$ 2.261\n13% ACIMA\nNO LIMITE\n1 categoria\n= hoje\nLazer e hobbies\nR$ 353 de R$ 400\n88%\nno ritmo, fecha em\nR$ 381\nNO LIMITE\nTRANQUILAS\n2 categorias\n= hoje\nTransporte\nR$ 1.212 de R$ 1.950\n62%\nno ritmo, fecha em\nR$ 1.305\n67% DO LIMITE\nSaúde\nR$ 129 de R$ 500\n26%\nno ritmo, fecha em\nR$ 139\n28% DO LIMITE\nMostrar as outras 4 categorias com gasto e sem limite",
+  "_build": "2026-12-14.4"
  },
  "2202_salario": {
   "Transações": [
-   64,
-   25,
-   94,
-   26
+   -274,
+   248,
+   256,
+   48
   ],
-  "2026": null,
   "Saldo acumulado": [
    31,
-   205,
+   253,
    109,
    16
   ],
-  "transações": null,
-  "somam": null,
-  "Buscar": null,
   "Categorias": [
-   66,
-   503,
-   68,
-   18
-  ],
-  "Todas": [
-   270,
-   86,
-   38,
-   13
-  ],
-  "Agir sobre": [
-   33,
-   620,
-   324,
-   18
+   -274,
+   1105,
+   256,
+   48
   ],
   "13º salário · 2ª parcela": [
    81,
-   778,
+   825,
    150,
    17
   ],
   "13º salário · 1ª parcela": [
    81,
-   1023,
-   147,
+   1070,
+   148,
    17
   ],
   "Salário": [
-   81,
-   797,
-   170,
-   14
+   177,
+   844,
+   49,
+   16
   ],
   "painel:Saldo acumulado": [
    14,
-   190,
+   238,
    362,
    103
   ],
-  "sel:lista": null,
-  "sel:resumo": null,
-  "texto": "Transações\nAno 2026\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n113.563\n,66\nem 31/12/2026\nVer detalhes\nTransações filtrado\n14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nAgir sobre as 14 filtradas\nRecategorizar todas\nTrocar conta\nLimpar filtro\nsex · 18 de dezembro, 2026\nEditar\nExcluir\n13º salário · 2ª parcela\nSalário · Conta corrente\n+R$ 2.433,36\nrecebida\nsáb · 5 de dezembro, 2026\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nsex · 27 de novembro, 2026\nEditar\nExcluir\n13º salário · 1ª parcela\nSalário · Conta corrente\n+R$ 4.980,00\nrecebida\nqui · 5 de novembro, 2026\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nseg · 5 de outubro, 2026\nEditar\nExcluir\nSalário\nFixaConta corrente\n+R$ 9.960,00\nrecebida\nsáb · 5 de setembro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqua · 5 de agosto, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\ndom · 5 de julho, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nsex · 5 de junho, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nter · 5 de maio, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\ndom · 5 de abril, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqui · 5 de março, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqui · 5 de fevereiro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.480,00\nrecebida\nseg · 5 de janeiro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.480,00\nrecebida"
+  "sel:periodo": [
+   22,
+   74,
+   170,
+   36
+  ],
+  "sel:ilha": null,
+  "sel:cabeca": [
+   15,
+   360,
+   360,
+   298
+  ],
+  "sel:busca": [
+   29,
+   487,
+   332,
+   40
+  ],
+  "sel:titulo": [
+   29,
+   378,
+   197,
+   98
+  ],
+  "texto": "Transações\nAno 2026\nTodas\nas contas\nVocê está em 2026\nVoltar para hoje\nRealizado\nPrevisto\nAmbos\nSaldo acumulado\nR$\n113.563\n,66\nem 31/12/2026\nVer detalhes\nTransações filtrado\n14 transações14 pagas0 pendentessomam R$ 125.973,36824 no histórico\nSelecionar\nCategorias\nTodas\nPagas\nPendentes\nTransf.\nData ↓\nExportar\nAgir sobre as 14 filtradas\nRecategorizar todas\nTrocar conta\nLimpar filtro\nsex · 18 de dezembro, 2026\nEditar\nExcluir\n13º salário · 2ª parcela\nConta correnteSalário\n+R$ 2.433,36\nrecebida\nsáb · 5 de dezembro, 2026\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nsex · 27 de novembro, 2026\nEditar\nExcluir\n13º salário · 1ª parcela\nConta correnteSalário\n+R$ 4.980,00\nrecebida\nqui · 5 de novembro, 2026\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nseg · 5 de outubro, 2026\nEditar\nExcluir\nSalário\nConta corrente\nFixa\n+R$ 9.960,00\nrecebida\nsáb · 5 de setembro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqua · 5 de agosto, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\ndom · 5 de julho, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nsex · 5 de junho, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nter · 5 de maio, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\ndom · 5 de abril, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqui · 5 de março, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.960,00\nrecebida\nqui · 5 de fevereiro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.480,00\nrecebida\nseg · 5 de janeiro, 2026\nEditar\nExcluir\nSalário\nConta corrente\n+R$ 9.480,00\nrecebida",
+  "_build": "2026-12-14.4",
+  "_resumo": "14 transações · 14 pagas · 0 pendentes · somam R$ 125.973,36 · 824 no histórico"
  },
  "1702_realizado": {
   "Visão geral": [

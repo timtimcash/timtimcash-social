@@ -7,50 +7,50 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
   "Exame de rotina": {
    "x": 81,
-   "y": 760,
+   "y": 807.09375,
    "w": 107.421875,
    "h": 16.796875,
    "tag": "SPAN"
   },
-  "Farmácia": null,
   "qui · 24 de setembro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 754.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
-  "sex · 11 de dezembro": null,
-  "_rolagem": 0,
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   79.5,
+   "Transações filtrado 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico"
+  ],
   "busca": [
-   68,
-   422,
-   276,
-   38
+   29,
+   469,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   279.5,
+   "Transações filtrado 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
   ],
   "filtros": [
-   32,
-   540,
-   79,
-   36
+   29,
+   523,
+   120,
+   38
   ],
-  "_resumo": "1 transação · 1 paga · 0 pendentes · somam R$ 150,00"
+  "_rolagem": 0,
+  "_resumo": "1 transação · 1 paga · 0 pendentes · somam R$ 150,00",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 1 transação1 paga0 pendentessomam R$ 150,00815 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre a transação filtrada | Recategorizar todas | Trocar conta | Limpar filtro | qui · 24 de setembro, 2026 | Editar | Excluir | Exame de rotina | Conta correnteSaúde | −R$ 150,00 | paga",
+  "_build": "2026-12-14.4"
  },
  "1102_farmacia": {
   "Ano 2026": {
@@ -60,50 +60,50 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 602.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
-  "Exame de rotina": null,
   "Farmácia": {
    "x": 81,
-   "y": 760,
+   "y": 807.09375,
    "w": 63,
    "h": 16.796875,
    "tag": "SPAN"
   },
-  "qui · 24 de setembro": null,
   "sex · 11 de dezembro": {
    "x": 15,
-   "y": 706.09375,
+   "y": 754.09375,
    "w": 360,
    "h": 33.5,
    "tag": "DIV"
   },
-  "_rolagem": 0,
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   79.5,
+   "Transações filtrado 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico"
+  ],
   "busca": [
-   68,
-   422,
-   276,
-   38
+   29,
+   469,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   279.5,
+   "Transações filtrado 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico Selecionar Categorias Todas Pagas Pendentes Transf. Data ↓ Exportar"
   ],
   "filtros": [
-   32,
-   540,
-   79,
-   36
+   29,
+   523,
+   120,
+   38
   ],
-  "_resumo": "23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44"
+  "_rolagem": 0,
+  "_resumo": "23 transações · 23 pagas · 0 pendentes · somam R$ 3.279,44",
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 23 transações23 pagas0 pendentessomam R$ 3.279,44815 no histórico | Selecionar | Categorias | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 23 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | sex · 11 de dezembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 66,80 | paga | seg · 23 de novembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 72,40 | paga | seg · 9 de novembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 54,90 | paga | qui · 22 de outubro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 81,90 | paga | qui · 8 de outubro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 62,40 | paga | qui · 17 de setembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 74,30 | paga | ter · 8 de setembro, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 58,90 | paga | sáb · 22 de agosto, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 163,70 | paga | sáb · 8 de agosto, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 212,86 | paga | qua · 22 de julho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 157,81 | paga | qua · 8 de julho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 193,59 | paga | seg · 22 de junho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 152,09 | paga | seg · 8 de junho, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 205,92 | paga | sex · 22 de maio, 2026 | Editar | Excluir | Farmácia | Conta correnteSaúde | −R$ 173,09 | paga | sex · 8 de maio, 2026 | qua · 22 de abril, 2026 | qua · 8 de abril, 2026 | dom · 22 de março, 2026 | dom · 8 de março, 2026 | dom · 22 de fevereiro, 2026 | dom · 8 de fevereiro, 2026 | qui · 22 de janeiro, 2026 | qui · 8 de janeiro, 2026",
+  "_build": "2026-12-14.4"
  },
  "1102_educacao": {
   "Ano 2026": {
@@ -113,29 +113,42 @@
    "h": 32,
    "tag": "DIV"
   },
-  "Transações": {
-   "x": -274,
-   "y": 248.5,
-   "w": 256,
-   "h": 48,
-   "tag": "BUTTON"
-  },
-  "Agir sobre": {
-   "x": 33,
-   "y": 620.09375,
-   "w": 324,
-   "h": 18,
-   "tag": "SPAN"
-  },
   "Escola": {
    "x": 81,
-   "y": 777.1875,
+   "y": 818.59375,
    "w": 44.421875,
    "h": 16.796875,
    "tag": "SPAN"
   },
+  "_titulo": [
+   29,
+   377.6,
+   197.3,
+   97.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico"
+  ],
+  "busca": [
+   29,
+   487,
+   332,
+   40
+  ],
+  "_cabeca": [
+   15,
+   359.6,
+   360,
+   297.5,
+   "Transações filtrado 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico Selecionar 1 1 categoria Todas Pagas Pendentes Transf. Data ↓ Exportar"
+  ],
+  "filtros": [
+   29,
+   541,
+   123,
+   38
+  ],
   "_rolagem": 0,
   "_resumo": "12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00",
-  "_texto": "Transações | Ano 2026 | Todas | as contas | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações · 12 pagas · 0 pendentes · somam R$ 17.400,00 · 815 no histórico | Selecionar | 1 | 1 categoria | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 12 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | qui · 10 de dezembro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de novembro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | sáb · 10 de outubro, 2026 | Editar | Excluir | Escola | FixaEducação · Conta corrente | −R$ 1.450,00 | paga | qui · 10 de setembro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | seg · 10 de agosto, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sex · 10 de julho, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | qua · 10 de junho, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | dom · 10 de maio, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sex · 10 de abril, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de março, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | ter · 10 de fevereiro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga | sáb · 10 de janeiro, 2026 | Editar | Excluir | Escola | Educação · Conta corrente | −R$ 1.450,00 | paga"
+  "_texto": "Transações | Ano 2026 | Todas | as contas | Você está em 2026 | Voltar para hoje | Realizado | Previsto | Ambos | Saldo acumulado | R$ | 113.563 | ,66 | em 31/12/2026 | Ver detalhes | Transações filtrado | 12 transações12 pagas0 pendentessomam R$ 17.400,00815 no histórico | Selecionar | 1 | 1 categoria | Todas | Pagas | Pendentes | Transf. | Data ↓ | Exportar | Agir sobre as 12 filtradas | Recategorizar todas | Trocar conta | Limpar filtro | qui · 10 de dezembro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | ter · 10 de novembro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | sáb · 10 de outubro, 2026 | Editar | Excluir | Escola | Conta corrente | FixaEducação | −R$ 1.450,00 | paga | qui · 10 de setembro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | seg · 10 de agosto, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sex · 10 de julho, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | qua · 10 de junho, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | dom · 10 de maio, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sex · 10 de abril, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | ter · 10 de março, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | ter · 10 de fevereiro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga | sáb · 10 de janeiro, 2026 | Editar | Excluir | Escola | Conta correnteEducação | −R$ 1.450,00 | paga",
+  "_build": "2026-12-14.4"
  }
 }

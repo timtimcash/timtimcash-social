@@ -29,3 +29,17 @@ Os dois são conferidos na tarefa agendada de 04/01/2027, com a mesma regra de j
 
 ## Premium (19/11/2026)
 No lançamento do Premium, os posts ainda agendados que diziam "Gratuito para o controle financeiro" foram refeitos e aprovados pelo dono em 19/11/2026, e os que mostram recursos do Premium ganharam uma frase na legenda. O último slide de 01, 06, 11, 13, 17, 22, 24 e 26/02 trocou "Gratuito para o controle financeiro" por "No plano Grátis", com o texto alternativo junto (26/02: "Visão geral, Pendentes, Relatórios e Orçamentos, no plano Grátis"; o Diagnóstico do post é o de Relatórios, do Grátis). Nas legendas: "comece no plano Grátis" em 03, 05, 10 e 15/02 e "Remessas ao exterior são do timtimcash Premium." em 04, 12, 19 e 25/02. As trocas dos roteiros estão em `equipes/` e as de legenda e texto alternativo, em `dados/`; nas artes, só o último slide mudou.
+
+## Telas no build 2026-12-14.4 (16/12/2026)
+Cada tela dos posts de fevereiro foi fotografada de novo no build 2026-12-14.4, com a mesma conta, o mesmo relógio e a mesma janela.
+Só mudou o que ficou diferente à vista; roteiro, tempos, capa e trilha dos Reels são os mesmos (trilha pela ordem antiga, `reels_janfev_som.faz`).
+- 01/02: slide 6 (Pendentes com a conta antes da categoria e Agrupar por Data | Conta; convite do aviso por e-mail fechado em "Agora não"). Recorte em 490 px.
+- 04/02: slide 5 (Rendimento ano a ano com "Em US$" e "Em R$"; recorte pelas linhas de 2023 e 2024). A planilha foi importada de novo na
+  variante sem as remessas em dólar, pelo mesmo caminho; o menu do computador e a revisão ficaram iguais, pixel a pixel.
+- 06/02: slide 5 (Nova transação: o seletor escreve "Impostos e taxas" e a Fixa anual diz "Repete todo ano até jan/2047 (20 anos)"). A regra da Simulação ficou igual.
+- 11/02: slide 5 (as duas buscas, com a faixa "Você está em 2026" no topo e a busca ao lado do resumo).
+- 13/02: slides 2 (o movimento de fevereiro em linhas; recorte em 640 px) e 4 (Transações sem "Agir sobre" entre o resumo e a busca). As duas Nova transação ficaram iguais.
+- 19/02: sem mudança (Editar fechamentos e o cartão do euro iguais).
+- 22/02: slide 6 (o cabeçalho de Transações com o resumo em linhas).
+- 24/02: slide 6 (Pendentes na conta só com as 3 dívidas, refeita a partir de variantes.py: os nomes inteiros, a parcela num selo).
+- 26/02: slides 2 a 6 (Visão geral em Ambos em linhas, Pendentes, Relatórios e Orçamentos). Recortes de Pendentes em 455 px.

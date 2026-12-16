@@ -23,14 +23,14 @@
   },
   "Nada vencido": {
    "x": 54,
-   "y": 375,
+   "y": 427,
    "w": 83.53125,
    "h": 15,
    "tag": "B"
   },
   "A vencer": {
    "x": 29,
-   "y": 434,
+   "y": 486,
    "w": 159.5,
    "h": 22.5,
    "tag": "H2"
@@ -38,68 +38,75 @@
   "EM 4 DIAS": null,
   "10/02/2027": {
    "x": 29,
-   "y": 606.296875,
+   "y": 667.6875,
    "w": 72.0625,
    "h": 18,
    "tag": "SPAN"
   },
   "Aluguel": {
-   "x": 75,
-   "y": 646.296875,
-   "w": 89.328125,
+   "x": 73,
+   "y": 710.6875,
+   "w": 185.09375,
    "h": 16.796875,
    "tag": "DIV"
   },
   "Escola": {
-   "x": 75,
-   "y": 707.09375,
-   "w": 89.328125,
+   "x": 73,
+   "y": 797.0625,
+   "w": 185.09375,
    "h": 16.796875,
    "tag": "DIV"
   },
   "IPTU 2027": {
-   "x": 75,
-   "y": 767.890625,
-   "w": 101.796875,
+   "x": 73,
+   "y": 883.4375,
+   "w": 197.5625,
    "h": 16.796875,
    "tag": "DIV"
   },
   "12/02/2027": {
    "x": 29,
-   "y": 829.078125,
+   "y": 968.8125,
    "w": 71.625,
    "h": 18,
    "tag": "SPAN"
   },
   "15/02/2027": {
    "x": 29,
-   "y": 931.875,
+   "y": 1097.1875,
    "w": 71.5,
    "h": 18,
    "tag": "SPAN"
   },
   "20/02/2027": {
    "x": 29,
-   "y": 1034.671875,
+   "y": 1225.5625,
    "w": 74.46875,
    "h": 18,
    "tag": "SPAN"
   },
   "27/02/2027": {
    "x": 29,
-   "y": 1137.46875,
+   "y": 1353.9375,
    "w": 73.46875,
    "h": 18,
    "tag": "SPAN"
   },
   "Notebook": {
-   "x": 75,
-   "y": 1177.46875,
-   "w": 101.796875,
+   "x": 73,
+   "y": 1396.9375,
+   "w": 64.875,
    "h": 16.796875,
-   "tag": "DIV"
+   "tag": "SPAN"
   },
   "_rolagem": 0,
-  "_texto": "Pendentes | Fevereiro 2027 | Todas | as contas | A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Nada vencido. Tudo dentro do prazo. | A vencer | 8 transações ainda no prazo | EM 4 DIAS | · 05/02/2027 | Editar | Excluir | Salário | FIXA·Salário·Conta corrente | +R$ 9.960,00 | pendente | 10/02/2027 | Editar | Excluir | Aluguel | FIXA·Casa·Conta corrente | −R$ 2.300,00 | pendente | Editar | Excluir | Escola | FIXA·Educação·Conta corrente | −R$ 1.450,00 | pendente | Editar | Excluir | IPTU 2027 · 1ª parcela | Impostos e Taxas·Conta corrente | −R$ 215,00 | pendente | 12/02/2027 | Editar | Excluir | Streaming de vídeo | FIXA·Assinaturas e serviços·Conta corrente | −R$ 55,90 | pendente | 15/02/2027 | Editar | Excluir | Streaming de música | FIXA·Assinaturas e serviços·Conta corrente | −R$ 21,90 | pendente | 20/02/2027 | Editar | Excluir | Armazenamento na nuvem | FIXA·Assinaturas e serviços·Conta corrente | −R$ 42,00 | pendente | 27/02/2027 | Editar | Excluir | Notebook (4/10) | 4/10·Compras·Conta corrente | −R$ 360,00 | pendente"
+  "_texto": "Pendentes | Fevereiro 2027 | Todas | as contas | A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Agrupar por | Data | Conta | Nada vencido. Tudo dentro do prazo. | A vencer | 8 transações ainda no prazo | EM 4 DIAS | · 05/02/2027 | Editar | Excluir | Salário | Conta correnteFIXA | +R$ 9.960,00 | pendente | 10/02/2027 | Editar | Excluir | Aluguel | Conta correnteFIXACasa | −R$ 2.300,00 | pendente | Editar | Excluir | Escola | Conta correnteFIXAEducação | −R$ 1.450,00 | pendente | Editar | Excluir | IPTU 2027 · 1ª parcela | Conta correnteImpostos e Taxas | −R$ 215,00 | pendente | 12/02/2027 | Editar | Excluir | Streaming de vídeo | Conta correnteFIXAAssinaturas e serviços | −R$ 55,90 | pendente | 15/02/2027 | Editar | Excluir | Streaming de música | Conta correnteFIXAAssinaturas e serviços | −R$ 21,90 | pendente | 20/02/2027 | Editar | Excluir | Armazenamento na nuvem | Conta correnteFIXAAssinaturas e serviços | −R$ 42,00 | pendente | 27/02/2027 | Editar | Excluir | Notebook | 4/10 | Conta correnteCompras | −R$ 360,00 | pendente",
+  "_linha_iptu": {
+   "x": 15,
+   "y": 868.4,
+   "w": 360,
+   "h": 85.4
+  },
+  "_build": "2026-12-14.4"
  }
 }

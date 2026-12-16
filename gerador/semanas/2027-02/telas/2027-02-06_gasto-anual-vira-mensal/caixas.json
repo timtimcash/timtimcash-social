@@ -232,7 +232,7 @@
   "Categoria": {
    "x": 67,
    "y": 714,
-   "w": 132.046875,
+   "w": 135.953125,
    "h": 24,
    "tag": "DIV"
   },
@@ -251,7 +251,7 @@
    "h": 19.5,
    "tag": "DIV"
   },
-  "Lançamentos automáticos": {
+  "Repete todo ano": {
    "x": 23,
    "y": 995.5,
    "w": 344,
@@ -267,18 +267,13 @@
   },
   "_rolagem": 0,
   "sheet": [
-   1,
-   335,
-   388,
-   57
+   0,
+   320,
+   390,
+   780
   ],
-  "fixa": [
-   23,
-   942,
-   344,
-   48
-  ],
-  "_texto": "Nova transação | Despesa | Receita | Transferência | Valor | R$ |   | Data | 20/01/2028 | Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e Taxas | Pago via | Conta corrente | Recorrência | Única | Fixa | Parcelada | Diário | Semanal | Quinzenal | Mensal | Bimestral | Trimestral | Semestral | Anual | Lançamentos automáticos · anual | Cancelar | Lançar despesa",
-  "_valor": "1.236,00"
+  "_texto": "Nova transação | Despesa | Receita | Transferência | Valor | R$ | Data | 20/01/2028 | Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e taxas | Pago via | Conta corrente | Recorrência | Única | Fixa | Parcelada | Diário | Semanal | Quinzenal | Mensal | Bimestral | Trimestral | Semestral | Anual | Repete todo ano até jan/2047 (20 anos) | Cancelar | Lançar despesa",
+  "_valor": "1.236,00",
+  "_build": "2026-12-14.4"
  }
 }

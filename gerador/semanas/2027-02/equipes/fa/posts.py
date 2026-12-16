@@ -180,10 +180,11 @@ assert date(2027, 2, 1).weekday() == 0 and date(2027, 2, 28).weekday() == 6 and 
 assert [date(2027, 2, d).weekday() for d in (8, 9, 10, 26, 27)] == [0, 1, 2, 4, 5]
 # Pendentes em 01/02/2027 (tela real): A pagar R$ 4.444,80 em 7 transações; A receber R$ 9.960 (o salário de 05/02).
 T01 = texto("0102_pendentes")
-assert "A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Nada vencido. Tudo dentro do prazo." in T01
+assert "A pagar | R$ | 4.444 | ,80 | 7 transações | A receber | R$ | 9.960 | Total pendente | 8 | Agrupar por | Data | Conta | Nada vencido. Tudo dentro do prazo." in T01
 DIA10 = [("Aluguel", D("2300.00")), ("Escola", D("1450.00")), ("IPTU 2027, 1ª parcela", D("215.00"))]
-for trecho in ("10/02/2027 | Editar | Excluir | Aluguel | FIXA·Casa·Conta corrente | −R$ 2.300,00",
-               "Escola | FIXA·Educação·Conta corrente | −R$ 1.450,00", "IPTU 2027 · 1ª parcela | Impostos e Taxas·Conta corrente | −R$ 215,00"):
+# 16/12/2026, build 2026-12-14.4: a conta vem antes da categoria nas linhas de Pendentes
+for trecho in ("10/02/2027 | Editar | Excluir | Aluguel | Conta correnteFIXACasa | −R$ 2.300,00",
+               "Escola | Conta correnteFIXAEducação | −R$ 1.450,00", "IPTU 2027 · 1ª parcela | Conta correnteImpostos e Taxas | −R$ 215,00"):
     assert trecho in T01, trecho
 TOTAL_DIA10 = sum(v for _, v in DIA10)
 assert TOTAL_DIA10 == D("3965.00")
@@ -322,8 +323,9 @@ def post_fevereiro():
         estilo_p="font-size:36px;margin-top:22px") + v_informe(), 5, T))
 
     y0 = caixa("0102_pendentes", "A vencer")["y"] - 14
-    y1 = caixa("0102_pendentes", "IPTU 2027")["y"] + 46
-    crop = rec(P01, "celular-pendentes-01-02.png", y0, y1, 600, x0=14, x1=376)
+    li = caixa("0102_pendentes", "_linha_iptu")                  # a linha inteira do IPTU (build 2026-12-14.4)
+    y1 = li["y"] + li["h"] + 6
+    crop = rec(P01, "celular-pendentes-01-02.png", y0, y1, 490, x0=14, x1=376)
     s.append(slide("light", EXTRA_F + topo(
         "No timtimcash", "O mês inteiro, já com data.",
         "Em Pendentes: R$ 4.444,80 a pagar em 7 contas, e o salário no dia 5.", cls="h3",
@@ -351,7 +353,8 @@ for trecho in ("Remetido | US$ 12.000,00 | 3 remessas · desde jul/23", "Câmbio
                "2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00"):      # base de 29/01 em diante: 2026 sem câmbio
     assert trecho in _dep, trecho
 _mod = texto("0402_modal")
-assert "As cinco primeiras são obrigatórias" in _mod and "Sem a coluna Moeda, tudo entra como dólar." in _mod and "Aceita .xlsx, .xls e .csv" in _mod
+assert ("Obrigatórias: as cinco primeiras." in _mod and "Moeda: sem a coluna, tudo entra como dólar." in _mod        # texto do modal no build 2026-12-14.4
+        and "em .xlsx, .xls ou .csv, inclusive a planilha que você já usa" in _mod and "faltando as contas, dá para escolhê-las na revisão" in _mod)
 
 
 def capa_remessas(T):
@@ -465,8 +468,9 @@ def post_remessas():
 
     c = CX["0402_depois"]
     pa = c["painel_ano"]
-    y0 = caixa("0402_depois", "2023")["y"] - 16
-    y1 = caixa("0402_depois", "2025")["y"] - 12          # as linhas de 2023 e 2024, os anos com remessa
+    la = c["linhas_ano"]                                 # build 2026-12-14.4: cada ano com "Em US$" e "Em R$" em cima dos números
+    assert [l[4][:4] for l in la[:3]] == ["2023", "2024", "2025"]
+    y0, y1 = la[0][1] - 2, la[2][1] - 6                  # as linhas de 2023 e 2024, os anos com remessa
     crop = rec(P04, "celular-remessas-depois-04-02.png", y0, y1, 760, x0=pa[0] + 2, x1=pa[0] + pa[2] - 2)
     s.append(slide("light", EXTRA_F + topo(
         "Depois", "Cada ano com o seu câmbio.",
@@ -519,8 +523,8 @@ _rg = texto("0602_regra")
 assert "Todo mês de janeiro" in _rg and "Resultado nos 24 meses | 22 meses em R$ 0 · 2 em R$ 1.236 | fev/27 | jan/29" in _rg
 assert q2(IPVA) == D("1236.00")
 _fx = CX["0602_fixa"]
-assert _fx["_valor"] == "1.236,00" and "20/01/2028" in texto("0602_fixa") and "Lançamentos automáticos · anual" in texto("0602_fixa")
-assert "Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e Taxas" in texto("0602_fixa")
+assert _fx["_valor"] == "1.236,00" and "20/01/2028" in texto("0602_fixa") and "Anual | Repete todo ano até jan/2047 (20 anos)" in texto("0602_fixa")
+assert "Marcar como pago | Fica como pendente até você confirmar | Categoria | Impostos e taxas" in texto("0602_fixa")      # o seletor do build 2026-12-14.4 escreve "taxas"
 
 
 def capa_anual(T):
@@ -621,7 +625,7 @@ def post_anual():
 
     c = CX["0602_fixa"]
     y0 = caixa("0602_fixa", "Valor")["y"] - 16
-    y1 = caixa("0602_fixa", "Lançamentos automáticos")["y"] + 34
+    y1 = caixa("0602_fixa", "Repete todo ano")["y"] + 34                    # "Lançamentos automáticos · anual" até 15/12/2026
     esq = f"""<div class='eyebrow'>No timtimcash · Nova transação</div>
 <div class='h3' style='font-size:54px'>Ou lance o IPVA como Fixa anual.</div>
 <div class='p' style='font-size:30px;margin-top:22px'>O de 2028 já fica em Pendentes, com a data. E todo janeiro aparece de novo.</div>"""
@@ -736,7 +740,7 @@ def v_educacao():
 def v_duas_buscas():
     def bloco(chave, nome, sim, rotulo):
         c = CX[chave]
-        y0 = 292
+        y0 = c["_cabeca"][1] - 2                       # 292 até 15/12/2026; no build 2026-12-14.4 a faixa "Você está em 2026" desce o painel
         y1 = c["busca"][1] + c["busca"][3] + 8
         crop = rec(P11, nome, y0, y1, 560, x0=16, x1=374)
         return f"""<div style='display:flex;justify-content:space-between;align-items:center;margin-bottom:14px'>
@@ -798,9 +802,9 @@ def post_ir():
 
 # ============================================================================ 13/02 · Guardar não é gastar
 _vf = texto("1302_visao_fev")
-assert "Guardou 33,6% da receita" in _vf and "Receitas R$ 9.960,00 | Despesas R$ 6.610,10 | Resultado do período | R$ 3.349,90" in _vf
+assert "Guardou 33,6% da receita" in _vf and "Receitas | R$ 9.960,00 | queda de | 5,7% | Despesas | R$ 6.610,10 | queda de | 23,4% | Resultado do período | R$ 3.349,90" in _vf
 _va = texto("1302_visao_2026")
-assert "Guardou 19,4% da receita" in _va and "Receitas R$ 126.293,36 | Despesas R$ 101.854,70 | Resultado do período | R$ 24.438,66" in _va
+assert "Guardou 19,4% da receita" in _va and "Receitas | R$ 126.293,36 | alta de | 17,3% | Despesas | R$ 101.854,70 | alta de | 23,7% | Resultado do período | R$ 24.438,66" in _va
 REC_FEV, DESP_FEV, RES_FEV = D("9960.00"), D("6610.10"), D("3349.90")
 REC_26, DESP_26, RES_26 = D("126293.36"), D("101854.70"), D("24438.66")
 assert REC_FEV - DESP_FEV == RES_FEV and REC_26 - DESP_26 == RES_26
@@ -849,7 +853,7 @@ def v_mes_com_e_sem():
     c = CX["1302_visao_fev"]
     y0 = caixa("1302_visao_fev", "Movimento de fevereiro 2027")["y"] - 4
     y1 = caixa("1302_visao_fev", "Resultado do período")["y"] + 32
-    crop = rec(P13, "celular-visao-geral-fevereiro-13-02.png", y0, y1, 760, x0=16, x1=374)
+    crop = rec(P13, "celular-visao-geral-fevereiro-13-02.png", y0, y1, 640, x0=16, x1=374)   # 760 até 15/12/2026; o cartão do build 2026-12-14.4 é mais alto
 
     def lin(r, v, cor=INK, forte=False):
         return (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:8px 0'><span style='font-size:27px;font-weight:{700 if forte else 500};color:{MUTED if not forte else INK}'>{r}</span>"
@@ -888,7 +892,8 @@ def post_guardar():
         estilo_p="font-size:33px;margin-top:16px") + v_transferencia(), 3, T))
 
     c = CX["1302_reserva_2026"]
-    y0, y1 = 309, caixa("1302_reserva_2026", "Agir sobre")["y"] - 134        # do título "Transações" ao fim da busca "reserva"
+    y0 = c["_cabeca"][1] - 2                                                 # do título "Transações" ao fim da busca "reserva" (build 2026-12-14.4)
+    y1 = c["_busca"][1] + c["_busca"][3] + 12
     crop = rec(P13, "celular-transferencias-reserva-2026-13-02.png", y0, y1, 760, x0=14, x1=376)
     comp = f"""<div class='card' style='margin-top:26px;padding:22px 34px;display:flex;align-items:center;gap:30px'>
   <div style='flex:1'><div style='font-size:28px;font-weight:700'>Guardado da receita em 2026</div>
