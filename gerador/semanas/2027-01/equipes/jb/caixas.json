@@ -3,87 +3,88 @@
   "antes": {
    "painel": [
     14,
-    2094.5,
+    2211.5,
     376,
-    3090.5
+    3223.5
    ],
-   "texto": "Rendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\nfalta o saldo de 31/12\nfalta o saldo de 31/12\n2027\naté hoje\nfalta o saldo de 31/12 do ano anterior\nfalta o saldo de 31/12 do ano anterior\nhoje 13.450,00\nDesde 2023\n+3,8%\n+1.450,00\n+4,1%\n+R$ 7.942,68\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.",
+   "texto": "Rendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\nfalta o saldo de 31/12\nfalta o saldo de 31/12\n2027\naté hoje\nfalta o saldo de 31/12 do ano anterior\nfalta o saldo de 31/12 do ano anterior\nhoje 13.450,00\nDesde 2023\n+3,8%\n+1.450,00\n+4,1%\n+R$ 7.942,68\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.",
    "titulo": [
     29,
-    2109.5,
+    2226.5,
     241,
-    2132
+    2249
    ],
    "sub": [
     29,
-    2135,
+    2252,
     241,
-    2153
+    2270
    ],
    "editar": [
     29,
-    2174,
+    2291,
     166.1,
-    2204
+    2321
    ],
    "desde": [
     29,
-    2834.3,
-    277.8,
-    2853.8
+    3008.5,
+    177,
+    3028
    ],
    "linhas": [
     [
-     "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
+     "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
      29,
-     2232,
+     2337,
      361,
-     2359.5
+     2470.5
     ],
     [
-     "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
+     "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
      29,
-     2359.5,
+     2470.5,
      361,
-     2487
+     2604
     ],
     [
      "2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00",
      29,
-     2487,
+     2604,
      361,
-     2614.5
+     2737.5
     ],
     [
      "2026 | falta o saldo de 31/12 | falta o saldo de 31/12",
      29,
-     2614.5,
+     2737.5,
      361,
-     2692
+     2833
     ],
     [
      "2027 | até hoje | falta o saldo de 31/12 do ano anterior | falta o saldo de 31/12 do ano anterior | hoje 13.450,00",
      29,
-     2692,
+     2833,
      361,
-     2802
+     2949
     ],
     [
      "Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra",
      29,
-     2812,
+     2959,
      361,
-     2939.5
+     3072.5
     ],
     [
      "a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34%",
      29,
-     2951.5,
+     3084.5,
      361,
-     2996.5
+     3129.5
     ]
    ],
-   "scrollY": 0
+   "scrollY": 0,
+   "_build": "2026-12-14.4"
   },
   "form": {
    "modal": null,
@@ -198,65 +199,66 @@
     ]
    ],
    "texto": "Quanto havia no fim de cada ano\nCom o saldo de 31 de dezembro, o timtimcash separa o rendimento ano a ano. Sem ele, só dá para medir o período inteiro.\nSALDO EM US$ NO ÚLTIMO DIA DO ANO\n202331/12/2023\nR$\nPTAX\n202431/12/2024\nR$\nPTAX\n202531/12/2025\nR$\nPTAX\n202631/12/2026\nR$\nPTAX\n2027hoje, em curso\n13.450,00\nR$\n5,0515\nO botão ao lado de cada câmbio busca o PTAX de compra do fecho daquele ano no Banco Central. O campo é opcional: sem ele o ano aparece só em US$, porque converter pelo câmbio de hoje daria um rendimento em reais que não aconteceu naquele ano.\nCancelar\nSalvar",
-   "scrollY": 0
+   "scrollY": 0,
+   "_build": "2026-12-14.4"
   },
   "depois": {
    "painel": [
     14,
-    2094.5,
+    2211.5,
     376,
-    3122.5
+    3279
    ],
-   "texto": "Rendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\n+3,2%\n+420,00\nfalta o câmbio de 31/12\nfim 13.380,00\n2027\naté hoje\n+7,6%\n+70,00\nfalta o câmbio do ano anterior\nhoje 13.450,00\nDesde 2023\n+3,8%\n+1.450,00\n+4,1%\n+R$ 7.942,68\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.",
+   "texto": "Rendimento ano a ano\nTaxa de cada ano, em US$ e em reais\nEditar fechamentos\n2023\n+6,5%\n+120,00\n+3,8%\n+R$ 343,68\naportes 4.000,00 · a R$ 4,90 · fim 4.120,00\n2024\n+3,6%\n+360,00\n+34,4%\n+R$ 16.928,73\naportes 8.000,00 · a R$ 5,05 · fim 12.480,00\n2025\n+3,9%\n+480,00\n−7,7%\n−R$ 5.969,09\nfim 12.960,00\n2026\n+3,2%\n+420,00\nfalta o câmbio de 31/12\nfim 13.380,00\n2027\naté hoje\n+7,6%\n+70,00\nfalta o câmbio do ano anterior\nhoje 13.450,00\nDesde 2023\n+3,8%\n+1.450,00\n+4,1%\n+R$ 7.942,68\nas taxas ao ano que o painel de rendimento já mostra\na barra de cima é a taxa em US$\na de baixo, a mesma em R$\nrégua até +34%\nEm US$ é o rendimento do investimento. Em R$ é o mesmo rendimento mais a variação do câmbio no ano. Cada ano usa as datas reais dos envios: aporte de novembro pesa dois meses, não doze.",
    "linhas": [
     [
-     "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
+     "2023 | +6,5% | +120,00 | +3,8% | +R$ 343,68 | aportes 4.000,00 · a R$ 4,90 · fim 4.120,00",
      29,
-     2232,
+     2337,
      361,
-     2359.5
+     2470.5
     ],
     [
-     "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
+     "2024 | +3,6% | +360,00 | +34,4% | +R$ 16.928,73 | aportes 8.000,00 · a R$ 5,05 · fim 12.480,00",
      29,
-     2359.5,
+     2470.5,
      361,
-     2487
+     2604
     ],
     [
      "2025 | +3,9% | +480,00 | −7,7% | −R$ 5.969,09 | fim 12.960,00",
      29,
-     2487,
+     2604,
      361,
-     2614.5
+     2737.5
     ],
     [
      "2026 | +3,2% | +420,00 | falta o câmbio de 31/12 | fim 13.380,00",
      29,
-     2614.5,
+     2737.5,
      361,
-     2724
+     2871
     ],
     [
      "2027 | até hoje | +7,6% | +70,00 | falta o câmbio do ano anterior | hoje 13.450,00",
      29,
-     2724,
+     2871,
      361,
-     2834
+     3004.5
     ],
     [
      "Desde 2023 | +3,8% | +1.450,00 | +4,1% | +R$ 7.942,68 | as taxas ao ano que o painel de rendimento já mostra",
      29,
-     2844,
+     3014.5,
      361,
-     2971.5
+     3128
     ],
     [
      "a barra de cima é a taxa em US$ | a de baixo, a mesma em R$ | régua até +34%",
      29,
-     2983.5,
+     3140,
      361,
-     3028.5
+     3185
     ]
    ],
    "fechamentos": {
@@ -277,7 +279,8 @@
      "cambio": 0
     }
    },
-   "scrollY": 0
+   "scrollY": 0,
+   "_build": "2026-12-14.4"
   }
  },
  "29": {
@@ -332,306 +335,307 @@
    "media": 7982.5999999999985,
    "maior": "Aluguel"
   },
-  "diag": "Despesas do período\nsua média mensal (12m) × 12 meses: R$ 101.854,70\nR$ 101.854,70\n+0,0%\nReserva\nquanto tempo o patrimôn",
+  "diag": "Diagnóstico de 2026\nComparado com seus últimos 12 meses\nAjustar cálculo\nTodas as categorias\n19%\nNo seu padrão\nVocê costuma guardar 19,4% da receita.\nReceita guardada \nsua média (12m): 19,4% · meta: 20%\n19,4%\n0,0 p.p.\nsua média 19,4%\nDespesas do período\nsua média mensal (12m) × 12 meses: R$ 101.854,70\nR$ 101.854,70\n0,0%\nReserva\nquanto tempo o patrimônio cobre seus gastos\n13,3 meses\nmeta 6m",
   "dez_rec": {
    "painel": [
     14,
-    4377,
+    4200.5,
     376,
-    5402.5
+    5218.0
    ],
    "texto": "Recorrentes vs pontuais\nComposição da despesa mensal · jan/26 a dez/26 · toque numa barra\nRecorrente\n94%\nRecorrente/mês\nR$ 7.982,60\nMaior compromisso\nAluguel\nRecorrente · Dez/26\nR$ 7.704,4072% do mês\nAluguelFIXA\n10/12 · Casa\nR$ 2.300,00\nEscolaFIXA\n10/12 · Educação\nR$ 1.450,00\nMercado da VilaREPETIDA\n10/12 · Mercado\nR$ 452,30\nMercado da VilaREPETIDA\n03/12 · Mercado\nR$ 436,90\nMercado da VilaREPETIDA\n17/12 · Mercado\nR$ 418,60\nCombustívelREPETIDA\n18/12 · Transporte\nR$ 418,00\nCombustívelREPETIDA\n04/12 · Transporte\nR$ 396,00\nNotebookPARCELA 2/10\n27/12 · Compras\nR$ 360,00\nMostrar os outros 12 lançamentos · R$ 1.472,60\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.",
    "titulo": [
     29,
-    4392,
+    4215.5,
     361,
-    4414.5
+    4238.0
    ],
    "sub": [
     29,
-    4417.5,
+    4241,
     361,
-    4453.5
+    4277
    ],
    "kpis": [
     29,
-    4481.5,
+    4293,
     361,
-    4604.5
+    4416
    ],
    "grafico": [
     29,
-    4610.5,
+    4422,
     361,
-    4836.5
+    4640
    ],
    "det": [
     29,
-    4850.5,
+    4654,
     361,
-    5328
+    5143.5
    ],
    "det_head": [
     39,
-    4860.5,
+    4664,
     351,
-    4889
+    4692.5
    ],
    "nota": [
     29,
-    5338,
+    5153.5,
     361,
-    5387.5
+    5203.0
    ],
    "mais": [
     39,
-    5292,
+    5107.5,
     351,
-    5324
+    5139.5
    ],
    "det_linhas": [
     [
      "AluguelFIXA | 10/12 · Casa | R$ 2.300,00",
      39,
-     4889,
+     4692.5,
      351,
-     4939.5
+     4744.5
     ],
     [
      "EscolaFIXA | 10/12 · Educação | R$ 1.450,00",
      39,
-     4939.5,
+     4744.5,
      351,
-     4990
+     4796.5
     ],
     [
      "Mercado da VilaREPETIDA | 10/12 · Mercado | R$ 452,30",
      39,
-     4990,
+     4796.5,
      351,
-     5040.5
+     4848.5
     ],
     [
      "Mercado da VilaREPETIDA | 03/12 · Mercado | R$ 436,90",
      39,
-     5040.5,
+     4848.5,
      351,
-     5091
+     4900.5
     ],
     [
      "Mercado da VilaREPETIDA | 17/12 · Mercado | R$ 418,60",
      39,
-     5091,
+     4900.5,
      351,
-     5141.5
+     4952.5
     ],
     [
      "CombustívelREPETIDA | 18/12 · Transporte | R$ 418,00",
      39,
-     5141.5,
+     4952.5,
      351,
-     5192
+     5004.5
     ],
     [
      "CombustívelREPETIDA | 04/12 · Transporte | R$ 396,00",
      39,
-     5192,
+     5004.5,
      351,
-     5242.5
+     5056.5
     ],
     [
      "NotebookPARCELA 2/10 | 27/12 · Compras | R$ 360,00",
      39,
-     5242.5,
+     5056.5,
      351,
-     5292
+     5107.5
     ]
    ],
    "det_texto": "Recorrente · Dez/26\nR$ 7.704,4072% do mês\nAluguelFIXA\n10/12 · Casa\nR$ 2.300,00\nEscolaFIXA\n10/12 · Educação\nR$ 1.450,00\nMercado da VilaREPETIDA\n10/12 · Mercado\nR$ 452,30\nMercado da VilaREPETIDA\n03/12 · Mercado\nR$ 436,90\nMercado da VilaREPETIDA\n17/12 · Mercado\nR$ 418,60\nCombustívelREPETIDA\n18/12 · Transporte\nR$ 418,00\nCombustívelREPETIDA\n04/12 · Transporte\nR$ 396,00\nNotebookPARCELA 2/10\n27/12 · Compras\nR$ 360,00\nMostrar os outros 12 lançamentos · R$ 1.472,60",
-   "scrollY": 2804
+   "scrollY": 2615
   },
   "dez_pon": {
    "painel": [
     14,
-    4377,
+    4200.5,
     376,
-    5362.5
+    5178.0
    ],
    "texto": "Recorrentes vs pontuais\nComposição da despesa mensal · jan/26 a dez/26 · toque numa barra\nRecorrente\n94%\nRecorrente/mês\nR$ 7.982,60\nMaior compromisso\nAluguel\nPontual · Dez/26\nR$ 2.974,5028% do mês\nHospedagem no Ano-Novo\n29/12 · Viagem\nR$ 890,00\nCeia de Natal\n23/12 · Mercado\nR$ 684,20\nPresentes de Natal\n12/12 · Presentes e doações\nR$ 389,90\nRoupa para as festas\n19/12 · Roupas\nR$ 279,90\nPresentes de Natal\n17/12 · Presentes e doações\nR$ 264,50\nPresentes de Natal\n21/12 · Presentes e doações\nR$ 198,00\nConfraternização do trabalho\n11/12 · Bares e restaurantes\nR$ 148,00\nPresente de amigo secreto\n08/12 · Presentes e doações\nR$ 120,00\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.",
    "titulo": [
     29,
-    4392,
+    4215.5,
     361,
-    4414.5
+    4238.0
    ],
    "sub": [
     29,
-    4417.5,
+    4241,
     361,
-    4453.5
+    4277
    ],
    "kpis": [
     29,
-    4481.5,
+    4293,
     361,
-    4604.5
+    4416
    ],
    "grafico": [
     29,
-    4610.5,
+    4422,
     361,
-    4836.5
+    4640
    ],
    "det": [
     29,
-    4850.5,
+    4654,
     361,
-    5288
+    5103.5
    ],
    "det_head": [
     39,
-    4860.5,
+    4664,
     351,
-    4889
+    4692.5
    ],
    "nota": [
     29,
-    5298,
+    5113.5,
     361,
-    5347.5
+    5163.0
    ],
    "mais": null,
    "det_linhas": [
     [
      "Hospedagem no Ano-Novo | 29/12 · Viagem | R$ 890,00",
      39,
-     4889,
+     4692.5,
      351,
-     4938.5
+     4743.5
     ],
     [
      "Ceia de Natal | 23/12 · Mercado | R$ 684,20",
      39,
-     4938.5,
+     4743.5,
      351,
-     4988
+     4794.5
     ],
     [
      "Presentes de Natal | 12/12 · Presentes e doações | R$ 389,90",
      39,
-     4988,
+     4794.5,
      351,
-     5037.5
+     4845.5
     ],
     [
      "Roupa para as festas | 19/12 · Roupas | R$ 279,90",
      39,
-     5037.5,
+     4845.5,
      351,
-     5087
+     4896.5
     ],
     [
      "Presentes de Natal | 17/12 · Presentes e doações | R$ 264,50",
      39,
-     5087,
+     4896.5,
      351,
-     5136.5
+     4947.5
     ],
     [
      "Presentes de Natal | 21/12 · Presentes e doações | R$ 198,00",
      39,
-     5136.5,
+     4947.5,
      351,
-     5186
+     4998.5
     ],
     [
      "Confraternização do trabalho | 11/12 · Bares e restaurantes | R$ 148,00",
      39,
-     5186,
+     4998.5,
      351,
-     5235.5
+     5049.5
     ],
     [
      "Presente de amigo secreto | 08/12 · Presentes e doações | R$ 120,00",
      39,
-     5235.5,
+     5049.5,
      351,
-     5284
+     5099.5
     ]
    ],
    "det_texto": "Pontual · Dez/26\nR$ 2.974,5028% do mês\nHospedagem no Ano-Novo\n29/12 · Viagem\nR$ 890,00\nCeia de Natal\n23/12 · Mercado\nR$ 684,20\nPresentes de Natal\n12/12 · Presentes e doações\nR$ 389,90\nRoupa para as festas\n19/12 · Roupas\nR$ 279,90\nPresentes de Natal\n17/12 · Presentes e doações\nR$ 264,50\nPresentes de Natal\n21/12 · Presentes e doações\nR$ 198,00\nConfraternização do trabalho\n11/12 · Bares e restaurantes\nR$ 148,00\nPresente de amigo secreto\n08/12 · Presentes e doações\nR$ 120,00",
-   "scrollY": 2804
+   "scrollY": 2615
   },
   "jan_pon": {
    "painel": [
     14,
-    4377,
+    4200.5,
     376,
-    5065.5
+    4872.0
    ],
    "texto": "Recorrentes vs pontuais\nComposição da despesa mensal · jan/26 a dez/26 · toque numa barra\nRecorrente\n94%\nRecorrente/mês\nR$ 7.982,60\nMaior compromisso\nAluguel\nPontual · Jan/26\nR$ 1.390,0015% do mês\nIPVA · parcela única\n20/01 · Impostos e Taxas\nR$ 1.180,00\nIPTU · 1ª parcela\n12/01 · Impostos e Taxas\nR$ 210,00\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.",
    "titulo": [
     29,
-    4392,
+    4215.5,
     361,
-    4414.5
+    4238.0
    ],
    "sub": [
     29,
-    4417.5,
+    4241,
     361,
-    4453.5
+    4277
    ],
    "kpis": [
     29,
-    4481.5,
+    4293,
     361,
-    4604.5
+    4416
    ],
    "grafico": [
     29,
-    4610.5,
+    4422,
     361,
-    4836.5
+    4640
    ],
    "det": [
     29,
-    4850.5,
+    4654,
     361,
-    4991
+    4797.5
    ],
    "det_head": [
     39,
-    4860.5,
+    4664,
     351,
-    4889
+    4692.5
    ],
    "nota": [
     29,
-    5001,
+    4807.5,
     361,
-    5050.5
+    4857.0
    ],
    "mais": null,
    "det_linhas": [
     [
      "IPVA · parcela única | 20/01 · Impostos e Taxas | R$ 1.180,00",
      39,
-     4889,
+     4692.5,
      351,
-     4938.5
+     4743.5
     ],
     [
      "IPTU · 1ª parcela | 12/01 · Impostos e Taxas | R$ 210,00",
      39,
-     4938.5,
+     4743.5,
      351,
-     4987
+     4793.5
     ]
    ],
    "det_texto": "Pontual · Jan/26\nR$ 1.390,0015% do mês\nIPVA · parcela única\n20/01 · Impostos e Taxas\nR$ 1.180,00\nIPTU · 1ª parcela\n12/01 · Impostos e Taxas\nR$ 210,00",
-   "scrollY": 2804
-  }
+   "scrollY": 2615
+  },
+  "_build": "2026-12-14.4"
  },
  "16": {
   "tab_usd": {
@@ -1253,74 +1257,74 @@
    ],
    "linhas": [
     [
-     "HojeMAIS NOVA | 795 lançamentos · 4 contas · 0,1 MB · 10:00 | Restaurar",
+     "HojeMAIS NOVA | 795 lançamentos · 4 contas · 153 KB · 10:00 | Restaurar",
      34,
-     1187.5,
+     1887.5,
      356,
-     1295.5
+     1995.5
     ],
     [
-     "Ontem | 794 lançamentos · 4 contas · 0,1 MB · 19:42 | Restaurar",
+     "Ontem | 794 lançamentos · 4 contas · 153 KB · 19:42 | Restaurar",
      34,
-     1295.5,
+     1995.5,
      356,
-     1404.5
+     2104.5
     ],
     [
-     "20/01, quarta | 793 lançamentos · 4 contas · 0,1 MB · 08:15 | Restaurar",
+     "20/01, quarta | 793 lançamentos · 4 contas · 153 KB · 08:15 | Restaurar",
      34,
-     1404.5,
+     2104.5,
      356,
-     1513.5
+     2213.5
     ],
     [
-     "19/01, terça | 793 lançamentos · 4 contas · 0,1 MB · 21:06 | Restaurar",
+     "19/01, terça | 793 lançamentos · 4 contas · 153 KB · 21:06 | Restaurar",
      34,
-     1513.5,
+     2213.5,
      356,
-     1622.5
+     2322.5
     ],
     [
-     "18/01, segunda | 792 lançamentos · 4 contas · 0,1 MB · 12:31 | Restaurar",
+     "18/01, segunda | 792 lançamentos · 4 contas · 153 KB · 12:31 | Restaurar",
      34,
-     1622.5,
+     2322.5,
      356,
-     1731.5
+     2431.5
     ],
     [
-     "17/01, domingo | 790 lançamentos · 4 contas · 0,1 MB · 09:48 | Restaurar",
+     "17/01, domingo | 790 lançamentos · 4 contas · 152 KB · 09:48 | Restaurar",
      34,
-     1731.5,
+     2431.5,
      356,
-     1840.5
+     2540.5
     ],
     [
-     "16/01, sábado | 790 lançamentos · 4 contas · 0,1 MB · 18:20 | Restaurar",
+     "16/01, sábado | 790 lançamentos · 4 contas · 152 KB · 18:20 | Restaurar",
      34,
-     1840.5,
+     2540.5,
      356,
-     1949.5
+     2649.5
     ],
     [
-     "31/12/2026FIM DE DEZEMBRO | 770 lançamentos · 4 contas · 0,1 MB · 10:05 | Restaurar",
+     "31/12/2026FIM DE DEZEMBRO | 770 lançamentos · 4 contas · 149 KB · 10:05 | Restaurar",
      34,
-     1949.5,
+     2649.5,
      356,
-     2058.5
+     2758.5
     ],
     [
-     "30/11/2026FIM DE NOVEMBRO | 742 lançamentos · 3 contas · 0,1 MB · 20:12 | Restaurar",
+     "30/11/2026FIM DE NOVEMBRO | 742 lançamentos · 3 contas · 144 KB · 20:12 | Restaurar",
      34,
-     2058.5,
+     2758.5,
      356,
-     2167.5
+     2867.5
     ],
     [
-     "30/10/2026FIM DE OUTUBRO | 707 lançamentos · 3 contas · 0,1 MB · 21:30 | Restaurar",
+     "30/10/2026FIM DE OUTUBRO | 707 lançamentos · 3 contas · 137 KB · 21:30 | Restaurar",
      34,
-     2167.5,
+     2867.5,
      356,
-     2276.5
+     2976.5
     ]
    ],
    "blocos": [
@@ -1381,29 +1385,30 @@
    ],
    "cartoes": {
     "Exportar backup completo": [
-     "",
+     "Exportar backup completo",
      17,
-     930.5,
+     1630.5,
      373,
-     1087.5
+     1787.5
     ],
     "Cópias no servidor": [
-     "",
+     "Cópias no servidor",
      17,
-     1097.5,
+     1797.5,
      373,
-     2357.5
+     3057.5
     ],
     "Restaurar de backup": [
-     "",
+     "Restaurar de backup",
      17,
-     2375.5,
+     3075.5,
      373,
-     2514.5
+     3214.5
     ]
    },
-   "texto": "Preferências\nAparência\nClaro\nEscuro\nAuto\nConta\nM\nMarina Alves\nmarina@exemplo.com\nSair\nNome\nMarina Alves\nAlterar\nE-mail\nmarina@exemplo.com\nAlterar\nCPF\n529.982.247-25\nAlterar\nTutorial de atalhos\nBackup\nExportar backup completo\nArquivo JSON com contas, transações, categorias e orçamentos.\nGuarde em local seguro para restaurar depois.\nBaixar\nCópias no servidor\nUma por dia, guardada sozinha quando você abre o timtimcash, à parte da versão em uso.\nHojeMAIS NOVA\n795 lançamentos · 4 contas · 0,1 MB · 10:00\nRestaurar\nOntem\n794 lançamentos · 4 contas · 0,1 MB · 19:42\nRestaurar\n20/01, quarta\n793 lançamentos · 4 contas · 0,1 MB · 08:15\nRestaurar\n19/01, terça\n793 lançamentos · 4 contas · 0,1 MB · 21:06\nRestaurar\n18/01, segunda\n792 lançamentos · 4 contas · 0,1 MB · 12:31\nRestaurar\n17/01, domingo\n790 lançamentos · 4 contas · 0,1 MB · 09:48\nRestaurar\n16/01, sábado\n790 lançamentos · 4 contas · 0,1 MB · 18:20\nRestaurar\n31/12/2026FIM DE DEZEMBRO\n770 lançamentos · 4 contas · 0,1 MB · 10:05\nRestaurar\n30/11/2026FIM DE NOVEMBRO\n742 lançamentos · 3 contas · 0,1 MB · 20:12\nRestaurar\n30/10/2026FIM DE OUTUBRO\n707 lançamentos · 3 contas · 0,1 MB · 21:30\nRestaurar\nRestaurar substitui os dados atuais. Antes de trocar, o timtimcash guarda uma cópia de agora, então dá para voltar atrás.\nRestaurar de backup\nRestaura um JSON exportado anteriormente.\nAtenção: os dados atuais serão substituídos.\nRestaurar\nZONA DE RISCO\nApagar todas as transações\nRemove os 795 lançamentos permanentemente.\nContas, categorias e orçamentos são mantidos.\nApagar tudo\nResetar conta completamente\nRemove transações, contas, categorias e orçamentos.\nRestaura as configurações de fábrica.\nResetar\nExcluir minha conta\nPedido por e-mail a contato@timtimcash.com: apaga o acesso, o CPF e os dados.\nBaixe o backup antes, se quiser guardar algo.\nPedir exclusão",
-   "scrollY": 0
+   "texto": "Conta\nMA\nMarina Alves\nmarina@exemplo.com\nSair\nNome\nMarina Alves\nAlterar\nE-mail\nmarina@exemplo.com\nAlterar\nCPF\n529.982.247-25\nAlterar\nAjuda\nTutorial de atalhos\nAparência\nClaro\nEscuro\nAuto\nPlano\nSeu plano: Premium\nCartão, renovação, cancelamento e desistência ficam na tela Planos.\nAbrir Planos\nSegurança\nVerificação em duas etapas\nDesligada\nAo entrar, além da senha, o timtimcash pede um código de 6 dígitos do app autenticador do seu celular. Assim, só a senha não basta para abrir a sua conta.\nAtivar\nAvisos\nAviso por e-mail do que vence no dia\nDespesas, receitas e faturas de cartão, em marina@exemplo.com. Chega nos dias com algo vencendo e, havendo vencidas, também nos outros dias.\nBackup\nExportar backup completo\nArquivo JSON com contas, transações, categorias e orçamentos.\nGuarde em local seguro para restaurar depois.\nBaixar\nCópias no servidor\nUma por dia, guardada sozinha quando você abre o timtimcash, à parte da versão em uso.\nHojeMAIS NOVA\n795 lançamentos · 4 contas · 153 KB · 10:00\nRestaurar\nOntem\n794 lançamentos · 4 contas · 153 KB · 19:42\nRestaurar\n20/01, quarta\n793 lançamentos · 4 contas · 153 KB · 08:15\nRestaurar\n19/01, terça\n793 lançamentos · 4 contas · 153 KB · 21:06\nRestaurar\n18/01, segunda\n792 lançamentos · 4 contas · 153 KB · 12:31\nRestaurar\n17/01, domingo\n790 lançamentos · 4 contas · 152 KB · 09:48\nRestaurar\n16/01, sábado\n790 lançamentos · 4 contas · 152 KB · 18:20\nRestaurar\n31/12/2026FIM DE DEZEMBRO\n770 lançamentos · 4 contas · 149 KB · 10:05\nRestaurar\n30/11/2026FIM DE NOVEMBRO\n742 lançamentos · 3 contas · 144 KB · 20:12\nRestaurar\n30/10/2026FIM DE OUTUBRO\n707 lançamentos · 3 contas · 137 KB · 21:30\nRestaurar\nRestaurar substitui os dados atuais. Antes de trocar, o timtimcash guarda uma cópia de agora, então dá para voltar atrás.\nRestaurar de backup\nRestaura um JSON exportado anteriormente.\nAtenção: os dados atuais serão substituídos.\nRestaurar\nZONA DE RISCO\nApagar todas as transações\nRemove os 795 lançamentos permanentemente.\nContas, categorias e orçamentos são mantidos.\nApagar tudo\nResetar conta completamente\nRemove transações, contas, categorias e orçamentos.\nRestaura as configurações de fábrica.\nResetar\nExcluir minha conta\nPedido por e-mail a contato@timtimcash.com: apaga o acesso, o CPF e os dados.\nBaixe o backup antes, se quiser guardar algo.\nPedir exclusão",
+   "scrollY": 0,
+   "_build": "2026-12-14.4"
   },
   "restaurar": {
    "modal": [
@@ -1498,8 +1503,9 @@
     "Mostrar valores",
     "Mostrar valores"
    ],
-   "texto": "Visão geral\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nalta de\n0,6% em relação a dez/26\n4 contas somadas\nFev/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nGuardou 6,7% da receita\n93,3%\nReceitas R$ 9.960,00\nDespesas R$ 9.295,00\nResultado do período\nR$ 665,00\nReceitas\nR$ 9.960\nqueda de\n5,4%\nDespesas\nR$ 9.295\nalta de\n9,5%\nResultado\nR$ 665\nqueda de\n67,3%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\n••••••\nDespesas\n••••••\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.524,45\nJan/26 a Dez/26 · meses fechados\n↓ 5,4% (este mês vs média)\nDespesa",
-   "scrollY": 0
+   "texto": "Realizado\nPrevisto\nAmbos\nPatrimônio\nalta de\n0,6% em relação a dez/26\n4 contas somadas\nalta de\n26,1% desde fev/26\nFev/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nGuardou 6,7% da receita\n93,3%\nReceitas\nR$ 9.960,00\nqueda de\n5,4%\nDespesas\nR$ 9.295,00\nalta de\n9,5%\nResultado do período\nR$ 665,00\nqueda de\n67,3%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\n••••••\nDespesas\n••••••\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 10.524,45\nJan/26 a Dez/26 · meses fechados\n↓ 5,4% (este mês vs média)\nDespesa média\nR$ 8.487,89\nJan/26 a Dez/26 · meses fechados\n↑ 9,5% (este mês vs média)\nSaldo acumulado\nR$ 114.228,66\n+R$ 23.613,66\nFev/26\nJan/27\nReserva financeira\n13,5\nmeses\nR$ 114.228,66 ÷ R$ 8.487,89/mês (despesa média)\nmédia de 12 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nJaneiro 2027\nDespesas\nR$ 9.295,00\n8 categorias\nMaiores despesas\nDo período\nEducação\nR$ 2.676,00 29%\nCasa\nR$ 2.300,00 25%\nAlimentação\n2 subcategorias\nR$ 1.837,20 20%\nImpostos e Taxas\nR$ 1.236,00 13%\nTransporte\nR$ 891,00 10%\nSaúde\nR$ 143,00 2%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.228,66\nPOSITIVAS\nR$ 114.228,66\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.228,66\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nsex · 22 de janeiro\nqui · 21 de janeiro\nqua · 20 de janeiro\nter · 19 de janeiro\nseg · 18 de janeiro\nInsights\nAnálise automática do período\nEducação 85% acima da média\nR$ 2.676,00 este mês vs média de R$ 1.450,00 (últimos 6 meses).\nReceita guardada: 7%\nVocê guardou R$ 665,00 no período. A meta recomendada é de 20% da receita.\nEducação: 29% das despesas\nConcentra R$ 2.676,00 dos seus gastos.",
+   "scrollY": 0,
+   "_build": "2026-12-14.4"
   }
  },
  "20": {
@@ -1511,103 +1517,40 @@
   },
   "linhas_ofx": 93,
   "visao_antes": {
-   "mini": null,
-   "receitas": [
-    26,
-    542,
-    117.3,
-    558.5
-   ],
-   "resultado": [
-    272.7,
-    542,
-    364,
-    558.5
-   ],
-   "chip": [
-    26,
-    590,
-    71.4,
-    609
-   ],
-   "patr": [
-    31,
-    209,
-    359,
-    228.5
-   ],
-   "primeiro": [
-    229.3,
-    241,
-    359,
-    265.5
-   ],
-   "cards": [
+   "linhas": [
     [
-     "Receitas",
-     14,
-     531,
-     129.3,
-     620,
-     "Receitas | R$ 9.960 | 1º mês"
+     "Receitas | R$ 9.960,00 | 1º mês",
+     31,
+     434.5,
+     359,
+     466.5
     ],
     [
-     "Despesas",
-     137.3,
-     531,
-     252.7,
-     620,
-     "Despesas | R$ 9.018 | 1º mês"
+     "Despesas | R$ 9.018,50 | 1º mês",
+     31,
+     466.5,
+     359,
+     498.5
     ],
     [
-     "Resultado",
-     260.7,
-     531,
-     376,
-     620,
-     "Resultado | R$ 941 | 1º mês"
+     "Resultado do período | R$ 941,50 | 1º mês",
+     31,
+     503.5,
+     359,
+     543.5
     ]
    ],
-   "texto": "Visão geral\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n114.505\n,16\n1º mês no timtimcash\n4 contas somadas\nMovimento de janeiro 2027\nPARCIAL\nGuardou 9,5% da receita\n90,5%\nReceitas R$ 9.960,00\nDespesas R$ 9.018,50\nResultado do período\nR$ 941,50\nReceitas\nR$ 9.960\n1º mês\nDespesas\nR$ 9.018\n1º mês\nResultado\nR$ 941\n1º mês\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nA média começa quando janeiro fechar\nReceitas\nDespesas\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\n–\nA média começa quando janeiro fechar\nDespesa média\n–\nA média começa quando janeiro fechar\nSaldo acumulado\nR$ 114.505,16\n+R$ 941,50\nFev/26\nJan/27\nReserva financeira\n–\nAparece a partir do segundo mês com movimento · a média de um mês só não diz quanto você costuma gastar\nPor categoria\nDespesas do período\nDespesas\nReceitas\nPeríodo global\nDespesas\nR$ 9.018,50\n9 categorias\nTop saídas\nMaiores despesas do período\nEducação\nR$ 2.676,00 30%\nCasa\nR$ 2.300,00 26%\nImpostos e Taxas\nR$ 1.236,00 14%\nMercado\nR$ 1.229,70 14%\nTransporte\nR$ 891,00 10%\nBares e restaurantes\nR$ 410,80 5%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.505,16\nPOSITIVAS\nR$ 114.505,16\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.505,16\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 3",
-   "scrollY": 0
+   "nota": null,
+   "mov": [
+    31,
+    434.5,
+    359,
+    543.5
+   ],
+   "texto": "Realizado\nPrevisto\nAmbos\nPatrimônio\nR$\n114.505\n,16\n1º mês no timtimcash\n4 contas somadas\nMovimento de janeiro 2027\nPARCIAL\nGuardou 9,5% da receita\n90,5%\nReceitas\nR$ 9.960,00\n1º mês\nDespesas\nR$ 9.018,50\n1º mês\nResultado do período\nR$ 941,50\n1º mês\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nA média começa quando janeiro fechar\nReceitas\nDespesas\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\n–\nA média começa quando janeiro fechar\nDespesa média\n–\nA média começa quando janeiro fechar\nSaldo acumulado\nR$ 114.505,16\n+R$ 941,50\nFev/26\nJan/27\nReserva financeira\n–\nAparece a partir do segundo mês com movimento · a média de um mês só não diz quanto você costuma gastar\nPor categoria\nDespesas do período\nDespesas\nReceitas\nJaneiro 2027\nDespesas\nR$ 9.018,50\n8 categorias\nMaiores despesas\nDo período\nEducação\nR$ 2.676,00 30%\nCasa\nR$ 2.300,00 26%\nAlimentação\n2 subcategorias\nR$ 1.640,50 18%\nImpostos e Taxas\nR$ 1.236,00 14%\nTransporte\nR$ 891,00 10%\nAssinaturas e serviços\nR$ 119,80 1%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.505,16\nPOSITIVAS\nR$ 114.505,16\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.505,16\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npaga\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npaga\nter · 19 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 405,00\npaga\nseg · 18 de janeiro\nEditar\nExcluir\nUniforme escolar\nConta correnteEducação\n−R$ 286,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 389,60\npaga\nsáb · 16 de janeiro\nEditar\nExcluir\nPadaria\nConta correnteBares e restaurantes\n−R$ 126,40\npaga\nEditar\nExcluir\nCinema\nConta correnteLazer e hobbies\n−R$ 92,00\npaga\nInsights\nAnálise automática do período\nEducação: 30% das despesas\nConcentra R$ 2.676,00 dos seus gastos.",
+   "_build": "2026-12-14.4"
   },
   "rel_antes": {
-   "diag_tit": [
-    29,
-    215,
-    361,
-    237.5
-   ],
-   "primeiro": [
-    105,
-    362.5,
-    349,
-    383.5
-   ],
-   "frase": [
-    105,
-    385.5,
-    349,
-    457.5
-   ],
-   "rg": [
-    75,
-    488.5,
-    309.5,
-    508
-   ],
-   "desp": [
-    75,
-    552.5,
-    257.5,
-    572
-   ],
-   "rec": [
-    75,
-    616.5,
-    257.5,
-    636
-   ],
    "bloco": [
     "dg-score",
     29,
@@ -1615,14 +1558,8 @@
     361,
     469.5
    ],
-   "painel": [
-    null,
-    null,
-    null,
-    null
-   ],
-   "texto": "Relatórios\nJaneiro 2027\nTodas\nas contas\nDiagnóstico\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de janeiro 2027 PARCIAL\nEm andamento · 65% decorrido · Comparado com seus últimos 12 meses\n · 0 meses na média\nAjustar cálculo\nTodas as categorias\nSeu primeiro mês no timtimcash\nO diagnóstico compara o mês com a sua média. Ele começa quando houver 3 meses de histórico antes deste (faltam 3). Por enquanto, os números do mês:\nReceita guardada\no que sobrou do que entrou\n9,5%\nDespesas do período\nsem média para comparar ainda\nR$ 9.018,50\nReceitas do período\nsem média para comparar ainda\nR$ 9.960,00\nConcentração\n3 categorias respondem por 69% do que você gastou\nEducação\n29,7%\nR$ 2.676,00\nCasa\n25,5%\nR$ 2.300,00\nImpostos e Taxas\n13,7%\nR$ 1.236,00\nOutras 6 categorias\n31,1%\nR$ 2.806,50\nReceitas vs Despesas\nComparativo mensal · últimos 12 meses\nBarras\nLinha\nÚltimos 12 meses\nCascata do período\nDa receita ao resultado · Janeiro 2027\nReceitas por categoria\n1 categoria · Total R$ 9.960,00\nSalário\nR$ 9.960,00\n100,0%\nTOTAL\nR$ 9.960,00\nDespesas por categoria\n9 categorias · Total R$ 9.018,50\nDespesas\nR$ 9.018,50\n9 categorias\n",
-   "scrollY": 0
+   "texto": "Diagnóstico\nConcentração\nReceitas × Despesas\nCascata\nReceitas\nDespesas\nMapa de calor\nVariações\nRecorrentes\nSazonalidade\nSaldo\nDiagnóstico de janeiro 2027 PARCIAL\nEm andamento · 65% decorrido · Comparado com seus últimos 12 meses\n · 0 meses na média\nAjustar cálculo\nTodas as categorias\nSeu primeiro mês no timtimcash\nO diagnóstico compara o mês com a sua média. Ele começa quando houver 3 meses de histórico antes deste (faltam 3). Por enquanto, os números do mês:\nReceita guardada\no que sobrou do que entrou\n9,5%\nDespesas do período\nsem média para comparar ainda\nR$ 9.018,50\nReceitas do período\nsem média para comparar ainda\nR$ 9.960,00\nConcentração\n3 categorias respondem por 73% do que você gastou\nEducação\n29,7%\nR$ 2.676,00\nCasa\n25,5%\nR$ 2.300,00\nAlimentação\n18,2%\nR$ 1.640,50\nOutras 5 categorias\n26,6%\nR$ 2.402,00\nReceitas vs Despesas\nComparativo mensal · últimos 12 meses\nBarras\nLinha\nÚltimos 12 meses\nCascata do período\nDa receita ao resultado · Janeiro 2027\nReceitas por categoria\nDe onde veio o dinheiro · Janeiro 2027\nSalário\nR$ 9.960,00\n100,0%\nTOTAL\nR$ 9.960,00\nDespesas por categoria\nPara onde foi o dinheiro · Janeiro 2027\nDespesas\nR$ 9.018,50\n8 categorias\nEducação\nR$ 2.676,00\n29,7%\nCasa\nR$ 2.300,00\n25,5%\nAlimentação\nR$ 1.640,50\n18,2%\nImpostos e Taxas\nR$ 1.236,00\n13,7%\nTransporte\nR$ 891,00\n9,9%\nAssinaturas e serviços\nR$ 119,80\n1,3%\nLazer e hobbies\nR$ 92,00\n1,0%\nSaúde\nR$ 63,20\n0,7%\nTOTAL\nR$ 9.018,50\nMapa de calor\nGasto por categoria · Últimos 6 meses · toque numa célula\nEducação\nCasa\nAlimentação\nImpostos e Taxas\nTransporte\nAssinaturas e serviços\nLazer e hobbies\nOutras\nago/26\nset/26\nout/26\nnov/26\ndez/26\njan\naté 20\n–\n–\n–\n–\n–\n2,7 mil\n–\n–\n–\n–\n–\n2,3 mil\n–\n–\n–\n–\n–\n1,6 mil\n–\n–\n–\n–\n–\n1,2 mil\n–\n–\n–\n–\n–\n891\n–\n–\n–\n–\n–\n120\n–\n–\n–\n–\n–\n92\n–\n–\n–\n–\n–\n63\nTOTAL\nR$ 2,7 mil\nR$ 2,3 mil\nR$ 1,6 mil\nR$ 1,2 mil\nR$ 891\nR$ 120\nR$ 92\nR$ 63\nEducação · janeiro\n30% das despesas do mês · média R$ 2.676,00/mês\nR$ 2.676,00\naté R$ 92\nR$ 92 a R$ 891\nR$ 891 a R$ 1,2 mil\nR$ 1,2 mil a R$ 2,3 mil\nacima de R$ 2,3 mil\nJaneiro ainda está em curso: a coluna mostra até o dia 20 e fica fora do cálculo das faixas.\nMaiores variações\nDespesas por categoria · Janeiro 2027 vs 1 dez a 20 dez\nSem despesas em 1 dez a 20 dez para servir de base de comparação com o período do topo.\nRecorrentes vs pontuais\nComposição da despesa mensal · últimos 12 meses até jan/27 · toque numa barra\nRecorrente\n43%\nRecorrente/mês\nR$ 3.869,80\nMaior compromisso\nAluguel\nEntram como recorrentes as despesas lançadas como Fixa ou Parcelada e as que se repetem com a mesma descrição em 3 ou mais meses, com valor na mesma ordem de grandeza.\nSazonalidade\nMédia de despesas por mês do ano · histórico\nA sazonalidade aparece depois de dois meses fechados com despesas.\nSaldo acumulado\nEvolução mês a mês\nÚltimos 12 meses",
+   "_build": "2026-12-14.4"
   },
   "imp_planilha": {
    "modal": null,
@@ -1897,64 +1834,44 @@
    "scrollY": 0
   },
   "visao_depois": {
-   "receitas": [
-    26,
-    652.5,
-    117.3,
-    669
-   ],
-   "comparado": [
-    14,
-    737,
-    376,
-    752.4
-   ],
-   "patr": [
-    31,
-    209,
-    359,
-    228.5
-   ],
-   "fluxo": [
-    29,
-    785.4,
-    361,
-    807.9
-   ],
-   "media": [
-    29,
-    846.9,
-    361,
-    863.4
-   ],
-   "cards": [
+   "linhas": [
     [
-     "Receitas",
-     14,
-     641.5,
-     129.3,
-     730,
-     "Receitas | R$ 9.960 | queda de | 20,6%"
+     "Receitas | R$ 9.960,00 | queda de | 20,6%",
+     31,
+     545.3,
+     359,
+     577.3
     ],
     [
-     "Despesas",
-     137.3,
-     641.5,
-     252.7,
-     730,
-     "Despesas | R$ 9.018 | queda de | 3,5%"
+     "Despesas | R$ 9.018,50 | queda de | 3,5%",
+     31,
+     577.3,
+     359,
+     609.3
     ],
     [
-     "Resultado",
-     260.7,
-     641.5,
-     376,
-     730,
-     "Resultado | R$ 941 | queda de | 70,5%"
+     "Resultado do período | R$ 941,50 | queda de | 70,5%",
+     31,
+     614.3,
+     359,
+     654.3
     ]
    ],
-   "texto": "Saldo ajustado. Igual ao extrato\nVisão geral\nJaneiro 2027\nTodas\nas contas\nRealizado\nPrevisto\nAmbos\nPatrimônio\nR$\n114.505\n,16\nalta de\n0,8% em relação a dez/26\n4 contas somadas\nOut/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nGuardou 9,5% da receita\n90,5%\nReceitas R$ 9.960,00\nDespesas R$ 9.018,50\nResultado do período\nR$ 941,50\nReceitas\nR$ 9.960\nqueda de\n20,6%\nDespesas\nR$ 9.018\nqueda de\n3,5%\nResultado\nR$ 941\nqueda de\n70,5%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\nR$ 12.537,79\nDespesas\nR$ 9.347,77\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 12.537,79\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 20,6% (este mês vs média)\nDespesa média\nR$ 9.347,77\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 3,5% (este mês vs média)\nSaldo acumulado\nR$ 114.505,16\n+R$ 10.511,56\nFev/26\nJan/27\nReserva financeira\n12,2\nmeses\nR$ 114.505,16 ÷ R$ 9.347,77/mês (despesa média)\nmédia de 3 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nPeríodo global\nDespesas\nR$ 9.018,50\n9 categorias\nTop saídas\nMaiores despesas do período\nEducação\nR$ 2.676,00 30%\nCasa\nR$ 2.300,00 26%\nImpostos e Taxas\nR$ 1.236,00 14%\nMercado\nR$ 1.229,70 14%\nTransporte\nR$ 891,00 10%\nBares e restaurantes\nR$ 410,80 5%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.505,16\nPOSITIVAS\nR$ 114.505,16\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.505,16\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook (3/10)\n3/10Compras · Conta corrente\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas · Con",
-   "scrollY": 0
+   "nota": [
+    "Comparado com a média por mês de Jan/26 a Dez/26",
+    31,
+    660.3,
+    359,
+    675.6
+   ],
+   "mov": [
+    31,
+    545.3,
+    359,
+    675.6
+   ],
+   "texto": "Realizado\nPrevisto\nAmbos\nPatrimônio\nR$\n114.505\n,16\nalta de\n0,8% em relação a dez/26\n4 contas somadas\nalta de\n8,0% desde out/26\nOut/26\nJan/27\nMovimento de janeiro 2027\nPARCIAL\nGuardou 9,5% da receita\n90,5%\nReceitas\nR$ 9.960,00\nqueda de\n20,6%\nDespesas\nR$ 9.018,50\nqueda de\n3,5%\nResultado do período\nR$ 941,50\nqueda de\n70,5%\nComparado com a média por mês de Jan/26 a Dez/26\nÚltimos 12 meses\nFluxo mensal\nFev/26 a Jan/27\nMédia por mês · Jan/26 a Dez/26\nReceitas\nR$ 12.537,79\nDespesas\nR$ 9.347,77\nAnálise do período\nÚltimos 12 meses · meses sem lançamentos são ignorados\nReceita média\nR$ 12.537,79\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 20,6% (este mês vs média)\nDespesa média\nR$ 9.347,77\nJan/26 a Dez/26 · 3 de 12 meses ativos\n↓ 3,5% (este mês vs média)\nSaldo acumulado\nR$ 114.505,16\n+R$ 10.511,56\nFev/26\nJan/27\nReserva financeira\n12,2\nmeses\nR$ 114.505,16 ÷ R$ 9.347,77/mês (despesa média)\nmédia de 3 meses com movimento\nPor categoria\nDespesas do período\nDespesas\nReceitas\nJaneiro 2027\nDespesas\nR$ 9.018,50\n8 categorias\nMaiores despesas\nDo período\nEducação\nR$ 2.676,00 30%\nCasa\nR$ 2.300,00 26%\nAlimentação\n2 subcategorias\nR$ 1.640,50 18%\nImpostos e Taxas\nR$ 1.236,00 14%\nTransporte\nR$ 891,00 10%\nAssinaturas e serviços\nR$ 119,80 1%\nMinhas contas\nSaldos em tempo real\n+ Nova conta\nPATRIMÔNIO TOTAL\nR$ 114.505,16\nPOSITIVAS\nR$ 114.505,16\nCorretora no exterior\nINVESTIMENTO\nR$ 60.000,00\nReserva\nINVESTIMENTO\nR$ 24.474,60\nConta corrente\nR$ 18.505,16\nBanco na Europa\nINVESTIMENTO\nR$ 11.525,40\nÚltimas transações\nToque em uma para editar\nVer todas →\nqua · 27 de janeiro\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente\nqua · 20 de janeiro\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npaga\nEditar\nExcluir\nArmazenamento na nuvem\nConta corrente\nFixaAssinaturas e serviços\n−R$ 42,00\npaga\nter · 19 de janeiro\nEditar\nExcluir\nCombustível\nConta correnteTransporte\n−R$ 405,00\npaga\nseg · 18 de janeiro\nEditar\nExcluir\nUniforme escolar\nConta correnteEducação\n−R$ 286,00\npaga\nEditar\nExcluir\nMercado da Vila\nConta correnteMercado\n−R$ 389,60\npaga\nsáb · 16 de janeiro\nEditar\nExcluir\nPadaria\nConta correnteBares e restaurantes\n−R$ 126,40\npaga\nEditar\nExcluir\nCinema\nConta correnteLazer e hobbies\n−R$ 92,00\npaga\nInsights\nAnálise automática do período\nEducação 85% acima da média\nR$ 2.676,00 este mês vs média de R$ 1.450,00 (3 dos últimos 6 meses).\nReceita guardada: 9%\nVocê guardou R$ 941,50 no período. A meta recomendada é de 20% da receita.\nEducação: 30% das despesas\nConcentra R$ 2.676,00 dos seus gastos.",
+   "_build": "2026-12-14.4"
   },
   "imp_tres_abas": {
    "seg": [

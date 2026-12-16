@@ -31,23 +31,24 @@ V1, V2, V3, V4, V5 = (CX[f"celular-{n}.jpg"] for n in ["1-visao-geral", "2-pende
 # ---------------------------------------------------------------- conferência com a tela
 t1 = V1["texto"].replace("\n", " | ")
 assert "Movimento de janeiro 2027 | PARCIAL | A receita cobriu 89,4% das despesas" in t1
-assert "Receitas R$ 9.960,00 | Despesas R$ 11.139,90 | Resultado negativo do período | R$ 1.179,90" in t1
+# 16/12/2026, build 2026-12-14.4: as linhas do Movimento trazem a variação contra a média
+assert "Receitas | R$ 9.960,00 | queda de | 5,4% | Despesas | R$ 11.139,90 | alta de | 31,2% | Resultado negativo do período | R$ 1.179,90" in t1
 assert V1["periodo"][4] == "Janeiro 2027" and V1["modo"][4] == "Realizado"
 assert V2["tudo"][4].startswith("Tudo em dia") and V2["periodo"][4] == "Janeiro 2027"
 assert V3["periodo"][4] == "Fevereiro 2027" and V3["em6"][4] == "EM 6 DIAS" and "05/02/2027" in V3["texto"]
-assert V3["l_salario"][4] == "Salário FIXA·Salário·Conta corrente +R$ 9.960,00 pendente"
-assert V3["l_aluguel"][4] == "Aluguel FIXA·Casa·Conta corrente −R$ 2.300,00 pendente" and V3["dia10"][4] == "10/02/2027"
-assert V3["l_escola"][4] == "Escola FIXA·Educação·Conta corrente −R$ 1.450,00 pendente"
-assert V3["l_iptu"][4] == "IPTU 2027 · 1ª parcela Impostos e Taxas·Conta corrente −R$ 215,00 pendente"
+assert V3["l_salario"][4] == "Salário Conta correnteFIXA +R$ 9.960,00 pendente"
+assert V3["l_aluguel"][4] == "Aluguel Conta correnteFIXACasa −R$ 2.300,00 pendente" and V3["dia10"][4] == "10/02/2027"
+assert V3["l_escola"][4] == "Escola Conta correnteFIXAEducação −R$ 1.450,00 pendente"
+assert V3["l_iptu"][4] == "IPTU 2027 · 1ª parcela Conta correnteImpostos e Taxas −R$ 215,00 pendente"
 assert "Nada vencido." in V3["texto"] and CX["periodo_depois_da_volta"] == "Janeiro 2027"
-assert "30 de 31 dias · 97% do período | 77% do limite | 97% do período" in V4["texto"].replace("\n", " | ")
+assert "30 de 31 dias | 77% do limite | 97% do período" in V4["texto"].replace("\n", " | ")
 assert V5["l_mercado"][4] == "Mercado R$ 2.099 de R$ 2.000 105% Excedeu em R$ 99 e, no ritmo, fecha em R$ 2.169 8% ACIMA"
 assert V5["l_bares"][4].startswith("Bares e restaurantes R$ 583 de R$ 600 97%") and "TRANQUILAS | 3 categorias" in V5["texto"].replace("\n", " | ")
 assert "Sat Jan 30 2027" in CX["relogio"]
 
 # ---------------------------------------------------------------- caixas (px CSS da foto)
 f = lambda k, F: C.na_foto(F[k][:4], F["rolagem"])
-MOV = [25, V1["movimento"][1] - 6, 340, V1["resultado"][1] + V1["resultado"][3] - V1["movimento"][1] + 14]
+MOV = [25, V1["movimento"][1] - 6, 340, V1["resultado"][1] + V1["resultado"][3] - V1["movimento"][1] + 10]   # resultado: a linha inteira (build 2026-12-14.4)
 COB = C.uniao(V1["cobriu"][:4], V1["barra"][:4])
 COB = [25, COB[1] - 6, 340, COB[3] + 12]
 TUDO = V2["tudo"][:4]
@@ -56,6 +57,9 @@ SAL = C.uniao(V3["em6"][:4], V3["l_salario"][:4])
 DIA10 = C.uniao(V3["dia10"][:4], V3["l_aluguel"][:4], V3["l_escola"][:4], V3["l_iptu"][:4])
 RITMO = [27, V4["ritmo"][1] - 8, 336, V4["pct_lim"][1] + V4["pct_lim"][3] + 26 - V4["ritmo"][1]]
 MERC = f("l_mercado", V5)
+# 16/12/2026: em fevereiro a tela tem a faixa "Você está em fevereiro de 2027"; a câmera centra no salário e no dia 10
+Y3 = round((SAL[1] + DIA10[1] + DIA10[3]) / 2)
+assert DIA10[1] + DIA10[3] - SAL[1] <= 480, (SAL, DIA10)
 
 # ---------------------------------------------------------------- tempos (s)
 G_SAI = 2.6
@@ -142,14 +146,14 @@ CORPO = f"""
 JS = f"""
 const G_SAI={G_SAI}, T1A={list(T1A)}, T1B={list(T1B)}, T2A={list(T2A)}, T2B={list(T2B)}, T3A={list(T3A)}, T3B={list(T3B)};
 const X_V2={X_V2}, TQ_PROX={TQ_PROX}, X_V4={X_V4}, X_V5={X_V5}, J_SAI={J_SAI}, S4={S4}, FIM={FIM}, CIRC={CIRC};
-const MOV={MOV}, COB={COB}, TUDO={TUDO}, PROX={PROX}, SAL={SAL}, DIA10={DIA10}, RITMO={RITMO}, MERC={MERC};
+const Y3={Y3}, MOV={MOV}, COB={COB}, TUDO={TUDO}, PROX={PROX}, SAL={SAL}, DIA10={DIA10}, RITMO={RITMO}, MERC={MERC};
 const FOTOS=[[0,'v1'],[X_V2,'v2'],[TQ_PROX+.15,'v3'],[X_V4,'v4'],[X_V5,'v5']];
 function cx(r){{ return [r[0] + r[2]/2, r[1] + r[3]/2]; }}
 // troca de tela (outra página do site): a janela sai pela esquerda e volta pela direita com a tela nova, trocada no meio
 function deslize(t, trocas){{ let x = 0; trocas.forEach(s => {{ if (t >= s - .24 && t < s) x = -940*prog(t, s - .24, s);
   else if (t >= s && t < s + .3) x = 940*(1 - pout(t, s, s + .3)); }}); return x; }}
 // câmera: o movimento do mês; Pendentes de janeiro; fevereiro (desce até o dia 10); o topo de Orçamentos; o progresso por categoria
-const CAM = [[0,0,195,470,1], [X_V2,X_V2+.01,195,300,1], [8.45,9.0,195,640,1], [X_V4,X_V4+.01,195,330,1], [X_V5,X_V5+.01,195,420,1]];
+const CAM = [[0,0,195,470,1], [X_V2,X_V2+.01,195,300,1], [8.45,9.0,195,Y3,1], [X_V4,X_V4+.01,195,330,1], [X_V5,X_V5+.01,195,420,1]];
 function render(t){{
   // 1. gancho (tinta): o relógio anda até 5:00
   const seg = 300*pout(t, -.55, 1.45);

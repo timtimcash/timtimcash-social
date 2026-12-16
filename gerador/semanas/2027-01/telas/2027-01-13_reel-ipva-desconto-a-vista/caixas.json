@@ -1,16 +1,16 @@
 {
  "a-pendentes-janeiro.jpg": {
   "cab": [
-   31,
-   153,
-   328,
-   28,
-   "A pagar"
+   15,
+   139,
+   360,
+   113,
+   "A pagar R$ 1.659 ,90 4 transações"
   ],
   "ipva": [
-   75,
-   707.1,
-   89.3,
+   73,
+   813.3,
+   185.1,
    16.8,
    "IPVA 2027"
   ],
@@ -23,21 +23,21 @@
   ],
   "em7": [
    29,
-   606.3,
+   683.9,
    64,
    18,
    "EM 7 DIAS"
   ],
   "data7": [
    99,
-   606.3,
+   683.9,
    76.1,
    18,
    "· 20/01/2027"
   ],
   "valor": [
-   178.3,
-   713.7,
+   270.1,
+   810.3,
    90.9,
    21,
    "−R$ 1.236,00"
@@ -51,37 +51,81 @@
   ],
   "nada": [
    54,
-   375,
+   427,
    83.5,
    15,
    "Nada vencido."
   ],
   "rolagem": 0,
-  "texto": "Pendentes\nJaneiro 2027\nTodas\nas contas\nA pagar\nR$\n1.659\n,90\n4 transações\nA receber\nR$\n0\nTotal pendente\n4\nNada vencido. Tudo dentro do prazo.\nA vencer\n4 transações ainda no prazo\nEM 2 DIAS\n· 15/01/2027\nEditar\nExcluir\nStreaming de música\nFIXA·Assinaturas e serviços·Conta corrente\n−R$ 21,90\npendente\nEM 7 DIAS\n· 20/01/2027\nEditar\nExcluir\nArmazenamento na nuvem\nFIXA·Assinaturas e serviços·Conta corrente\n−R$ 42,00\npendente\nEditar\nExcluir\nIPVA 2027\nImpostos e Taxas·Conta corrente\n−R$ 1.236,00\npendente\n27/01/2027\nEditar\nExcluir\nNotebook (3/10)\n3/10·Compras·Conta corrente\n−R$ 360,00\npendente",
+  "texto": "Pendentes\nJaneiro 2027\nTodas\nas contas\nA pagar\nR$\n1.659\n,90\n4 transações\nA receber\nR$\n0\nTotal pendente\n4\nAgrupar por\nData\nConta\nNada vencido. Tudo dentro do prazo.\nA vencer\n4 transações ainda no prazo\nEM 2 DIAS\n· 15/01/2027\nEditar\nExcluir\nStreaming de música\nConta correnteFIXAAssinaturas e serviços\n−R$ 21,90\npendente\nEM 7 DIAS\n· 20/01/2027\nEditar\nExcluir\nArmazenamento na nuvem\nConta correnteFIXAAssinaturas e serviços\n−R$ 42,00\npendente\nEditar\nExcluir\nIPVA 2027\nConta correnteImpostos e Taxas\n−R$ 1.236,00\npendente\n27/01/2027\nEditar\nExcluir\nNotebook\n3/10\nConta correnteCompras\n−R$ 360,00\npendente",
   "linha_ipva": [
    15,
-   695.09375,
+   798.3,
    360,
-   58.1875,
-   "IPVA 2027 Impostos e Taxas·Conta corrente −R$ 1.236,00 pendente"
+   85.4,
+   "IPVA 2027 Conta correnteImpostos e Taxas −R$ 1.236,00 pendente"
   ],
   "grupos": [
    [
     29,
-    503.5,
-    64.578125,
+    555.5,
+    64.6,
     18,
-    "Em 2 dias"
+    "EM 2 DIAS"
    ],
    [
     29,
-    606.296875,
-    64.015625,
+    683.9,
+    64,
     18,
-    "Em 7 dias"
+    "EM 7 DIAS"
+   ],
+   [
+    29,
+    898.6,
+    71.1,
+    18,
+    "27/01/2027"
+   ]
+  ],
+  "painel": [
+   14,
+   467,
+   362,
+   529.8
+  ],
+  "itens": [
+   [
+    15,
+    583.5,
+    360,
+    85.4,
+    "Streaming de música Conta correnteFIXAAssinaturas e serviços −R$ 21,90 pendente"
+   ],
+   [
+    15,
+    711.9,
+    360,
+    85.4,
+    "Armazenamento na nuvem Conta correnteFIXAAssinaturas e serviços −R$ 42,00 pendente"
+   ],
+   [
+    15,
+    798.3,
+    360,
+    85.4,
+    "IPVA 2027 Conta correnteImpostos e Taxas −R$ 1.236,00 pendente"
+   ],
+   [
+    15,
+    926.6,
+    360,
+    69.2,
+    "Notebook 3/10 Conta correnteCompras −R$ 360,00 pendente"
    ]
   ]
  },
- "relogio": "Wed Jan 13 2027 10:00:08 GMT-0300 (Horário Padrão de Brasília)",
- "erros": []
+ "relogio": "Wed Jan 13 2027 10:00:10 GMT-0300 (Horário Padrão de Brasília)",
+ "erros": [],
+ "_build": "2026-12-14.4"
 }

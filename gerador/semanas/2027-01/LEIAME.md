@@ -33,3 +33,20 @@ Combinado com o dono em 21/10/2026, quando ele aprovou e mandou agendar os 40 po
 
 ## Premium (19/11/2026)
 No lançamento do Premium, os posts ainda agendados que diziam "Gratuito para o controle financeiro" foram refeitos e aprovados pelo dono em 19/11/2026, e os que mostram recursos do Premium ganharam uma frase na legenda. O último slide de 02, 06, 08, 14, 16, 20, 22 e 27/01 trocou "Gratuito para o controle financeiro" por "No plano Grátis" (02 e 22/01: "No plano Grátis do timtimcash"), com o texto alternativo junto, e o Reel de 30/01 ganhou a cena final nova (de 18,97 s ao fim; o resto do vídeo é igual, quadro a quadro). Nas legendas: "comece no plano Grátis" em 02, 04, 07, 10, 15, 20 e 30/01; o limite de 3 orçamentos e 3 metas do Grátis em 14/01; os 12 meses de Relatórios do Grátis em 16 e 23/01 (o ano de 2026 inteiro é do Premium a partir de janeiro de 2027); "Tudo isso está no plano Grátis." em 22/01; Remessas do Premium em 04, 11, 21 e 29/01 e Comparar do Premium em 28/01. O Diagnóstico de 20/01 é o de Relatórios, do Grátis. As trocas dos roteiros estão em `equipes/` e as de legenda e texto alternativo, em `dados/`; nas artes, só o último slide mudou.
+
+## Telas no build 2026-12-14.4 (16/12/2026)
+Cada tela dos posts de 11 a 30/01 foi fotografada de novo no build 2026-12-14.4, com a mesma conta, o mesmo relógio e a mesma janela.
+Só mudou o que ficou diferente à vista; roteiro, tempos, capa e trilha dos Reels são os mesmos (trilha pela ordem antiga, `reels_janfev_som.faz`).
+- 11/01: sem mudança (a tabela Por ano e os quatro números do euro estão iguais).
+- 13/01 (Reel): Pendentes no visual novo (conta antes da categoria); o convite do aviso por e-mail fechado em "Agora não". A câmera começa no painel A vencer.
+- 14/01: slides 2, 3 e 5 (Orçamentos: ícone de Alimentação, lápis e lixeira, e a sugestão).
+- 16/01: slides 2, 3 e 4 (Recorrentes vs pontuais; o balão do gráfico some depois do toque). Recorte da lista de janeiro em 660 px.
+- 18/01 (Reel): as cinco telas da Simulação futura (lista de cenários com "R$ 14,4 mil abaixo da base" e o eixo do gráfico na horizontal).
+- 20/01: slides 2 e 6. A Visão geral não tem mais os três cartõezinhos; os recortes passam a ser as linhas de Movimento de janeiro
+  (com "1º mês" antes e a variação contra a média depois). A conta de quem começou em 02/01 foi refeita (o gerador de outubro não foi
+  guardado): as 4 contas com o saldo de 31/12/2026 e os lançamentos de 2027; depois, as 90 linhas da Conta corrente de out a dez/2026
+  e o saldo ajustado ao extrato. Os números conferem com os de outubro.
+- 21/01 (Reel): as quatro telas de Remessas (a tabela rolada para baixo, com a ilha do topo recolhida).
+- 22/01: slides 2 (cópias em KB) e 6 (Ocultar valores). Restaurar e o aviso dos 30 minutos ficaram iguais.
+- 29/01: slides 3 e 5 (Rendimento ano a ano com "Em US$" e "Em R$"); recortes em 640 px.
+- 30/01 (Reel): as cinco telas; em fevereiro, Pendentes tem a faixa "Você está em fevereiro de 2027", e a câmera centra no salário e no dia 10.

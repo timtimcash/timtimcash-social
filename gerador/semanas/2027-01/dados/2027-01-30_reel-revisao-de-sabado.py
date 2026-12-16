@@ -10,7 +10,7 @@ Interação real, nas três telas da revisão:
 2. Pendentes: Janeiro 2027 "Tudo em dia"; toque na seta "›" (Fevereiro 2027): "Nada vencido.", "EM 6 DIAS · 05/02/2027 · Salário
    +R$ 9.960,00"; "10/02/2027": Aluguel −R$ 2.300,00, Escola −R$ 1.450,00 e IPTU 2027 · 1ª parcela −R$ 215,00, pendentes. Depois, seta "‹"
    de volta a Janeiro 2027 (o período vale para todas as telas).
-3. Orçamentos: "30 de 31 dias · 97% do período", "77% do limite"; "Progresso por categoria": Mercado já passou do limite (R$ 2.099 de
+3. Orçamentos: "30 de 31 dias", "77% do limite" e "97% do período"; "Progresso por categoria": Mercado já passou do limite (R$ 2.099 de
    R$ 2.000, 105%, "Excedeu em R$ 99"); Bares e restaurantes no limite (97%); Transporte, Lazer e hobbies e Saúde tranquilas.
 Fecho da série: os 4 selos (equipes/ja/selo_comece2027.py, selo_com_nome de 1 a 4: O retrato, O caminho, Os limites, A rota) e
 "Os 4 passos de janeiro viram 5 minutos por semana." O relógio de 0:00 a 5:00 é desenho: os 5 minutos são a proposta do hábito.
@@ -38,7 +38,7 @@ POST = {
         "0 a 2,6 s · Gancho (tinta) · COMECE 2027 · REVISÃO DA SEMANA · 5 minutos no sábado. 3 telas. · Desde o primeiro quadro, o relógio em menta anda até 5:00; entram as três pílulas: 1 Visão geral, 2 Pendentes, 3 Orçamentos.",
         "2,9 a 6,8 s · 1 · Visão geral: como vai o mês? · A receita cobriu 89,4% das despesas de janeiro, mês de IPVA e material. · Tela real da Visão geral (30/01), com anel no “Movimento de janeiro 2027” (Receitas R$ 9.960,00, Despesas R$ 11.139,90, Resultado negativo do período R$ 1.179,90) e depois na barra dos 89,4%.",
         "6,9 a 11,0 s · 2 · Pendentes: o que vem por aí? · Em 6 dias, o salário. No dia 10, aluguel, escola e IPTU. · Pendentes de janeiro “Tudo em dia”; toque na seta para fevereiro: anel no salário (+R$ 9.960,00, em 6 dias, 05/02) e nas contas de 10/02 (aluguel R$ 2.300,00, escola R$ 1.450,00 e IPTU 2027, 1ª parcela, R$ 215,00).",
-        "11,1 a 15,2 s · 3 · Orçamentos: o ritmo do mês. · Mercado passou do limite (105%). As outras quatro, dentro. · Tela real de Orçamentos: anel em “30 de 31 dias · 97% do período” e “77% do limite”; depois, em Progresso por categoria, anel vermelho em Mercado (R$ 2.099 de R$ 2.000, 105%).",
+        "11,1 a 15,2 s · 3 · Orçamentos: o ritmo do mês. · Mercado passou do limite (105%). As outras quatro, dentro. · Tela real de Orçamentos: anel em “30 de 31 dias”, “77% do limite” e “97% do período”; depois, em Progresso por categoria, anel vermelho em Mercado (R$ 2.099 de R$ 2.000, 105%).",
         "15,4 a 18,6 s · Fecho da série (tinta) · Os 4 passos de janeiro viram 5 minutos por semana. · Os 4 selos com o nome de cada passo (O retrato, O caminho, Os limites, A rota) ganham um visto. · Todo sábado: Visão geral, Pendentes e Orçamentos.",
         "18,7 a 21,4 s · Fechamento (verde) · Comece 2027 organizado. · Crie sua conta com nome, e-mail e senha. No plano Grátis, no computador ou no celular. · Link na bio.",
     ],

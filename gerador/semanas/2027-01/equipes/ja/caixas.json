@@ -156,37 +156,37 @@
  "1401_sem_limites": {
   "Sem limites definidos": [
    49,
-   265,
+   267,
    292,
-   22
+   25
   ],
   "Defina limites": [
    49,
-   294,
+   300,
    292,
-   39
+   43
   ],
   "Comece pela sua média": [
    65,
-   364,
+   375,
    260,
    39
   ],
   "Arredondada": [
    65,
-   406,
+   417,
    260,
    33
   ],
   "Casa": [
    65,
-   456,
+   466,
    29,
    18
   ],
   "Lazer e hobbies": [
    65,
-   610,
+   621,
    88,
    18
   ],
@@ -198,45 +198,53 @@
   ],
   "Usar estes limites": [
    65,
-   670,
+   681,
    260,
    36
   ],
   "Definir do zero": [
    65,
-   714,
+   725,
    260,
    36
   ],
   "cartao_media": [
    49,
-   351,
+   361,
    292,
    414
-  ]
+  ],
+  "e mais": [
+   65,
+   646,
+   260,
+   22
+  ],
+  "_texto": "Comece pela sua média dos últimos 12 meses\nArredondada para cima, para a primeira semana não começar estourada.\nCasa\nR$ 2.600\nMercado\nR$ 1.600\nEducação\nR$ 1.500\nTransporte\nR$ 1.200\nBares e restaurantes\nR$ 700\nLazer e hobbies\nR$ 370\ne mais 7 categorias\nUsar estes limites\nDefinir do zero",
+  "_build": "2026-12-14.4"
  },
  "1401_orc": {
   "Gasto total no período": [
    33,
    155,
-   138,
-   20
+   138.4,
+   19.5
   ],
   "Limite definido": [
    46,
-   374,
+   373.5,
    131,
-   16
+   16.5
   ],
   "Sobra do limite": [
    46,
-   480,
+   483.5,
    298,
-   16
+   16.5
   ],
   "Onde definir limite primeiro": [
    30,
-   602,
+   606,
    330,
    21
   ],
@@ -254,9 +262,9 @@
   ],
   "Progresso por categoria": [
    29,
-   1040,
-   168,
-   22
+   1044,
+   168.3,
+   22.5
   ],
   "a marca vertical": [
    38,
@@ -299,35 +307,35 @@
   ],
   "Mostrar as outras": [
    29,
-   1886,
+   1879,
    332,
-   39
+   54
   ],
   "painel_onde": [
    14,
-   587,
+   591,
    362,
    420
   ],
   "sug_itens": [
    [
-    "EducaçãoR$ 2.390no período",
+    "Educação R$ 2.390 no período sugestão pela média de 12 meses Usar R$ 1.500 outro valor",
     30,
-    690,
+    694,
     330,
     94
    ],
    [
-    "CasaR$ 2.300no período",
+    "Casa R$ 2.300 no período sugestão pela média de 12 meses Usar R$ 2.500 outro valor",
     30,
-    784,
+    788,
     330,
     104
    ],
    [
-    "Assinaturas e serviçosR$ 55no ",
+    "Alimentação R$ 1.124 no período sugestão pela média de 12 meses Usar R$ 2.200 outro valor",
     30,
-    888,
+    892,
     330,
     104
    ]
@@ -335,76 +343,59 @@
   "rolagem": 0,
   "painel_progresso": [
    14,
-   1025,
+   1029,
    362,
-   916
+   919
   ],
   "faixas": {
-   "titulos": {
-    "Vão estourar no ritmo atual": [
-     29,
-     1206,
-     332,
-     17
-    ],
-    "No limite": [
-     29,
-     1372,
-     332,
-     17
-    ],
-    "Tranquilas": [
-     29,
-     1537,
-     332,
-     17
-    ]
-   },
    "linhas": {
     "Bares e restaurantes": [
      29,
-     1239,
+     1231,
      332,
      103
     ],
     "Mercado": [
      29,
-     1404,
+     1396.5,
      332,
      103
     ],
     "Transporte": [
      29,
-     1570,
+     1562,
      332,
      103
     ],
     "Saúde": [
      29,
-     1687,
+     1679,
      332,
      103
     ],
     "Lazer e hobbies": [
      29,
-     1804,
+     1796,
      332,
      71
     ]
    },
    "legenda": [
     29,
-    1161,
+    1153.5,
     332,
     33
-   ]
+   ],
+   "titulos": {}
   },
   "cabecalho": [
    14,
    138,
    362,
-   431
-  ]
+   435
+  ],
+  "_texto": "Gasto total no período\nR$6.419,60\nJaneiro 2027\n14 de 31 dias\n31% do limite\n45% do período\nR$ 1.673,70 no orçamento de R$ 5.450,00\nR$ 4.745,90 sem limite · 74% do gasto · 4 categorias\nLimite definido\nR$ 5.450,00\n5 de 9 categorias\nUsado do limite\nR$ 1.673,70\n31% do limite · o período está em 45%\nSobra do limite\nR$ 3.776,30\nR$ 222 por dia nos 17 dias que faltam\nOnde definir limite primeiro SUGESTÕES\nR$ 4.745,90 do período está em categorias sem limite. Os valores abaixo vêm da sua própria média e servem de ponto de partida.\nEducação\nR$ 2.390\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 1.500\noutro valor\nCasa\nR$ 2.300\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.500\noutro valor\nAlimentação\nR$ 1.124\nno período\nsugestão pela média de 12 meses\nUsar\nR$ 2.200\noutro valor\nProgresso por categoria\nJaneiro 2027 · 5 categorias\nSó com limite\nDefinir limites\na marca vertical é hoje (dia 14 de 31 do período), e a barra à esquerda dela está dentro do ritmo\nVÃO ESTOURAR NO RITMO ATUAL\n1 categoria\n= hoje\nBares e restaurantes\nR$ 284 de R$ 600\n47%\nno ritmo, fecha em\nR$ 629\n5% ACIMA\nNO LIMITE\n1 categoria\n= hoje\nMercado\nR$ 840 de R$ 2.000\n42%\nno ritmo, fecha em\nR$ 1.860\nNO LIMITE\nTRANQUILAS\n3 categorias\n= hoje\nTransporte\nR$ 486 de R$ 1.950\n25%\nno ritmo, fecha em\nR$ 1.076\n55% DO LIMITE\nSaúde\nR$ 63 de R$ 500\n13%\nno ritmo, fecha em\nR$ 139\n28% DO LIMITE\nLazer e hobbies\nR$ 0 de R$ 400\n0%\nMostrar as outras 4 categorias com gasto e sem limite",
+  "_build": "2026-12-14.4"
  },
  "1401_orc_aberto": {
   "Progresso por categoria": [

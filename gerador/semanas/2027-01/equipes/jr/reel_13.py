@@ -18,7 +18,8 @@ valor cheio = 1.236 ÷ 0,97 = R$ 1.274,23; 3% de 1.274,23 = R$ 38,23 (o desconto
 Taxa implícita (a 1ª parcela no mesmo dia do pagamento à vista, as outras de mês em mês): 1.236 = Σ (1.274,23 ÷ 5) ÷ (1 + i)^k,
 k = 0 a 4 -> i = 1,547% ao mês (com as parcelas arredondadas de R$ 254,85, 1,548%) -> (1 + i)^12 − 1 = 20,22% ao ano. Na tela,
 1,55% ao mês e 20,2% ao ano.
-Tela real (captura_13.py, celular, relógio 13/01/2027 10:00, build 2026-10-19.5, cópia da conta sem mudança): Pendentes de janeiro,
+Tela real (celular, relógio 13/01/2027 10:00, cópia da conta sem mudança; refeita em 16/12/2026 no build 2026-12-14.4, com o convite
+do aviso por e-mail fechado em "Agora não"): Pendentes de janeiro,
 “EM 7 DIAS · 20/01/2027”, “IPVA 2027 · Impostos e Taxas · Conta corrente · −R$ 1.236,00 · pendente”.
 
 python3 reel_13.py  |  REEL_PREVIA="0 0.5 1 2.9 5 8 11 12.6 15 17.4 20" python3 reel_13.py
@@ -73,11 +74,13 @@ assert SELIC["valor"] < D(str(round(I_EXATA * 100, 2)))                         
 
 # ---------------------------------------------------------------- tela real
 P = CX["a-pendentes-janeiro.jpg"]
-assert P["linha_ipva"][4] == "IPVA 2027 Impostos e Taxas·Conta corrente −R$ 1.236,00 pendente"
+assert P["linha_ipva"][4] == "IPVA 2027 Conta correnteImpostos e Taxas −R$ 1.236,00 pendente"      # build 2026-12-14.4: a conta vem antes da categoria
 assert P["em7"][4] == "EM 7 DIAS" and P["data7"][4] == "· 20/01/2027" and "Janeiro 2027" in P["texto"]
 assert "Jan 13 2027 10:0" in CX["relogio"] and not CX["erros"]
 DATA7 = C.uniao(P["em7"][:4], P["data7"][:4])
 LINHA = P["linha_ipva"][:4]
+PAN = round(P["painel"][1] - 12)          # a janela começa no painel "A vencer" (16/12/2026, build 2026-12-14.4)
+assert PAN + 500 >= LINHA[1] + LINHA[3] + 8, "a linha do IPVA precisa caber na janela (500 px de tela)"
 
 # ---------------------------------------------------------------- tempos (s)
 H_SAI = 3.2
@@ -210,7 +213,7 @@ CORPO = f"""
 """
 
 JS = f"""
-const H_SAI={H_SAI}, T1={list(T1)}, T2={list(T2)}, T3={list(T3)}, T5={list(T5)}, T6={list(T6)}, FIM={FIM}, CONCLUI={CONCLUI};
+const PAN={PAN}, H_SAI={H_SAI}, T1={list(T1)}, T2={list(T2)}, T3={list(T3)}, T5={list(T5)}, T6={list(T6)}, FIM={FIM}, CONCLUI={CONCLUI};
 const TAXA={round(I_EXATA * 100, 2)}, LS={round(900 * float(SELIC["valor"]) / (I_EXATA * 100), 1)};
 poeAnel('aData', {DATA7}, 8); poeAnel('aLinha', {LINHA}, 6);
 function render(t){{
@@ -240,7 +243,7 @@ function render(t){{
   // 5. tela real: Pendentes
   titulo('t5', t, T5[0], T5[1]);
   janela('janela', t, T5[0], T5[1]); janela('nota', t, T5[0], T5[1]);
-  pan('tela', 350);
+  pan('tela', PAN);
   anel('aData', t, T5[0]+.7, T5[0]+1.6); anel('aLinha', t, T5[0]+1.55, T5[1]);
   // 6. a regra
   titulo('t6', t, T6[0], T6[1]); some('regra', t, T6[0]+.15, FIM-.05, 24);

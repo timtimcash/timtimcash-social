@@ -277,13 +277,14 @@ def post_16():
 # relógio em 20/01/2027 10:00, celular. Antes: só janeiro. Depois: o extrato .ofx de exemplo da Conta corrente
 # (out a dez/2026, os mesmos lançamentos da conta de base), sem as 3 aplicações na reserva, e o saldo ajustado ao extrato.
 _c20 = CX["20"]
-_antes = {c[0]: c[5] for c in _c20["visao_antes"]["cards"]}
-_depois = {c[0]: c[5] for c in _c20["visao_depois"]["cards"]}
-assert _antes == {"Receitas": "Receitas | R$ 9.960 | 1º mês", "Despesas": "Despesas | R$ 9.018 | 1º mês",
-                  "Resultado": "Resultado | R$ 941 | 1º mês"}, _antes
-assert _depois == {"Receitas": "Receitas | R$ 9.960 | queda de | 20,6%", "Despesas": "Despesas | R$ 9.018 | queda de | 3,5%",
-                   "Resultado": "Resultado | R$ 941 | queda de | 70,5%"}, _depois
-assert "Comparado com a média por mês de Jan/26 a Dez/26" in _c20["visao_depois"]["texto"]
+# 16/12/2026, build 2026-12-14.4: a Visão geral não tem mais os três cartõezinhos; os números ficam em linhas no cartão do
+# Patrimônio (Movimento de janeiro), com o selo 1º mês ou a variação contra a média. Os recortes são essas linhas.
+_antes = [l[0] for l in _c20["visao_antes"]["linhas"]]
+_depois = [l[0] for l in _c20["visao_depois"]["linhas"]]
+assert _antes == ["Receitas | R$ 9.960,00 | 1º mês", "Despesas | R$ 9.018,50 | 1º mês", "Resultado do período | R$ 941,50 | 1º mês"], _antes
+assert _depois == ["Receitas | R$ 9.960,00 | queda de | 20,6%", "Despesas | R$ 9.018,50 | queda de | 3,5%",
+                   "Resultado do período | R$ 941,50 | queda de | 70,5%"], _depois
+assert _c20["visao_depois"]["nota"][0] == "Comparado com a média por mês de Jan/26 a Dez/26"
 assert "Jan/26 a Dez/26 · 3 de 12 meses ativos" in _c20["visao_depois"]["texto"]
 assert "O diagnóstico compara o mês com a sua média. Ele começa quando houver 3 meses de histórico antes deste (faltam 3)." in _c20["rel_antes"]["texto"].replace("\n", " ")
 assert "47 de 93 linhas vieram com categoria sugerida pelo nome do estabelecimento" in _c20["revisar"]["faixa_caixa"][4]
@@ -344,10 +345,10 @@ def post_20():
     T = 7
     s = [capa_20(T)]
     va, ra = _c20["visao_antes"], _c20["rel_antes"]
-    cards_antes = [va["cards"][0][1], va["cards"][0][2], va["cards"][2][3], va["cards"][2][4]]
+    cards_antes = va["mov"]
 
     # 2 · sem histórico, não há média
-    cA = corte(P20, "celular-visao-geral-antes.png", cards_antes, 860, pad=(8, 8, 8, 8), raio=26)
+    cA = corte(P20, "celular-visao-geral-antes.png", cards_antes, 640, pad=(10, 12, 10, 12), raio=26)
     cB = corte(P20, "celular-relatorios-antes.png", ra["bloco"][1:5], 860, pad=(10, 10, 10, 10), raio=26)
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Por que 3 meses</div>
@@ -396,9 +397,9 @@ def post_20():
 
     # 6 · antes e depois
     vd = _c20["visao_depois"]
-    cards_depois = [vd["cards"][0][1], vd["cards"][0][2], vd["cards"][2][3], vd["comparado"][3]]
-    cD = corte(P20, "celular-visao-geral-depois.png", cards_depois, 780, pad=(8, 8, 8, 8), raio=26)
-    cA2 = corte(P20, "celular-visao-geral-antes.png", cards_antes, 780, pad=(8, 8, 8, 8), raio=26)
+    cards_depois = vd["mov"]
+    cD = corte(P20, "celular-visao-geral-depois.png", cards_depois, 600, pad=(10, 12, 10, 12), raio=26)
+    cA2 = corte(P20, "celular-visao-geral-antes.png", cards_antes, 600, pad=(10, 12, 10, 12), raio=26)
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Depois de importar</div>
 <div class='h3'>Pronto: janeiro ganha uma média.</div>
@@ -419,10 +420,11 @@ def post_20():
 # gerar_22): uma cópia por dia em que a pessoa abriu o site, com o número de lançamentos de cada dia.
 _c22 = CX["22"]
 _lin22 = [l[0] for l in _c22["pref"]["linhas"]]
-assert _lin22[:3] == ["HojeMAIS NOVA | 795 lançamentos · 4 contas · 0,1 MB · 10:00 | Restaurar",
-                      "Ontem | 794 lançamentos · 4 contas · 0,1 MB · 19:42 | Restaurar",
-                      "20/01, quarta | 793 lançamentos · 4 contas · 0,1 MB · 08:15 | Restaurar"], _lin22[:3]
-assert _lin22[7] == "31/12/2026FIM DE DEZEMBRO | 770 lançamentos · 4 contas · 0,1 MB · 10:05 | Restaurar"
+# 16/12/2026: Preferências refeita no build 2026-12-14.4 (o tamanho das cópias passou a sair em KB).
+assert _lin22[:3] == ["HojeMAIS NOVA | 795 lançamentos · 4 contas · 153 KB · 10:00 | Restaurar",
+                      "Ontem | 794 lançamentos · 4 contas · 153 KB · 19:42 | Restaurar",
+                      "20/01, quarta | 793 lançamentos · 4 contas · 153 KB · 08:15 | Restaurar"], _lin22[:3]
+assert _lin22[7] == "31/12/2026FIM DE DEZEMBRO | 770 lançamentos · 4 contas · 149 KB · 10:05 | Restaurar"
 assert len(_lin22) == 10
 assert "Uma por dia, guardada sozinha quando você abre o timtimcash, à parte da versão em uso." in _c22["pref"]["texto"]
 assert "Restaurar substitui os dados atuais. Antes de trocar, o timtimcash guarda uma cópia de agora, então dá para voltar atrás." in _c22["pref"]["texto"]
@@ -628,8 +630,8 @@ def post_27():
     # 3 · em janeiro, 2026 espera o fechamento
     a = _c27["antes"]
     pn = a["painel"]
-    cab = corte(P27, nome_a, [pn[0], pn[1], pn[2], a["editar"][3] + 14], 680, raio=24)
-    rows = corte(P27, nome_a, [pn[0], _ant["2025"][2] - 2, pn[2], _ant["2026"][4] + 4], 680, raio=24)
+    cab = corte(P27, nome_a, [pn[0], pn[1], pn[2], a["editar"][3] + 14], 640, raio=24)
+    rows = corte(P27, nome_a, [pn[0], _ant["2025"][2] - 2, pn[2], _ant["2026"][4] + 4], 640, raio=24)
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Em janeiro</div>
 <div class='h3'>2026 espera o seu saldo.</div>
@@ -649,7 +651,7 @@ def post_27():
     # 5 · em dólar, o ano já fecha
     dp = _c27["depois"]
     pd_ = dp["painel"]
-    rows = corte(P27, nome_d, [pd_[0], _dep["2025"][2] - 2, pd_[2], _dep["2026"][4] + 4], 700, raio=24)
+    rows = corte(P27, nome_d, [pd_[0], _dep["2025"][2] - 2, pd_[2], _dep["2026"][4] + 4], 640, raio=24)
     conta = f"""<div class='card' style='margin-top:24px;padding:24px 34px;display:flex;align-items:center;gap:20px'>
   <div><div style='font-size:22px;font-weight:700;letter-spacing:.1em;color:{MUTED}'>31/12/2025</div><div class='big' style='font-size:40px;margin-top:4px'>US$ 12.960</div></div>
   {svg_icone(I_SETA_DIR, 40, CINZA_ESCURO, 2.4)}
@@ -785,7 +787,7 @@ def post_29():
   <i style='display:block;width:46px;height:{max(h, 4):.0f}px;border-radius:10px 10px 4px 4px;background:{CORAL if v else CINZA_CLARO}'></i>
   <span style='font-size:22px;font-weight:700;color:{INK if forte else MUTED}'>{m}</span></div>""")
     jan = _c29["jan_pon"]
-    lista = corte(P29, "celular-recorrentes-vs-pontuais-jan-pon.png", jan["det"], 700, sy=jan["scrollY"], pad=(0, 0, 0, 0), raio=22)
+    lista = corte(P29, "celular-recorrentes-vs-pontuais-jan-pon.png", jan["det"], 660, sy=jan["scrollY"], pad=(0, 0, 0, 0), raio=22)
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>O pontual</div>
 <div class='h3'>O pontual tem data.</div>
