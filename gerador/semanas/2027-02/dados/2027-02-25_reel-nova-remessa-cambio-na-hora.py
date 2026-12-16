@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Quinta 25/02/2027 · Reel "Nova remessa: o câmbio na hora" (investimento no exterior e produto; capa tinta). Equipe fs.
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Trocou de dia com "Meta de receita" a pedido da revisão (este era o de 23/02, longe dos outros posts de exterior de fevereiro);
 capturado de novo com o relógio em 25/02.
 Vídeo, capa e prévia gerados por equipes/fs/reel_25.py (com assert nos textos lidos da tela e na conta); telas capturadas por
@@ -7,7 +8,7 @@ equipes/fs/captura_25.py no site build 2026-10-19.5, no celular (390 × 1000 em 
 cópia da conta da equipe fs (estado.py igual ao da base, com o fechamento de 2026 informado em 29/01). A remessa NÃO é salva (no
 fim, "Cancelar"; a conta continua com as mesmas 4 remessas): nada muda na conta e nenhuma tela de Remessas ao exterior aparece.
 Passo a passo real: Remessas -> "Nova remessa" (a folha abre com a última remessa como sugestão, em euro) -> moeda "USD · Dólar
-americano" -> De "Conta corrente" -> Para "Corretora no exterior" -> Instituição "Corretora no exterior" -> País "Estados Unidos" ->
+americano" -> De "Conta corrente" -> Para "Corretora no exterior" -> Instituição "Corretora no exterior" (no build novo, digitada: a folha traz a da última remessa) -> País "Estados Unidos" ->
 valores de EXEMPLO, redondos, digitados tecla a tecla: Valor (o total que saiu da conta) R$ 10.110,00, Enviado US$ 2.000,00 e IOF
 R$ 110,00 (o do comprovante). A linha da folha termina em "Câmbio efetivo R$ 5,0550 por US$ · IOF 1,10% · US$ 2.000 custaram
 R$ 10.110,00". Revisão: enquanto os dólares e o IOF são digitados, a linha passa por valores sem sentido (como "R$ 505500,0000 por
@@ -73,13 +74,13 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-remessa-2-dolar.jpg · a Nova remessa em dólar, vazia (De Conta corrente, Para Corretora no exterior, Estados Unidos), depois de trocar a moeda, as contas, a instituição e o país (celular 390 × 1000 em escala 3, build 2026-10-19.5, relógio da página em 25/02/2027 10:00) · 3,0 a 3,75 s",
-        "telas/celular-remessa-3-valor-1.jpg a celular-remessa-3-valor-7.jpg · o Valor digitado tecla a tecla até R$ 10.110,00 · 3,75 a 5,6 s",
-        "telas/celular-remessa-4-embaixo.jpg · a folha rolada até Enviado, IOF e a linha do câmbio (“Informe o valor em US$ para ver o câmbio da remessa.”) · 5,6 a 6,6 s",
-        "telas/celular-remessa-5-enviado-6.jpg · Enviado US$ 2.000,00 e a linha “Câmbio efetivo R$ 5,0550 por US$ · US$ 2.000 custaram R$ 10.110,00” · 6,6 a 9,25 s (as fotos tecla a tecla deste campo, em que a linha passa por valores sem sentido, ficam fora do vídeo e fora da pasta telas/)",
-        "telas/celular-remessa-6-iof-5.jpg · IOF R$ 110,00 e “IOF 1,10%” na linha · 9,25 a 11,0 s (as fotos tecla a tecla do IOF também ficam fora do vídeo e da pasta)",
-        "telas/celular-remessa-7-pronta.jpg · a folha preenchida (sem salvar); a linha do câmbio, recortada e ampliada · 11,35 a 14,55 s",
-        "telas/celular-remessa-0-remessas.jpg e celular-remessa-1-sugestao.jpg · Remessas antes do toque em Nova remessa e a folha com a sugestão da última remessa (em euro); só para conferência, não entram no vídeo",
+        "telas/celular-remessa-2-dolar.jpg · a Nova remessa em dólar, vazia (De Conta corrente, Para Corretora no exterior, Estados Unidos), depois de trocar a moeda, as contas, a instituição e o país (celular 390 × 1000 em escala 3, build 2026-12-14.4, relógio da página em 25/02/2027 10:00) · 3,0 a 3,75 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-3-valor-1.jpg a celular-remessa-3-valor-7.jpg · o Valor digitado tecla a tecla até R$ 10.110,00 · 3,75 a 5,6 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-4-embaixo.jpg · a folha rolada até Enviado, IOF e a linha do câmbio (“Informe o valor em US$ para ver o câmbio da remessa.”) · 5,6 a 6,6 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-5-enviado-6.jpg · Enviado US$ 2.000,00 e a linha “Câmbio efetivo R$ 5,0550 por US$ · US$ 2.000 custaram R$ 10.110,00” · 6,6 a 9,25 s (as fotos tecla a tecla deste campo, em que a linha passa por valores sem sentido, ficam fora do vídeo e fora da pasta telas/) (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-6-iof-5.jpg · IOF R$ 110,00 e “IOF 1,10%” na linha · 9,25 a 11,0 s (as fotos tecla a tecla do IOF também ficam fora do vídeo e da pasta) (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-7-pronta.jpg · a folha preenchida (sem salvar); a linha do câmbio, recortada e ampliada · 11,35 a 14,55 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-remessa-0-remessas.jpg e celular-remessa-1-sugestao.jpg · Remessas antes do toque em Nova remessa e a folha com a sugestão da última remessa (em euro); só para conferência, não entram no vídeo (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura, o texto de cada tela, os valores dos campos e a linha do câmbio a cada tecla",
     ],
 }

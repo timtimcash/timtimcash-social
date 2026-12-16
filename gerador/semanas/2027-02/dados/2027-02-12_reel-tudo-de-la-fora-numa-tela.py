@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Sexta 12/02/2027 · Reel "Tudo de lá fora, numa tela só" (investimento no exterior e produto: Remessas ao exterior no computador;
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 capa verde). Equipe fr. Versão de 20/10/2026, depois da revisão interna (três ajustes):
 1. conta de base com o saldo de 31/12/2026 informado em 29/01/2027 em "Editar fechamentos" (US$ 13.380 e € 2.014, câmbio vazio, como
    ensina o post de 27/01): o "Rendimento ano a ano" mostra 2026 com +3,2% e +420,00 em US$ e "falta o câmbio de 31/12" em reais, e
@@ -92,9 +93,9 @@ POST = {
          "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/ecf/taxas-de-cambio-incluindo-valor-do-dolar-para-fins-fiscais-irpj-AC-anteriores"),
     ],
     "telas": [
-        "telas/computador-remessas-dolar-pagina.png · Remessas ao exterior no computador, no dólar, página inteira (janela de 1440 × 2700 em escala 3; site build 2026-10-19.5, conta de base com o saldo de 31/12/2026 informado, relógio em 12/02/2027 10:00) · 0 a 16,5 s",
-        "telas/computador-remessas-euro-tela.png · a mesma página depois do clique em EUR (1440 × 900): € 2.018 na carteira hoje, +€ 18,00 (+0,9% em €), −R$ 105,13 (−0,9% em R$) · 16,5 a 17,8 s",
-        "telas/computador-remessas-dolar-tela.png e computador-remessas-euro-pagina.png · a tela do dólar em 1440 × 900 e a página inteira do euro (no euro, 2026 com +8,9% em € e “falta o câmbio de 31/12”) · conferência, não aparecem no vídeo",
+        "telas/computador-remessas-dolar-pagina.png · Remessas ao exterior no computador, no dólar, página inteira (janela de 1440 × 2700 em escala 3; site build 2026-12-14.4, conta de base com o saldo de 31/12/2026 informado, relógio em 12/02/2027 10:00) · 0 a 16,5 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/computador-remessas-euro-tela.png · a mesma página depois do clique em EUR (1440 × 900): € 2.018 na carteira hoje, +€ 18,00 (+0,9% em €), −R$ 105,13 (−0,9% em R$) · 16,5 a 17,8 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/computador-remessas-dolar-tela.png e computador-remessas-euro-pagina.png · a tela do dólar em 1440 × 900 e a página inteira do euro (no euro, 2026 com +8,9% em € e “falta o câmbio de 31/12”) · conferência, não aparecem no vídeo (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura (painéis, linhas e colunas das tabelas, botões), o tamanho da letra de cada número usado e o texto de cada tela, usados nos anéis, no ponteiro, na câmera e nos assert do roteiro",
     ],
 }

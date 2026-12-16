@@ -42,12 +42,12 @@ RES = [C[a]["trechos"]["texto"] for a in ARQ]
 assert RES[0].startswith("17 transações") and RES[1].startswith("11 transações") and RES[2].startswith("5 transações")
 assert all(r == "5 transações · 5 pagas · 0 pendentes · somam R$ 454,80 · 815 no histórico" for r in RES[2:]), RES
 assert C["trechos_alta"]["texto"] == RES[-1]
-assert "21 transações · 17 pagas · 4 pendentes · 815 no histórico" in C["celular-transacoes-busca-tocada.png"]["texto"]
+assert C["trechos_0"]["texto"] == "21 transações · 17 pagas · 4 pendentes · 815 no histórico"      # build 2026-12-14.4 (telas de 16/12/2026)
 LIN = C["linhas"]
 NOMES = ["Lanche no bloco de Carnaval", "Transporte no Carnaval", "Comida no Carnaval", "Ingresso de festa de Carnaval", "Fantasia de Carnaval"]
 VALS = ["48,00", "72,40", "64,50", "180,00", "89,90"]
 for l, n, v in zip(LIN, NOMES, VALS):
-    assert l[0].startswith("Editar Excluir " + n) and "· Carteira do Carnaval" in l[0] and l[0].endswith(f"−R$ {v} paga"), l
+    assert l[0].startswith("Editar Excluir " + n + " Carteira do Carnaval") and l[0].endswith(f"−R$ {v} paga"), l
 assert any(l[0] == "Carteira do Carnaval Dinheiro / Carteira · No total R$ 45,20" for l in C["linhas_contas"])
 
 # ---------------------------------------------------------------- caixas (px CSS do celular)
@@ -61,6 +61,7 @@ CONTAS_LIN = [c[1:] for c in C["contas_nas_linhas"] if c[1] > 0]
 assert len(CONTAS_LIN) == 5
 CART = [l for l in C["linhas_contas"] if l[0].startswith("Carteira do Carnaval")][0][1:]
 LETRAS = "carnaval"
+Y_LIN = round((LIN[0][2] + LIN[-1][2] + LIN[-1][4]) / 2)     # o meio das 5 linhas (1022 até 15/12/2026)
 
 # ---------------------------------------------------------------- tempos (s)
 SOBE = 2.75
@@ -167,7 +168,7 @@ poeAnel('aRes', {RES_BOX}, 18); poeAnel('aCart', {CART}, 6);
 poeToque('tqBusca', {TOQUE[0]}, {TOQUE[1]});
 for (let k=0;k<8;k++){{ const e = $('kp'+k); e.style.left = (CURSOR[k]*E)+'px'; e.style.top = ((CAMPO_Y - 47)*E)+'px'; }}
 // câmera: o campo de busca e o resumo (zoom 1,1); as 5 linhas (zoom 0,88); Contas e carteiras
-const CAM = [[0,0,195,515,1.15], [ALTA, ALTA+.85, 195, 1022, .88], [T4[0]-.06, T4[0]-.05, 195, 430, 1]];
+const CAM = [[0,0,195,515,1.15], [ALTA, ALTA+.85, 195, {Y_LIN}, .88], [T4[0]-.06, T4[0]-.05, 195, 430, 1]];
 function render(t){{
   // 1. gancho: as teclas de "carnaval", o recibo da folia e o total
   saiCima('g', t, SOBE);

@@ -32,11 +32,13 @@ SOBRA = ENVELOPE - FANTASIA
 assert SOBRA == D("410.10")
 assert any(l[0] == "Carteira do Carnaval Dinheiro / Carteira · No total R$ 410,10" for l in C["linhas_contas"]), C["linhas_contas"]
 LIN = C["linhas_carteira"]
-assert LIN[0][0] == "Editar Excluir Fantasia de Carnaval Lazer e hobbies · Carteira do Carnaval −R$ 89,90 paga"
-assert LIN[1][0] == "Editar Excluir Dinheiro para a folia Transf.Conta corrente → Carteira do Carnaval R$ 500,00"
+# build 2026-12-14.4 (telas refeitas em 16/12/2026): a conta vem antes da categoria
+assert LIN[0][0] == "Editar Excluir Fantasia de Carnaval Carteira do CarnavalLazer e hobbies −R$ 89,90 paga"
+assert LIN[1][0] == "Editar Excluir Dinheiro para a folia Conta corrente→Carteira do Carnaval Transf. R$ 500,00"
 _tx = C["celular-transacoes-so-carteira.png"]["texto"]
-assert "Saldo acumulado\nR$\n410\n,10" in _tx and "2 transações · 2 pagas · 0 pendentes" in _tx
+assert "Saldo acumulado\nR$\n410\n,10" in _tx and C["celular-transacoes-so-carteira.png"]["resumo"].startswith("2 transações · 2 pagas · 0 pendentes")
 _tr = C["celular-editar-transferencia.png"]["texto"]
+assert C["celular-editar-transferencia.png"]["valor"] == "500,00" and C["celular-editar-fantasia.png"]["valor"] == "89,90"
 for k in ["Editar transação", "Transferência", "500,00", "Já foi feita", "Afeta o saldo das duas contas agora", "De\n", "Conta corrente",
           "Para\n", "Carteira do Carnaval"]:
     assert k in _tr, k
@@ -58,6 +60,7 @@ PAGO_VIA = [PAGO_VIA[0] + 8, PAGO_VIA[1] + 3, PAGO_VIA[2] - 16, PAGO_VIA[3] - 6]
 F4 = C["celular-transacoes-so-carteira.png"]["caixas"]
 ROW_FANT, ROW_FOLIA = LIN[0][1:], LIN[1][1:]
 SALDO = uniao(F4["saldo"], F4["saldo_int"], F4["saldo_cts"], F4["saldo_em"])
+Y_FOLHA = round(560 + F2["titulo"][1] - 267.8)     # a folha Editar transação desceu 66 px no build 2026-12-14.4 (560 até 15/12/2026)
 
 # ---------------------------------------------------------------- tempos (s)
 SOBE = 2.75
@@ -136,7 +139,7 @@ const EY={EY}, EH={EH}, EY2={EY2};
 poeAnel('aCart', {CART}, 6); poeAnel('aTab', {TAB_TRANSF}, 8); poeAnel('aDePara', {DE_PARA}, 8); poeAnel('aFeita', {FEITA}, 8);
 poeAnel('aPago', {PAGO_VIA}, 8); poeAnel('aRowF', {ROW_FANT}, 4); poeAnel('aRowT', {ROW_FOLIA}, 4); poeAnel('aSaldo', {SALDO}, 18);
 // câmera: Contas e carteiras; as folhas de edição; a lista da carteira e o saldo
-const CAM = [[0,0,195,430,1], [T2[0]-.06, T2[0]-.05, 195, 560, 1], [T5[0]-.06, T5[0]-.05, 195, 740, 1], [T5[0]+1.15, T5[0]+1.6, 195, 400, 1]];
+const CAM = [[0,0,195,430,1], [T2[0]-.06, T2[0]-.05, 195, {Y_FOLHA}, 1], [T5[0]-.06, T5[0]-.05, 195, 740, 1], [T5[0]+1.15, T5[0]+1.6, 195, 400, 1]];
 function render(t){{
   // 1. gancho: R$ 500 entram no envelope, a aba fecha e o valor fica escrito nele
   saiCima('g', t, SOBE);

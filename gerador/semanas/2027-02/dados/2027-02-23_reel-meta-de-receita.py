@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Terça 23/02/2027 · Reel "Meta de receita" (produto: Orçamentos, metas de receita; capa verde). Equipe fs.
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Trocou de dia com "Nova remessa, câmbio na hora" a pedido da revisão (este era o de 25/02); capturado de novo com o relógio em 23/02.
 Vídeo, capa e prévia gerados por equipes/fs/reel_23.py (com assert nos textos lidos da tela e no cenário); telas capturadas por
 equipes/fs/captura_23.py no site build 2026-10-19.5, no celular (390 × 1000 em escala 3), relógio da página em 23/02/2027 10:00, numa
@@ -10,7 +11,7 @@ na conta principal, que nos outros posts de fevereiro tem "Receitas R$ 9.960". A
 exemplo só com a renda extra.", e a tela de Orçamentos mostra só a meta de receita ("Sem limites definidos" antes; "Sem limites de
 despesa" e o painel "Metas de receita" depois).
 Passo a passo real: Orçamentos ("Sem limites definidos") -> "Definir limites" -> janela "Definir orçamentos" ("Limite mensal de despesa e meta mensal de
-receita"), aba "Receitas" -> no campo de "Outras receitas", R$ 1.000,00 tecla a tecla ("META TOTAL POR MÊS · 1 categoria · R$ 1.000,00")
+receita"), aba "Receitas" -> no campo de "Outras receitas", R$ 1.000,00 tecla a tecla ("META TOTAL POR MÊS · 1 grupo · R$ 1.000,00")
 -> "Salvar" (aviso "Orçamentos salvos") -> painel "Metas de receita · Fevereiro 2027": "Outras receitas R$ 750 de R$ 1.000 · 75% ·
 Faltam R$ 250 para a meta" -> "+" -> "Receita" -> R$ 250,00 -> "Trab" -> a descrição já usada "Trabalho extra · Outras receitas · 2x"
 (traz a categoria) -> "Lançar receita" (aviso "Transação adicionada") -> "R$ 1.000 de R$ 1.000 · 100% · Meta cumprida".
@@ -71,12 +72,12 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-meta-1-orcamentos.jpg · Orçamentos de fevereiro de 2027, “Sem limites definidos” e o botão “Definir limites” (celular 390 × 1000 em escala 3, build 2026-10-19.5, conta de exemplo separada, só com a renda extra, relógio da página em 23/02/2027 10:00) · 3,0 a 3,9 s",
-        "telas/celular-meta-2-despesas.jpg e celular-meta-3-receitas.jpg · a janela “Definir orçamentos”, na aba Despesas e na aba Receitas · 3,9 a 5,95 s",
-        "telas/celular-meta-4-digita-1.jpg a celular-meta-4-digita-6.jpg · a meta de Outras receitas digitada tecla a tecla até R$ 1.000,00 (“META TOTAL POR MÊS · R$ 1.000,00”) · 5,95 a 7,75 s",
-        "telas/celular-meta-5-faltam.jpg e celular-meta-6-faltam-limpo.jpg · o painel “Metas de receita” com o aviso “Orçamentos salvos” e depois dele: R$ 750 de R$ 1.000, 75%, Faltam R$ 250 para a meta · 7,75 a 11,0 s",
-        "telas/celular-meta-7-receita.jpg, celular-meta-8-sugestao.jpg e celular-meta-9-preenchida.jpg · a Nova transação em Receita, R$ 250,00, “Trab” com a descrição já usada “Trabalho extra” e o formulário preenchido com Outras receitas · 11,0 a 13,1 s",
-        "telas/celular-meta-10-cumprida.jpg e celular-meta-11-cumprida-limpo.jpg · o painel com o aviso “Transação adicionada” e depois dele: R$ 1.000 de R$ 1.000, 100%, Meta cumprida · 13,1 a 16,35 s",
+        "telas/celular-meta-1-orcamentos.jpg · Orçamentos de fevereiro de 2027, “Sem limites definidos” e o botão “Definir limites” (celular 390 × 1000 em escala 3, build 2026-12-14.4, conta de exemplo separada, só com a renda extra, refeita, relógio da página em 23/02/2027 10:00) · 3,0 a 3,9 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-meta-2-despesas.jpg e celular-meta-3-receitas.jpg · a janela “Definir orçamentos”, na aba Despesas e na aba Receitas · 3,9 a 5,95 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-meta-4-digita-1.jpg a celular-meta-4-digita-6.jpg · a meta de Outras receitas digitada tecla a tecla até R$ 1.000,00 (“META TOTAL POR MÊS · R$ 1.000,00”) · 5,95 a 7,75 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-meta-5-faltam.jpg e celular-meta-6-faltam-limpo.jpg · o painel “Metas de receita” com o aviso “Orçamentos salvos” e depois dele: R$ 750 de R$ 1.000, 75%, Faltam R$ 250 para a meta · 7,75 a 11,0 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-meta-7-receita.jpg, celular-meta-8-sugestao.jpg e celular-meta-9-preenchida.jpg · a Nova transação em Receita, R$ 250,00, “Trab” com a descrição já usada “Trabalho extra” e o formulário preenchido com Outras receitas · 11,0 a 13,1 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-meta-10-cumprida.jpg e celular-meta-11-cumprida-limpo.jpg · o painel com o aviso “Transação adicionada” e depois dele: R$ 1.000 de R$ 1.000, 100%, Meta cumprida · 13,1 a 16,35 s (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura, o texto de cada tela, os avisos, o valor digitado e o cenário (a conta separada com as duas receitas de exemplo)",
     ],
 }

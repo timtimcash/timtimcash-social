@@ -2,12 +2,13 @@
 """Reel de 23/02/2027 (terça) · "Meta de receita" · capa verde · equipe fs.
 (Trocou de dia com "Nova remessa, câmbio na hora", a pedido da revisão: este era o de 25/02.)
 
-Telas reais: captura_23.py, build 2026-10-19.5, celular 390 × 1000 em escala 3, relógio da página em 23/02/2027 10:00, numa
-CONTA DE EXEMPLO SEPARADA (cenarios.py da cópia da equipe fs, cenário "renda", pedido da revisão): só uma "Conta corrente", sem
+Telas reais: build 2026-12-14.4 (refeitas em 16/12/2026; as de outubro eram do build 2026-10-19.5), celular
+390 × 1000 em escala 3, relógio da página em 23/02/2027 10:00, numa CONTA DE EXEMPLO SEPARADA (cenário "renda", pedido da revisão,
+refeito: o cenarios.py de outubro não foi guardado): só uma "Conta corrente", sem
 orçamentos e sem lançamentos da conta principal, com duas receitas de exemplo "Trabalho extra" em "Outras receitas", 12/02 R$ 450,00
 e 22/02 R$ 300,00 (R$ 750 no mês). Sem meta de receita antes da captura. A nota da tela diz "Conta de exemplo só com a renda extra."
 Passo a passo: Orçamentos ("Sem limites definidos") -> "Definir limites" -> aba "Receitas" -> "Outras receitas" R$ 1.000,00 ("META TOTAL POR MÊS ·
-1 categoria · R$ 1.000,00") -> "Salvar" ("Orçamentos salvos") -> painel "Metas de receita · Fevereiro 2027": "Outras receitas
+1 grupo · R$ 1.000,00"; no build novo a folha tem "Nível: Nos grupos") -> "Salvar" ("Orçamentos salvos") -> painel "Metas de receita · Fevereiro 2027": "Outras receitas
 R$ 750 de R$ 1.000 · 75% · Faltam R$ 250 para a meta" -> "+" -> "Receita" -> R$ 250,00 -> "Trab" -> a descrição já usada
 "Trabalho extra" (traz "Outras receitas") -> "Lançar receita" ("Transação adicionada") -> "R$ 1.000 de R$ 1.000 · 100% ·
 Meta cumprida". A receita de R$ 250 fica só na captura (o site falso descarta as gravações).
@@ -30,7 +31,7 @@ assert C["cenario"]["hoje"] == "2027-02-23" and C["cenario"]["renda"] == [["2027
 assert "Sem limites definidos" in C["celular-meta-1-orcamentos.jpg"]["texto"] and "Sem limites de despesa" in C["celular-meta-6-faltam-limpo.jpg"]["texto"]
 assert 450 + 300 == 750 and 750 + 250 == 1000
 assert [C[t[2]]["valor"] for t in C["teclas"]] == ["R$ 0,01", "R$ 0,10", "R$ 1,00", "R$ 10,00", "R$ 100,00", "R$ 1.000,00"]
-assert "META TOTAL POR MÊS\n1 categoria\nR$ 1.000,00" in C["celular-meta-4-digita-6.jpg"]["texto"]
+assert "META TOTAL POR MÊS\n1 grupo\nR$ 1.000,00" in C["celular-meta-4-digita-6.jpg"]["texto"]
 assert C["aviso_salvar"].startswith("Orçamentos salvos") and C["aviso_lancar"].startswith("Transação adicionada")
 M6, M11 = C["celular-meta-6-faltam-limpo.jpg"]["metas"], C["celular-meta-11-cumprida-limpo.jpg"]["metas"]
 assert M6["texto"] == "Metas de receita Fevereiro 2027 Editar metas Outras receitas R$ 750 de R$ 1.000 75% Faltam R$ 250 para a meta"

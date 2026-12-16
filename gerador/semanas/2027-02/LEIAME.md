@@ -43,3 +43,16 @@ Só mudou o que ficou diferente à vista; roteiro, tempos, capa e trilha dos Ree
 - 22/02: slide 6 (o cabeçalho de Transações com o resumo em linhas).
 - 24/02: slide 6 (Pendentes na conta só com as 3 dívidas, refeita a partir de variantes.py: os nomes inteiros, a parcela num selo).
 - 26/02: slides 2 a 6 (Visão geral em Ambos em linhas, Pendentes, Relatórios e Orçamentos). Recortes de Pendentes em 455 px.
+
+Reels (vídeo inteiro renderizado de novo com as telas novas; a capa publicada ficou; trilha e volume iguais, perto de -14 LUFS):
+- 03/02: "Top saídas" virou "Maiores despesas"; a câmera desce até Educação pela caixa nova.
+- 05/02: a folha Editar transação abre 66 px mais abaixo e as linhas trazem a conta antes da categoria; câmera recalculada.
+- 10/02: a busca fica ao lado do resumo e as linhas trazem a conta antes da categoria; câmera recalculada.
+- 12/02: na página do computador os painéis desceram 28 px, o câmbio médio tem 4 casas e a tabela não tem mais "Investido há"; enquadramentos recalculados.
+- 15/02: o cartão diz "Receitas", "Despesas" e "Guardou 19,7% da receita"; "Maiores despesas" com Alimentação (o Mercado entra ali);
+  o Resumo mensal cabe na largura e o arraste saiu. Títulos: "Guardou 19,7% da receita." e "Para onde foi: Maiores despesas.".
+- 20/02: o cenário da faxina foi refeito (os 9 Mercado da Vila de 2027 com "Sem categoria"). No build novo o Mercado é subcategoria de
+  Alimentação: o depois mostra "Alimentação · 2 subcategorias R$ 5.090,00 27%" (9 categorias). Legenda e texto alternativo ajustados.
+- 23/02: a conta separada só com a renda extra foi refeita; a folha de orçamentos tem "Nível: Nos grupos" e o total diz "1 grupo".
+- 25/02: a folha da Nova remessa não troca a instituição ao trocar o Para: "Corretora no exterior" é digitada. Enviado e IOF ficaram mais altos.
+- 27/02: janela de 390 × 1100 (a faixa "Você está em março de 2027" empurra a lista); linhas com a conta antes da categoria.

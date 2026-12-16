@@ -1,15 +1,17 @@
 # -*- coding: utf-8 -*-
 """Reel de 20/02/2027 (sábado) · "Faxina de sábado" · capa tinta · equipe fs.
 
-Telas reais: captura_20.py, build 2026-10-19.5, celular 390 × 1000 em escala 3, relógio da página em 20/02/2027 10:00, numa
-cópia da conta (cenarios.py da cópia da equipe fs, cenário "faxina"): os 9 lançamentos "Mercado da Vila" de janeiro e fevereiro
-de 2027 (R$ 3.512,40) estão "Sem categoria", como chegam de um extrato .ofx quando o nome não é reconhecido. Depois da faxina
-na tela, a conta fica exatamente como a de base (os números do "depois" são os da conta de base em 20/02).
-Passo a passo (Ano 2027): Visão geral "Por categoria" (antes: "Sem categoria R$ 3.512,40 18%", 11 categorias, despesas de
+Telas reais: build 2026-12-14.4 (refeitas em 16/12/2026; as de outubro eram do build 2026-10-19.5), celular
+390 × 1000 em escala 3, relógio da página em 20/02/2027 10:00, numa variante da conta de base (cenário "faxina", refeito: o
+cenarios.py de outubro não foi guardado): os 9 lançamentos "Mercado da Vila" de janeiro e fevereiro de 2027 (R$ 3.512,40) estão
+"Sem categoria", como chegam de um extrato .ofx quando o nome não é reconhecido. Depois da faxina na tela, a conta fica exatamente
+como a de base (os números do "depois" são os da conta de base em 20/02).
+Passo a passo (Ano 2027): Visão geral "Por categoria" (antes: "Sem categoria R$ 3.512,40 18%", 10 categorias, despesas de
 R$ 19.005,50) -> Transações -> busca "mercado da vila" ("9 transações · 9 pagas · 0 pendentes · somam R$ 3.512,40") ->
 "Agir sobre as 9 filtradas" -> "Recategorizar todas" -> "merc" no seletor -> "Mercado" -> aviso "9 transações atualizadas
-para "Mercado"" -> "Por categoria" (depois: "Mercado R$ 3.897,50 21%", 10 categorias, as mesmas despesas de R$ 19.005,50).
-Conta: Mercado = R$ 3.512,40 (Mercado da Vila) + R$ 385,10 (Hortifruti do Bairro, 21/01 R$ 196,70 e 17/02 R$ 188,40).
+para “Mercado”" -> "Por categoria" (depois: no build novo Mercado é subcategoria de Alimentação, e a linha é "Alimentação
+2 subcategorias R$ 5.090,00 27%", 9 categorias, as mesmas despesas de R$ 19.005,50).
+Conta: Alimentação = R$ 3.512,40 (Mercado da Vila) + R$ 1.577,60 (o que já estava em Alimentação antes da faxina).
 
 python3 reel_20.py  |  REEL_PREVIA="0 0.5 1 3 6 10 14 18" python3 reel_20.py
 """
@@ -29,23 +31,24 @@ def tela(n): return os.path.join(TELAS, n)
 MDV = [(d, D(str(v))) for d, v in C["cenario"]["sem_categoria"]]
 assert len(MDV) == 9 and sum(v for _, v in MDV) == D("3512.40")
 antes, depois = C["celular-faxina-1-por-categoria-antes.jpg"], C["celular-faxina-8-por-categoria-depois.jpg"]
-assert "R$ 19.005,50\n11 categorias" in antes["texto"] and "R$ 19.005,50\n10 categorias" in depois["texto"]
+assert "R$ 19.005,50\n10 categorias" in antes["texto"] and "R$ 19.005,50\n9 categorias" in depois["texto"]
 assert antes["porcat"]["linhas"]["Sem categoria"][1] == "Sem categoria R$ 3.512,40 18%"
-assert depois["porcat"]["linhas"]["Mercado"][1] == "Mercado R$ 3.897,50 21%"
-assert D("3512.40") + D("196.70") + D("188.40") == D("3897.50")
+assert depois["porcat"]["linhas"]["Alimentação"][1] == "Alimentação 2 subcategorias R$ 5.090,00 27%"
+assert antes["porcat"]["linhas"]["Alimentação"][1] == "Alimentação 2 subcategorias R$ 1.577,60 8%"
+assert D("3512.40") + D("1577.60") == D("5090.00")
 b15 = C["celular-faxina-3-busca-15.jpg"]
-assert "9 transações · 9 pagas · 0 pendentes · somam R$ 3.512,40 · 823 no histórico" in b15["texto"].replace("\n", " ")
+assert b15["resumo_txt"] == "9 transações · 9 pagas · 0 pendentes · somam R$ 3.512,40 · 823 no histórico"
 assert "Agir sobre as 9 filtradas" in b15["texto"].replace("\n", " ")
-assert all("Mercado da Vila Sem categoria · Conta corrente" in r[1] for r in b15["lista"][:3]), b15["lista"][:3]
-assert C["aviso"] == 'Mercado"\nDesfazer'.join(['9 transações atualizadas para "', '']) or C["aviso"].startswith('9 transações atualizadas para "Mercado"')
-assert all("Mercado da Vila Mercado · Conta corrente" in r[1] for r in C["celular-faxina-7-lista.jpg"]["lista"][:2])
+assert all("Mercado da Vila Conta correnteSem categoria" in r[1] for r in b15["lista"][:3]), b15["lista"][:3]
+assert C["aviso"] == "9 transações atualizadas para “Mercado”\nDesfazer"
+assert all("Mercado da Vila Conta correnteMercado" in r[1] for r in C["celular-faxina-7-lista.jpg"]["lista"][:2])
 assert "Ano 2027" in C["celular-faxina-2-transacoes.jpg"]["texto"] and "Feb 20 2027" in C["relogio"]
 
 # ---------------------------------------------------------------- caixas (px CSS do celular)
 R0 = antes["rolagem"]
 def pagina_para_tela(b, rol): return [b[0], round(b[1] - rol, 1), b[2], b[3]]
 SEMCAT = pagina_para_tela(antes["porcat"]["linhas"]["Sem categoria"][0], R0)
-MERC = pagina_para_tela(depois["porcat"]["linhas"]["Mercado"][0], depois["rolagem"])
+MERC = pagina_para_tela(depois["porcat"]["linhas"]["Alimentação"][0], depois["rolagem"])
 ROSCA = pagina_para_tela(antes["porcat"]["canvas"], R0)
 BUSCA = b15["busca"]
 RESUMO = b15["resumo"]
@@ -159,9 +162,9 @@ const TQ_BUSCA={TQ_BUSCA}, TQ_RECAT={TQ_RECAT}, TQ_MERC={TQ_MERC}, TR={TR}, IDS=
 poeAnel('aResumo', {folga(RESUMO, 4)}, 6); poeAnel('aFaixa', {folga(FAIXA, 4)}, 6); poeAnel('aAviso', {folga(AVISO, 2)}, 6);
 poeAnel('aLinha', {folga(PRIMEIRA, 1)}, 6); poeAnel('aSem', {folga(SEMCAT, 3)}, 6); poeAnel('aMerc', {folga(MERC, 3)}, 6);
 poeToque('tqBusca', {BUSCA[0] + 60}, {BUSCA[1] + BUSCA[3] / 2}); poeToque('tqRecat', ...{centro(RECAT)}); poeToque('tqMerc', ...{centro(ITEM_MERC)});
-// câmera: [_, _, fx, fy, zoom] em px CSS do celular
+// câmera: [_, _, fx, fy, zoom] em px CSS do celular (no build novo a rosca encosta no topo do canvas: 20 px acima do de outubro)
 const CAM = [[0,0,195,410,1], [3.2,3.21,195,410,1], [4.75,5.15,195,470,.88], [5.6,5.95,195,560,1], [6.3,6.6,195,260,1], [6.95,7.2,195,750,1],
-             [7.45,7.8,195,700,1], [9.0,9.3,195,620,1], [10.15,10.16,195,{round(ROSCA[1] + 270, 1)},1]];
+             [7.45,7.8,195,700,1], [9.0,9.3,195,620,1], [10.15,10.16,195,{round(ROSCA[1] + 250, 1)},1]];
 function render(t){{
   // 1. gancho: os 9 lançamentos bagunçados se arrumam e ganham a categoria
   saiCima('g', t, H_SAI);

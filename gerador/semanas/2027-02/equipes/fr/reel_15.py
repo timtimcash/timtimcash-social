@@ -30,9 +30,11 @@ assert GUARDOU == D("25012.76")
 PCT = (GUARDOU / ENTROU * 100).quantize(D("0.1"))
 assert PCT == D("19.7")
 TX = C["celular-fluxo-12-meses-alta.png"]["texto"]
-for k in ["Resultado · 1 mar 2026 - 28 fev 2027", "até 15/02", "R$\n25.012\n,76", "Guardou 19,7% do que entrou", "Entrou\nR$\n127.253\n,36\n15 recebidas",
-          "Saiu\nR$\n102.240\n,60\n307 pagas", "80% saiu", "Fluxo detalhado", "Mar/26 a Fev/27 · 12 meses", "Top entradas", "Top saídas",
-          "Casa\nR$ 29.836,80 29%", "Mercado\nR$ 19.522,42 19%", "Educação\nR$ 18.626,00 18%", "Resumo mensal"]:
+# build 2026-12-14.4 (telas refeitas em 16/12/2026): Receitas e Despesas no cartão, "da receita", Maiores receitas e Maiores despesas,
+# Mercado dentro de Alimentação (2 subcategorias) e o Resumo mensal inteiro na largura do celular (sem arrastar)
+for k in ["Resultado · 1 mar 2026 a 28 fev 2027", "até 15/02", "R$\n25.012\n,76", "Guardou 19,7% da receita", "Receitas\nR$\n127.253\n,36\n15 recebidas",
+          "Despesas\nR$\n102.240\n,60\n307 pagas", "80% despesas", "Fluxo detalhado", "Mar/26 a Fev/27 · 12 meses", "Maiores receitas", "Maiores despesas",
+          "Casa\nR$ 29.836,80 29%", "Alimentação\n2 subcategorias\nR$ 26.797,32 26%", "Educação\nR$ 18.626,00 18%", "Resumo mensal"]:
     assert k in TX, k
 TAB = {l[0].split(" R$")[0]: l for l in C["linhas_tabela"]}
 assert TAB["TOTAL DO PERÍODO"][0] == "TOTAL DO PERÍODO R$ 127.253,36 −R$ 102.240,60 R$ 25.012,76 R$ 115.627,76"
@@ -46,17 +48,22 @@ assert sum(e for _, e, _ in MESES) == ENTROU and sum(s for _, _, s in MESES) == 
 CA = C["celular-periodo-12-meses.png"]["caixas"]
 DE_ATE = uniao(CA["de"], CA["ate"])
 APLICAR = CA["aplicar"]
-PER = C["trechos_periodo"]["1 mar 2026 - 28 fev 2027"][0]
-GUARD = uniao(*C["trechos_cartao"]["Guardou [\\d,]+% do que entrou"])
+PER = C["trechos_periodo"]["1 mar 2026 a 28 fev 2027"][0]
+GUARD = uniao(*C["trechos_cartao"]["Guardou [\\d,]+% da receita"])
 RESULT = uniao(*C["trechos_resultado"]["R\\$ ?25\\.012 ?,76"])
 CX = C["celular-fluxo-12-meses-alta.png"]["caixas"]
 BARRA = [33, CX["barra"][1] - 3, 324, CX["barra"][3] + 6]
 ENT_SAI = [31, CX["entrou"][1] - 4, 328, 64]
 GRAF = uniao(CX["canvas"], CX["legenda_rec"])
 TOPS = {l[0].split(" R$")[0]: l[1:] for l in C["linhas_top"]}
-TOP3 = uniao(TOPS["Casa"], TOPS["Mercado"], TOPS["Educação"])
+TOP3 = uniao(TOPS["Casa"], TOPS["Alimentação 2 subcategorias"], TOPS["Educação"])
+# câmera: os mesmos enquadramentos de outubro, medidos nas caixas novas (720, 1430, 1930 e 2400 até 15/12/2026)
+Y_GRAF = round(720 + CX["canvas"][1] - 605.5)
+Y_TOP = round((TOPS["Casa"][1] + TOPS["Educação"][1] + TOPS["Educação"][3]) / 2 + 32.5)
+Y_RES = round(1930 + CX["resumo_mensal"][1] - 1641.5)
+Y_TOT = round(2400 + TAB["TOTAL DO PERÍODO"][2] - 2524.5)
 TOTAL = [15, TAB["TOTAL DO PERÍODO"][2], 360, TAB["TOTAL DO PERÍODO"][4]]
-CAB = TAB["MÊS ENTRADAS SAÍDAS RESULTADO SALDO"] if "MÊS ENTRADAS SAÍDAS RESULTADO SALDO" in TAB else None
+CAB = TAB.get("MÊS RECEITAS DESPESAS RESULTADO SALDO")
 
 # ---------------------------------------------------------------- tempos (s)
 SOBE = 2.75
@@ -126,9 +133,9 @@ fb = "".join(f'<i class="fb" id="fb{j}" style="left:{X_HOJE + 16 + j * PASSO6}px
 CORPO = f"""
 <div class="cena papel" id="tl">
   <div class="tit" id="t1">Em <b>Fluxo</b>, os últimos 12 meses.</div>
-  <div class="tit" id="t2"><b>Guardou 19,7%</b> do que entrou.</div>
+  <div class="tit" id="t2"><b>Guardou 19,7%</b> da receita.</div>
   <div class="tit" id="t3">Mês a mês: <b>receitas, despesas</b> e o resultado.</div>
-  <div class="tit" id="t4">Para onde foi: <b>Top saídas</b>.</div>
+  <div class="tit" id="t4">Para onde foi: <b>Maiores despesas</b>.</div>
   <div class="tit" id="t5">E o <b>Resumo mensal</b>, mês a mês.</div>
   <div class="nota" id="nota">{K.NOTA}</div>
   <div class="janela" id="janela">{camadas("tela", IMGS, EXTRA)}</div>
@@ -162,8 +169,8 @@ poeAnel('aDeAte', {DE_ATE}, 8); poeAnel('aPer', {PER}, 14); poeAnel('aGuard', {G
 poeAnel('aGraf', {GRAF}, 8); poeAnel('aTop', {TOP3}, 8); poeAnel('aTotal', {TOTAL}, 4);
 poeToque('tqApl', ...{centro(APLICAR)});
 // câmera: o calendário; o cartão do período; o gráfico; Top saídas; o Resumo mensal
-const CAM = [[0,0,195,505,1], [TQ_APL+.19, TQ_APL+.2, 195, 250, 1], [T3[0]-.1, T3[0]+.7, 195, 720, 1],
-             [T4[0]-.1, T4[0]+.7, 195, 1430, 1], [T5[0]-.1, T5[0]+.7, 195, 1930, 1], [ARRASTO+.6, ARRASTO+1.2, 195, 2400, 1]];
+const CAM = [[0,0,195,505,1], [TQ_APL+.19, TQ_APL+.2, 195, 250, 1], [T3[0]-.1, T3[0]+.7, 195, {Y_GRAF}, 1],
+             [T4[0]-.1, T4[0]+.7, 195, {Y_TOP}, 1], [T5[0]-.1, T5[0]+.7, 195, {Y_RES}, 1], [ARRASTO+.6, ARRASTO+1.2, 195, {Y_TOT}, 1]];
 function render(t){{
   // 1. gancho: os três números chegam e a barra se divide
   saiCima('g', t, SOBE);
@@ -185,11 +192,8 @@ function render(t){{
   anel('aDeAte', t, T1[0]+.35, TQ_APL-.1); toque('tqApl', t, TQ_APL); anel('aPer', t, TQ_APL+.55, T1[1]);
   anel('aGuard', t, T2[0]+.3, T2[0]+1.35); anel('aBarra', t, T2[0]+1.35, T2[1]);
   anel('aGraf', t, T3[0]+.85, T3[1]); anel('aTop', t, T4[0]+.85, T4[1]); anel('aTotal', t, ARRASTO+1.15, J_SAI);
-  // o dedo arrasta a tabela para o lado (revela Resultado e Saldo)
-  {{ const tq = $('t_tqArr'), on = $('o_tqArr'); const p = prog(t, ARRASTO, ARRASTO+.45); const y = 2000;
-    const x = 320 - 220*p; tq.style.left = (x*E)+'px'; tq.style.top = (y*E)+'px'; on.style.opacity = 0;
-    tq.style.opacity = (t >= ARRASTO-.15 && t < ARRASTO+.7) ? Math.min(lin(t, ARRASTO-.15, ARRASTO), 1 - lin(t, ARRASTO+.5, ARRASTO+.7)) : 0;
-    tq.style.transform = `scale(${{t >= ARRASTO && t < ARRASTO+.5 ? .86 : 1}})`; }}
+  // build 2026-12-14.4: o Resumo mensal cabe inteiro na largura do celular; sem arrastar, a câmera só desce até o total
+  {{ $('t_tqArr').style.opacity = 0; $('o_tqArr').style.opacity = 0; }}
   // 3. fecho: o que já aconteceu (Fluxo) e o que vem (Simulação futura)
   titulo('t6', t, T6, FIM+.4);
   const lo = prog(t, T6+.1, T6+.45); $('lt').style.opacity = lo;

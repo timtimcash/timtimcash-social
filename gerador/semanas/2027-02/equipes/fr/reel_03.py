@@ -38,7 +38,8 @@ TR = C["trechos"]
 assert TR["texto"] == "14 transações · 3 pagas · 11 pendentes · somam R$ 18.626,00 · 804 no histórico", TR["texto"]
 LIN = C["linhas"]
 assert len(LIN) == 14
-assert sum(1 for l in LIN if l[0].startswith("Editar Excluir Escola Fixa") and l[0].endswith("−R$ 1.450,00 pendente")) == 11
+# build 2026-12-14.4 (telas refeitas em 16/12/2026): a conta vem antes de "Fixa" e da categoria
+assert sum(1 for l in LIN if l[0].startswith("Editar Excluir Escola Conta corrente Fixa") and l[0].endswith("−R$ 1.450,00 pendente")) == 11
 assert any(l[0].startswith("Editar Excluir Material escolar") and l[0].endswith("−R$ 940,00 paga") for l in LIN)
 assert any(l[0].startswith("Editar Excluir Uniforme escolar") and l[0].endswith("−R$ 286,00 paga") for l in LIN)
 assert "Ano 2027" in C["celular-transacoes-educacao-ano-2027-alta.png"]["texto"]
@@ -56,6 +57,7 @@ EDU = CATS["Educação"][1:]
 SOMA_KEY = [k for k in TR if k.startswith("somam")][0]
 RES = uniao(*TR["14 transações"], *TR["3 pagas"], *TR["11 pendentes"], *TR[SOMA_KEY])
 ROW1 = LIN[0][1:]                      # Escola de dezembro, Fixa, pendente
+Y_EDU = round(EDU[1] + EDU[3] / 2 + 21)  # a câmera em Educação, nos Maiores despesas (2430 até 15/12/2026)
 
 # ---------------------------------------------------------------- tempos (s)
 SOBE = 2.75                            # o gancho (tinta) sobe e revela a tela real
@@ -176,7 +178,7 @@ poeToque('tqPrev', ...{centro(PREV)}); poeToque('tqMes', ...{centro(MES)}); poeT
 poeToque('tqApl', ...{centro(APLICAR)}); poeToque('tqEdu', ...{centro(EDU)});
 // câmera (px CSS do celular no centro da janela)
 const CAM = [[0,0,195,250,1], [TQ_MES+.15, TQ_MES+.5, 195, 490, 1], [TQ_APL+.2, TQ_APL+.55, 195, 250, 1],
-             [T2[0]-.1, T2[0]+.85, 195, 2430, 1], [TQ_EDU+.19, TQ_EDU+.2, 195, 540, 1], [T4[0]-.05, T4[0]+.85, 195, 900, 1],
+             [T2[0]-.1, T2[0]+.85, 195, {Y_EDU}, 1], [TQ_EDU+.19, TQ_EDU+.2, 195, 540, 1], [T4[0]-.05, T4[0]+.85, 195, 900, 1],
              [T4[0]+.95, J_SAI+.3, 195, 1010, 1]];
 // gancho: cada mês acende uma coluna (escola) e janeiro ganha material e uniforme; o contador soma as colunas
 const GA = i => -0.45 + 0.045*i;

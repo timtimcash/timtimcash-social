@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Quarta 10/02/2027 · Reel "Quanto custou o seu Carnaval?" (Carnaval e produto: busca de Transações e Contas e carteiras; capa tinta).
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Equipe fr. Segundo da dupla com o Reel de 05/02 ("O envelope do Carnaval"): o mesmo envelope desenhado, agora depois da folia.
 Vídeo, capa e prévia gerados por equipes/fr/reel_10.py (assert nos números lidos da tela); telas capturadas por
 equipes/fr/captura_10.py no site build 2026-10-19.5, na conta de base (J/base_app, sem mudança), no celular (390 px em escala 3),
@@ -7,7 +8,7 @@ relógio da página em 10/02/2027 10:00, tudo pela interface:
 - Transações (Fevereiro 2027): toque na busca e "carnaval" digitado letra a letra, uma foto real depois de cada letra. O resumo muda a
   cada letra: antes, "21 transações · 17 pagas · 4 pendentes · 815 no histórico"; "c", 17 transações (R$ 7.668,00); "ca", 11
   (R$ 6.535,80); "car" em diante, "5 transações · 5 pagas · 0 pendentes · somam R$ 454,80 · 815 no histórico". As 5 linhas trazem
-  "· Carteira do Carnaval": lanche no bloco R$ 48,00 (09/02), transporte R$ 72,40 (08/02), comida R$ 64,50 (07/02), ingresso de festa
+  "Carteira do Carnaval": lanche no bloco R$ 48,00 (09/02), transporte R$ 72,40 (08/02), comida R$ 64,50 (07/02), ingresso de festa
   R$ 180,00 (06/02) e fantasia R$ 89,90 (04/02);
 - Menu › "Contas e carteiras": "Carteira do Carnaval · Dinheiro / Carteira · No total · R$ 45,20".
 Conta: 89,90 + 180,00 + 64,50 + 72,40 + 48,00 = 454,80; 500,00 − 454,80 = 45,20.
@@ -37,7 +38,7 @@ POST = {
         "0 a 2,8 s · Gancho (verde suave) · DEPOIS DO CARNAVAL · Quanto custou o seu Carnaval? · Desde o primeiro quadro, as teclas c, a, r, n, a, v, a, l se apertam uma a uma, um recibo imprime os 5 gastos (04/02 Fantasia 89,90; 06/02 Ingresso da festa 180,00; 07/02 Comida 64,50; 08/02 Transporte 72,40; 09/02 Lanche no bloco 48,00) e o total sobe até R$ 454,80 (em 0,5 s); “5 gastos com “carnaval””.",
         "2,9 a 5,0 s · Em Transações, busque “carnaval”. · Tela real de Transações no celular (10/02/2027): toque na busca e “carnaval” digitado letra a letra (uma foto real por letra), com uma tecla desenhada que salta sobre cada letra; o resumo encolhe de 21 para 17, 11 e 5 transações. · Nota: Tela real do timtimcash, com dados de exemplo.",
         "5,1 a 7,1 s · 5 gastos, que somam R$ 454,80. · Anel em “5 transações · 5 pagas · 0 pendentes · somam R$ 454,80”.",
-        "7,3 a 9,5 s · Todos pagos com a Carteira do Carnaval. · A lista desce pelas 5 linhas; um anel em cada “· Carteira do Carnaval”.",
+        "7,3 a 9,5 s · Todos pagos com a Carteira do Carnaval. · A lista desce pelas 5 linhas; um anel em cada “Carteira do Carnaval”.",
         "9,6 a 11,8 s · Na carteira, sobraram R$ 45,20. · Tela real de Contas e carteiras; anel em “Carteira do Carnaval · Dinheiro / Carteira · R$ 45,20”.",
         "12,0 a 15,1 s · O envelope segurou o Carnaval. · O mesmo envelope do Reel de 05/02: os 5 gastos saem dele em pílulas (−R$ 89,90, −R$ 180,00, −R$ 64,50, −R$ 72,40, −R$ 48,00) e o valor vai de R$ 500,00 a R$ 45,20; embaixo, “R$ 500 − R$ 454,80 = R$ 45,20”.",
         "15,1 a 17,9 s · Fechamento (verde) · Transações no timtimcash · Acesse pelo navegador, no computador ou no celular. · Link na bio.",
@@ -68,10 +69,10 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-transacoes-fevereiro.png e celular-transacoes-busca-tocada.png · Transações no celular, Fevereiro 2027 (site build 2026-10-19.5, conta de base, relógio em 10/02/2027 10:00), antes e depois do toque na busca: 21 transações · 17 pagas · 4 pendentes · 815 no histórico · 2,9 a 3,8 s",
-        "telas/celular-transacoes-digitando-01.png a celular-transacoes-digitando-08.png · a busca letra a letra, de c a carnaval (17, 11 e depois 5 transações) · 3,8 a 7,2 s",
-        "telas/celular-transacoes-busca-carnaval-alta.png · a mesma tela com carnaval, numa janela alta: as 5 linhas, todas com Carteira do Carnaval · 7,2 a 9,6 s",
-        "telas/celular-contas-e-carteiras.png · Contas e carteiras, aberta pelo menu: Carteira do Carnaval, R$ 45,20 · 9,6 a 11,8 s",
+        "telas/celular-transacoes-fevereiro.png e celular-transacoes-busca-tocada.png · Transações no celular, Fevereiro 2027 (site build 2026-12-14.4, conta de base, relógio em 10/02/2027 10:00), antes e depois do toque na busca: 21 transações · 17 pagas · 4 pendentes · 815 no histórico · 2,9 a 3,8 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-transacoes-digitando-01.png a celular-transacoes-digitando-08.png · a busca letra a letra, de c a carnaval (17, 11 e depois 5 transações) · 3,8 a 7,2 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-transacoes-busca-carnaval-alta.png · a mesma tela com carnaval, numa janela alta: as 5 linhas, todas com Carteira do Carnaval · 7,2 a 9,6 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-contas-e-carteiras.png · Contas e carteiras, aberta pelo menu: Carteira do Carnaval, R$ 45,20 · 9,6 a 11,8 s (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura (o campo de busca, a posição de cada letra, o resumo, as linhas) e o texto de cada tela, usados nos anéis, nas teclas e nos assert do roteiro",
     ],
 }

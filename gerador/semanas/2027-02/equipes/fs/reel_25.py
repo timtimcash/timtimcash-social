@@ -2,8 +2,9 @@
 """Reel de 25/02/2027 (quinta) · "Nova remessa: o câmbio na hora" · capa tinta · equipe fs.
 (Trocou de dia com "Meta de receita", a pedido da revisão: este era o de 23/02.)
 
-Telas reais: captura_25.py, build 2026-10-19.5, celular 390 × 1000 em escala 3, relógio da página em 25/02/2027 10:00, cópia da
-conta (estado.py igual ao da base). A remessa NÃO é salva (no fim, "Cancelar"): nada muda na conta.
+Telas reais: build 2026-12-14.4 (refeitas em 16/12/2026; as de outubro eram do build 2026-10-19.5), celular 390 × 1000 em escala 3,
+relógio da página em 25/02/2027 10:00, a conta de base. No build novo a Instituição não acompanha o Para: é digitada (Corretora no
+exterior), e as linhas Enviado e IOF ficaram mais altas (o subtítulo quebra em duas linhas). A remessa NÃO é salva (no fim, "Cancelar"): nada muda na conta.
 "Nova remessa" em dólar (Conta corrente -> Corretora no exterior, Estados Unidos) com valores de EXEMPLO, redondos, digitados tecla
 a tecla: Valor (o total debitado) R$ 10.110,00, Enviado US$ 2.000,00 e IOF R$ 110,00 (o do comprovante). A linha do site muda a
 cada tecla (com valores de passagem, como "R$ 505500,0000 por US$" com US$ 0,02) e termina em "Câmbio efetivo R$ 5,0550 por US$ ·
@@ -34,15 +35,16 @@ assert (TOTAL / USD).quantize(D("0.0001")) == D("5.0550")
 assert TOTAL - IOF == D("10000.00") == USD * D("5.00")
 assert (IOF / (TOTAL - IOF) * 100).quantize(D("0.01")) == D("1.10")
 LINHA = "Câmbio efetivo R$ 5,0550 por US$ · IOF 1,10% · US$ 2.000 custaram R$ 10.110,00"
+def _n(t): return t.replace("\n", " ").replace("\xa0", " ")
 v7 = C["celular-remessa-7-pronta.jpg"]["valores"]
 assert v7["valor"] == "10.110,00" and v7["enviado"] == "2.000,00" and v7["iof"] == "110,00" and v7["inst"] == "Corretora no exterior"
-assert v7["deriva"].replace("\n", " ") == LINHA
+assert _n(v7["deriva"]) == LINHA
 assert "De\nConta corrente\nPara\nCorretora no exterior" in C["celular-remessa-2-dolar.jpg"]["texto"] and "Estados Unidos" in C["celular-remessa-2-dolar.jpg"]["texto"]
 assert "Hoje 25/02" in C["celular-remessa-2-dolar.jpg"]["texto"] and "US$" in C["celular-remessa-2-dolar.jpg"]["texto"]
 assert C["salvou"] == 4 and "Feb 25 2027" in C["relogio"]          # as 4 remessas da conta; a de exemplo não foi salva
-ENV = [C[t[2]]["valores"]["deriva"].replace("\n", " ") for t in C["teclas"] if t[0] == "enviado"]
+ENV = [_n(C[t[2]]["valores"]["deriva"]) for t in C["teclas"] if t[0] == "enviado"]
 assert ENV[-1] == "Câmbio efetivo R$ 5,0550 por US$ · US$ 2.000 custaram R$ 10.110,00" and ENV[0].startswith("Câmbio efetivo R$ 505500,0000")
-IOFS = [C[t[2]]["valores"]["deriva"].replace("\n", " ") for t in C["teclas"] if t[0] == "iof"]
+IOFS = [_n(C[t[2]]["valores"]["deriva"]) for t in C["teclas"] if t[0] == "iof"]
 assert IOFS[-1] == LINHA
 
 # ---------------------------------------------------------------- caixas (px CSS do celular)

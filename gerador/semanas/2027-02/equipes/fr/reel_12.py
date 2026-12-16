@@ -43,8 +43,9 @@ for k in ["US$13.450 na carteira hoje", "+US$ 1.450,00\n+12,1% em US$\n+R$ 7.942
     assert k in TU, k
 assert "CDI" not in TU and "Contra o" not in TU
 ANO = {l[0].split(" ")[0]: l for l in C["linhas_ano"]}
-assert ANO["2023"][0] == "2023 4.000,00 R$ 4,90 4.120,00 +6,5% +120,00 +3,8% +R$ 343,68"
-assert ANO["2024"][0] == "2024 8.000,00 R$ 5,05 12.480,00 +3,6% +360,00 +34,4% +R$ 16.928,73"
+# build 2026-12-14.4 (telas refeitas em 16/12/2026): o câmbio médio com 4 casas; a tabela das remessas sem a coluna "Investido há"
+assert ANO["2023"][0] == "2023 4.000,00 R$ 4,9000 4.120,00 +6,5% +120,00 +3,8% +R$ 343,68"
+assert ANO["2024"][0] == "2024 8.000,00 R$ 5,0500 12.480,00 +3,6% +360,00 +34,4% +R$ 16.928,73"
 assert ANO["2025"][0] == f"2025 {TRACO} {TRACO} 12.960,00 +3,9% +480,00 −7,7% −R$ 5.969,09"
 assert ANO["2026"][0] == f"2026 {TRACO} {TRACO} 13.380,00 +3,2% +420,00 falta o câmbio de 31/12", ANO["2026"]
 assert ANO["2027"][0].startswith("2027 até hoje") and ANO["2027"][0].endswith("falta o câmbio do ano anterior"), ANO["2027"]
@@ -83,10 +84,13 @@ JW, JH, JX, JY = 900, 920, 90, 680    # janela do computador no Reel
 # câmera: (fx, fy) em px CSS no centro da janela e s em px do Reel por px CSS
 HOOK0, HOOK1 = (720, 736, .625), (720, 1150, .625)
 TOPO = (534.5, 232, 2.2)
-CASC_C = (634, 578, 1.45)                # o painel inteiro, com a frase do site (como na versão aprovada)
+CASC_C = (634, 584, 1.45)                # o painel inteiro, com a frase do site (como na versão aprovada)
 CAMB_C = (1189, 592, 2.3)
-ANO_A, ANO_B = (494, 1512, 2.75), (1270, 1512, 2.75)
-REM_A, REM_B = (519, 2324, 2.5), (738, 2324, 2.5)
+# no build 2026-12-14.4 o ano a ano e as remessas desceram 28 px; as colunas das remessas foram para a direita (1512, 2324 e 738 até 15/12/2026)
+_DY = round(ANO["2023"][2] - 1455.3)
+ANO_A, ANO_B = (494, 1512 + _DY, 2.75), (1270, 1512 + _DY, 2.75)
+_DYR = round(TAB[0][2] - 2215.3)
+REM_A, REM_B = (519, 2324 + _DYR, 2.5), (round(LT["IOF"][0] + 8 - 180, 1), 2324 + _DYR, 2.5)
 
 
 def vista(c):
@@ -106,7 +110,7 @@ def fora(caixa, v):
 for c in [HOOK0, HOOK1, TOPO, CASC_C, CAMB_C, ANO_A, ANO_B, REM_A, REM_B]:
     assert fora(CUSTOS, vista(c)), (c, vista(c))
 # na tabela das remessas, a coluna IOF (texto a partir de x = 923) fica fora do recorte
-assert vista(REM_B)[0] + vista(REM_B)[2] <= 920
+assert vista(REM_B)[0] + vista(REM_B)[2] <= LT["IOF"][0] + 10     # o total do IOF (R$ 0,00) fica fora do quadro
 assert vista(ANO_A)[1] <= C["letra_ano"]["Rendimento ano a ano"][1] and vista(ANO_A)[1] + vista(ANO_A)[3] <= ANO["2027"][2] + 1
 for corte in (CORTE5, CORTE6):
     assert all(not (corte < k / 30 < corte + .01) for k in range(int(DUR * 30) + 1)), corte
@@ -126,7 +130,7 @@ for alvo, fonte, cam in FOCO:
 # (13 px) e os valores (11 px) no zoom 2,75: 35,8 e 30,3 px; datas (12 px) e câmbios (13 px) das remessas no zoom 2,5: 30 e 32,5 px
 assert 13 * ANO_B[2] >= 30 and 11 * ANO_B[2] >= 30 and 12 * REM_A[2] >= 30 and 13 * REM_B[2] >= 30
 # (a cascata fica no zoom da versão aprovada, 1,45: frase de 13 px com 18,9 px; o equilíbrio, 12 px, no zoom 2,3: 27,6 px)
-assert round(12 * CAMB_C[2], 2) >= 27.6 and dentro([997, 570, 384, 41], vista(CAMB_C)) and dentro([332, 705, 604, 72], vista(CASC_C))
+assert round(12 * CAMB_C[2], 2) >= 27.6 and dentro([997, EQUI[1] - 9, 384, 41], vista(CAMB_C)) and dentro([FRASE[0] - 7, FRASE[1] - 7, 604, 72], vista(CASC_C))
 
 IMGS = [("dU", tela("computador-remessas-dolar-pagina.png")), ("dE", tela("computador-remessas-euro-tela.png"))]
 SOBRE = K.aneis("aNum", "aPil", "aFrase", "aEqui", "aAnos", "aRem", "aNumE") + cursores("cur")

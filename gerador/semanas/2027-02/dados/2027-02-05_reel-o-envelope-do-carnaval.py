@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Sexta 05/02/2027 · Reel "O envelope do Carnaval" (Carnaval e produto: Contas e carteiras e transferência; capa verde). Equipe fr.
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Primeiro da dupla com o Reel de 10/02 ("Quanto custou o seu Carnaval?"): o mesmo envelope desenhado aparece nos dois vídeos e nas
 duas capas, antes da folia (R$ 500 entram) e depois (sobram R$ 45,20). Os sobretítulos dos ganchos são "Antes do Carnaval" e
 "Depois do Carnaval"; nenhum dos dois promete o outro post, para cada um funcionar sozinho.
@@ -73,11 +74,11 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-contas-e-carteiras.png · Contas e carteiras no celular, aberta pelo menu (site build 2026-10-19.5, conta de base, relógio em 05/02/2027 10:00): 5 contas, Carteira do Carnaval, Dinheiro / Carteira, No total, R$ 410,10 · 2,9 a 5,3 s",
-        "telas/celular-editar-transferencia.png · Editar transação da transferência Dinheiro para a folia: Transferência, R$ 500,00, Ontem 04/02, Já foi feita, De Conta corrente, Para Carteira do Carnaval (sem salvar) · 5,3 a 10,0 s",
-        "telas/celular-editar-fantasia.png · Editar transação da Fantasia de Carnaval: Despesa, R$ 89,90, Lazer e hobbies, Pago via Carteira do Carnaval (sem salvar) · 10,0 a 12,4 s",
-        "telas/celular-transacoes-so-carteira.png · Transações, Fevereiro 2027, só a Carteira do Carnaval (filtro de contas): a fantasia e a transferência; Saldo acumulado R$ 410,10 · 12,4 a 14,8 s",
-        "telas/celular-visao-geral.png, celular-menu.png, celular-transacoes-fevereiro.png e celular-filtro-so-carteira.png · os passos até essas telas (menu e filtro de contas) · conferência, não aparecem no vídeo",
+        "telas/celular-contas-e-carteiras.png · Contas e carteiras no celular, aberta pelo menu (site build 2026-12-14.4, conta de base, relógio em 05/02/2027 10:00): 5 contas, Carteira do Carnaval, Dinheiro / Carteira, No total, R$ 410,10 · 2,9 a 5,3 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-editar-transferencia.png · Editar transação da transferência Dinheiro para a folia: Transferência, R$ 500,00, Ontem 04/02, Já foi feita, De Conta corrente, Para Carteira do Carnaval (sem salvar) · 5,3 a 10,0 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-editar-fantasia.png · Editar transação da Fantasia de Carnaval: Despesa, R$ 89,90, Lazer e hobbies, Pago via Carteira do Carnaval (sem salvar) · 10,0 a 12,4 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-transacoes-so-carteira.png · Transações, Fevereiro 2027, só a Carteira do Carnaval (filtro de contas): a fantasia e a transferência; Saldo acumulado R$ 410,10 · 12,4 a 14,8 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-visao-geral.png, celular-menu.png, celular-transacoes-fevereiro.png e celular-filtro-so-carteira.png · os passos até essas telas (menu e filtro de contas) · conferência, não aparecem no vídeo (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura e o texto de cada tela, usados nos anéis e nos assert do roteiro",
     ],
 }

@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Quarta 03/02/2027 · Reel "O ano escolar numa conta" (volta às aulas e produto: modo Previsto da Visão geral; capa tinta). Equipe fr.
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Vídeo, capa e prévia gerados por equipes/fr/reel_03.py (assert nos números lidos da tela); telas capturadas por
 equipes/fr/captura_03.py no site build 2026-10-19.5, na conta de base (J/base_app, sem mudança), no celular (390 px em escala 3),
 relógio da página em 03/02/2027 10:00, tudo pela interface: Visão geral (Realizado, Fevereiro 2027) › toque em "Previsto" › toque no
-mês › "Ano atual" (o calendário mostra "1 jan 2027 a 31 dez 2027") › "Aplicar" › a página rola até "Top saídas": "Educação
+mês › "Ano atual" (o calendário mostra "1 jan 2027 a 31 dez 2027") › "Aplicar" › a página rola até "Maiores despesas": "Educação
 R$ 18.626,00 · 32%" › toque em "Educação" › Transações com a categoria e o Ano 2027: "14 transações · 3 pagas · 11 pendentes · somam
 R$ 18.626,00 · 804 no histórico".
 De onde vem cada número: escola R$ 1.450 todo dia 10, lançada como "Fixa" desde outubro de 2026 (em 2027, a de janeiro paga e as de
@@ -33,7 +34,7 @@ POST = {
         "Capa da grade (tinta) · VOLTA ÀS AULAS · O ano escolar numa conta. (“numa conta.” em menta) · 12 colunas de jan a dez (escola em coral; janeiro mais alto, com material e uniforme em âmbar) e “R$ 18.626” grande em menta.",
         "0 a 2,8 s · Gancho (tinta) · VOLTA ÀS AULAS · Quanto custa o ano escolar? · Desde o primeiro quadro, as 12 colunas sobem e o contador soma cada uma até R$ 18.626 (em 0,8 s); legenda: Escola, 12 × R$ 1.450; Material e uniforme, R$ 1.226.",
         "2,9 a 6,6 s · Na Visão geral, toque em Previsto e escolha 2027. · Tela real da Visão geral no celular (03/02/2027): toque em “Previsto”, toque no mês, “Ano atual” e “Aplicar”; anéis em “Ano 2027” e “Previsto”. · Nota: Tela real do timtimcash, com dados de exemplo.",
-        "6,8 a 9,2 s · Educação em 2027: R$ 18.626. · A página desce até “Top saídas”; anel em “Educação R$ 18.626,00 · 32%”.",
+        "6,8 a 9,2 s · Educação em 2027: R$ 18.626. · A página desce até “Maiores despesas”; anel em “Educação R$ 18.626,00 · 32%”.",
         "9,3 a 11,5 s · São 14 lançamentos: 3 pagos e 11 pendentes. · Toque em Educação: Transações com a categoria e o Ano 2027; anel em “14 transações · 3 pagas · 11 pendentes · somam R$ 18.626,00”.",
         "11,6 a 13,5 s · Previsto inclui o que já está contratado. · A lista desce pelas mensalidades “Escola · Fixa · pendente” de dezembro, novembro e outubro; anel na de dezembro.",
         "13,8 a 17,4 s · Por mês, R$ 1.552. · “R$ 18.626 ÷ 12 meses”: as 12 colunas se espalham por igual e a pílula “R$ 1.552 por mês” aparece; legenda: Mensalidade, R$ 1.450; Material e uniforme, + R$ 102 por mês.",
@@ -60,18 +61,18 @@ POST = {
     "alt": [
         "Reel de 20 segundos. Num fundo escuro, a pergunta Quanto custa o ano escolar?, com 12 colunas de janeiro a dezembro que sobem e um contador que "
         "soma até R$ 18.626: escola, 12 vezes R$ 1.450, e material e uniforme, R$ 1.226, em janeiro. Depois, telas reais do timtimcash no celular, com "
-        "dados de exemplo: na Visão geral, toques em Previsto, no mês, em Ano atual e em Aplicar; a página desce até Top saídas, com Educação em "
+        "dados de exemplo: na Visão geral, toques em Previsto, no mês, em Ano atual e em Aplicar; a página desce até Maiores despesas, com Educação em "
         "R$ 18.626,00. Um toque em Educação abre Transações: 14 transações, 3 pagas, 11 pendentes, somam R$ 18.626,00, e a lista mostra as mensalidades "
         "da escola como Fixa e pendente. Por fim, as 12 colunas se espalham por igual: R$ 18.626 dividido por 12 meses dá R$ 1.552 por mês, a mensalidade "
         "de R$ 1.450 mais R$ 102 de material e uniforme. Visão geral no timtimcash. Link na bio."
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-visao-geral-realizado-fevereiro.png · Visão geral no celular, Realizado, Fevereiro 2027 (site build 2026-10-19.5, conta de base, relógio em 03/02/2027 10:00) · 2,9 a 3,6 s",
-        "telas/celular-visao-geral-previsto-fevereiro.png · a mesma tela depois do toque em Previsto · 3,6 a 4,5 s",
-        "telas/celular-periodo-calendario.png e celular-periodo-ano-atual.png · o calendário do período (1 fev 2027 a 28 fev 2027) e, depois do toque em Ano atual, 1 jan 2027 a 31 dez 2027, com Aplicar · 4,5 a 5,7 s",
-        "telas/celular-visao-geral-previsto-ano-2027.png e celular-visao-geral-previsto-ano-2027-alta.png · Visão geral no Previsto e Ano 2027, de cima até Top saídas (janela alta): Educação R$ 18.626,00 · 32% · 5,7 a 9,4 s",
-        "telas/celular-transacoes-educacao-ano-2027-alta.png · Transações depois do toque em Educação: Ano 2027, 1 categoria, 14 transações · 3 pagas · 11 pendentes · somam R$ 18.626,00 · 804 no histórico, e a lista das 14 (janela alta) · 9,5 a 13,5 s",
+        "telas/celular-visao-geral-realizado-fevereiro.png · Visão geral no celular, Realizado, Fevereiro 2027 (site build 2026-12-14.4, conta de base, relógio em 03/02/2027 10:00) · 2,9 a 3,6 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-visao-geral-previsto-fevereiro.png · a mesma tela depois do toque em Previsto · 3,6 a 4,5 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-periodo-calendario.png e celular-periodo-ano-atual.png · o calendário do período (1 fev 2027 a 28 fev 2027) e, depois do toque em Ano atual, 1 jan 2027 a 31 dez 2027, com Aplicar · 4,5 a 5,7 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-visao-geral-previsto-ano-2027.png e celular-visao-geral-previsto-ano-2027-alta.png · Visão geral no Previsto e Ano 2027, de cima até Maiores despesas (janela alta): Educação R$ 18.626,00 · 32% · 5,7 a 9,4 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-transacoes-educacao-ano-2027-alta.png · Transações depois do toque em Educação: Ano 2027, 1 categoria, 14 transações · 3 pagas · 11 pendentes · somam R$ 18.626,00 · 804 no histórico, e a lista das 14 (janela alta) · 9,5 a 13,5 s (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura e o texto de cada tela, usados nos anéis, nos toques e nos assert do roteiro",
     ],
 }

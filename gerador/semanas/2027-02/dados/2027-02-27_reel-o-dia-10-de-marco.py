@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """Sábado 27/02/2027 · Reel "O dia 10 de março" (planejamento e produto: Pendentes; capa tinta). Equipe fs.
+Telas refeitas em 16/12/2026 no build 2026-12-14.4 (as de outubro eram do build 2026-10-19.5): mesma conta, mesmo relógio e mesma janela; o que mudou está no LEIAME da semana.
 Vídeo, capa e prévia gerados por equipes/fs/reel_27.py (com assert nos textos lidos da tela); telas capturadas por
 equipes/fs/captura_27.py no site build 2026-10-19.5, na conta de base (cópia da equipe fs, estado.py igual ao da base, sem mudança), no
 celular (390 × 1000 em escala 3, para o botão "+" não cobrir o grupo do dia 10), relógio da página em 27/02/2027 10:00.
@@ -65,11 +66,11 @@ POST = {
     ],
     "fontes": [],
     "telas": [
-        "telas/celular-pendentes-1-fevereiro.jpg · Pendentes de fevereiro de 2027, “Tudo em dia” (celular 390 × 1000 em escala 3, build 2026-10-19.5, conta de base, relógio da página em 27/02/2027 10:00) · 2,95 a 3,9 s",
-        "telas/celular-pendentes-2-marco.jpg · Pendentes de março de 2027 depois do toque em “Próximo”: A pagar R$ 4.444,80, o salário em 05/03 e o grupo 10/03/2027 · 3,9 a 10,55 s",
-        "telas/celular-pendentes-3-calendario.jpg, celular-pendentes-4-dia-10-inicio.jpg e celular-pendentes-5-dia-10.jpg · o calendário de março, o primeiro e o segundo toque no 10 (“10 mar 2027 a 10 mar 2027”) · 10,55 a 12,25 s",
-        "telas/celular-pendentes-6-so-o-dia-10.jpg · depois de “Aplicar”: “10 mar 2027 · A pagar R$ 3.965 · 3 transações” · 12,25 a 13,35 s",
-        "telas/conferencia-pendentes-ano-2027.jpg · Pendentes do ano 2027, para conferir os dias 10 de março a novembro (não entra no vídeo)",
+        "telas/celular-pendentes-1-fevereiro.jpg · Pendentes de fevereiro de 2027, “Tudo em dia” (celular 390 × 1100 em escala 3, build 2026-12-14.4, conta de base, relógio da página em 27/02/2027 10:00) · 2,95 a 3,9 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-pendentes-2-marco.jpg · Pendentes de março de 2027 depois do toque em “Próximo”: A pagar R$ 4.444,80, o salário em 05/03 e o grupo 10/03/2027 · 3,9 a 10,55 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-pendentes-3-calendario.jpg, celular-pendentes-4-dia-10-inicio.jpg e celular-pendentes-5-dia-10.jpg · o calendário de março, o primeiro e o segundo toque no 10 (“10 mar 2027 a 10 mar 2027”) · 10,55 a 12,25 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/celular-pendentes-6-so-o-dia-10.jpg · depois de “Aplicar”: “10 mar 2027 · A pagar R$ 3.965 · 3 transações” · 12,25 a 13,35 s (refeita em 16/12/2026 no build 2026-12-14.4)",
+        "telas/conferencia-pendentes-ano-2027.jpg · Pendentes do ano 2027, para conferir os dias 10 de março a novembro (não entra no vídeo) (refeita em 16/12/2026 no build 2026-12-14.4)",
         "telas/caixas.json · posições medidas na captura, o texto de cada tela e os grupos de cada dia",
     ],
 }

@@ -31,11 +31,12 @@ t2 = c2["texto"]
 assert "Março 2027" in t2 and "A pagar\nR$\n4.444\n,80\n7 transações" in t2 and "A receber\nR$\n9.960" in t2
 G = c2["linhas"]["grupos"]
 dia10 = G["10/03/2027"]["itens"]
-assert [i["texto"] for i in dia10] == ["Editar Excluir Aluguel FIXA·Casa·Conta corrente −R$ 2.300,00 pendente",
-                                       "Editar Excluir Escola FIXA·Educação·Conta corrente −R$ 1.450,00 pendente",
-                                       "Editar Excluir IPTU 2027 · 2ª parcela Impostos e Taxas·Conta corrente −R$ 215,00 pendente"]
+# build 2026-12-14.4 (telas refeitas em 16/12/2026, janela de 390 x 1100): a conta vem antes de FIXA e da categoria
+assert [i["texto"] for i in dia10] == ["Editar Excluir Aluguel Conta correnteFIXACasa −R$ 2.300,00 pendente",
+                                       "Editar Excluir Escola Conta correnteFIXAEducação −R$ 1.450,00 pendente",
+                                       "Editar Excluir IPTU 2027 · 2ª parcela Conta correnteImpostos e Taxas −R$ 215,00 pendente"]
 sal = G["EM 6 DIAS · 05/03/2027"]["itens"]
-assert [i["texto"] for i in sal] == ["Editar Excluir Salário FIXA·Salário·Conta corrente +R$ 9.960,00 pendente"]
+assert [i["texto"] for i in sal] == ["Editar Excluir Salário Conta correnteFIXA +R$ 9.960,00 pendente"]
 assert 2300 + 1450 + 215 == 3965
 assert "1 mar 2027 a 31 mar 2027" in c3["texto"] and "10 mar 2027 a 10 mar 2027" in c5["texto"] and "Início: 10 mar 2027" in c4["texto"]
 t6 = c6["texto"]
@@ -45,8 +46,8 @@ assert len(c6["linhas"]["grupos"]) == 1 and len(c6["linhas"]["grupos"]["10/03/20
 GA = C["conferencia-pendentes-ano-2027.jpg"]["linhas"]["grupos"]
 for k, mes in enumerate(range(3, 12), 2):
     its = [i["texto"] for i in GA[f"10/{mes:02d}/2027"]["itens"]]
-    assert its[0].endswith("Aluguel FIXA·Casa·Conta corrente −R$ 2.300,00 pendente") and its[1].endswith("Escola FIXA·Educação·Conta corrente −R$ 1.450,00 pendente")
-    assert its[2].endswith(f"IPTU 2027 · {k}ª parcela Impostos e Taxas·Conta corrente −R$ 215,00 pendente") and len(its) == 3, (mes, its)
+    assert its[0].endswith("Aluguel Conta correnteFIXACasa −R$ 2.300,00 pendente") and its[1].endswith("Escola Conta correnteFIXAEducação −R$ 1.450,00 pendente")
+    assert its[2].endswith(f"IPTU 2027 · {k}ª parcela Conta correnteImpostos e Taxas −R$ 215,00 pendente") and len(its) == 3, (mes, its)
 assert len(GA["10/12/2027"]["itens"]) == 2
 assert "Feb 27 2027" in C["relogio"]
 
@@ -144,7 +145,7 @@ CORPO = f"""
   <div class="tit" id="t3">O salário entra antes, <b>no dia 5.</b></div>
   <div class="tit" id="t4">Só o dia 10: <b>R$ 3.965</b> a pagar.</div>
   <div class="nota" id="nota">{K.NOTA}</div>
-  <div class="janela" id="janela">{camadas("tela", IMGS, EXTRA, 390, 1000)}</div>
+  <div class="janela" id="janela">{camadas("tela", IMGS, EXTRA, 390, 1100)}</div>
 </div>
 
 <div class="cena tinta" id="s5" style="transform:translateY(1920px)">
@@ -174,7 +175,7 @@ poeAnel('aPagar', {folga(APAGAR, 2)}, 8); poeAnel('aGrupo', {folga(GRUPO10, 2)},
 poeToque('tqProx', ...{centro(PROX)}); poeToque('tqPil', ...{centro(PILULA)}); poeToque('tqD1', ...{centro(DIA10)});
 poeToque('tqD2', ...{centro(DIA10)}); poeToque('tqApl', ...{centro(APLICAR)});
 // câmera: [_, _, fx, fy, zoom] em px CSS do celular (a janela mostra 390 × 500 px CSS com zoom 1)
-const FY_TOPO = 250, FY_10 = {round(GRUPO10[1] + GRUPO10[3] / 2 - 40, 1)}, FY_CAL = {round(DIA10[1] + 110, 1)}, FY_APL = 750;
+const FY_TOPO = 250, FY_10 = {round(GRUPO10[1] + GRUPO10[3] / 2 - 40, 1)}, FY_CAL = {round(DIA10[1] + 110, 1)}, FY_APL = {round(APLICAR[1] + APLICAR[3] / 2 - 209, 1)};
 const CAM = [[0,0,195,FY_TOPO,1], [5.4,5.95,195,FY_10,1], [9.9,10.3,195,FY_TOPO,1], [10.45,10.9,195,FY_CAL,1], [11.6,11.95,195,FY_APL,1], [12.15,12.42,195,FY_TOPO,1]];
 function render(t){{
   // 1. gancho: março, o dia 10 pulsa e as três contas caem nele
