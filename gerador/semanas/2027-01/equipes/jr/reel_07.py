@@ -200,7 +200,7 @@ function render(t){{
 def capa():
     corpo = f"""{K.logo("suave")}
   <div class="eyebrow" style="position:absolute;left:90px;top:430px">Transações</div>
-  <div class="h1" style="position:absolute;left:90px;top:494px;width:900px;font-size:132px;line-height:.96;color:{A.INK}">Lance em <span style="color:{A.BRAND_DARK}">5 segundos.</span></div>
+  <div class="h1" style="position:absolute;left:90px;top:494px;width:900px;font-size:132px;line-height:.96;color:{A.INK}">Lance em<br><span style="color:{A.BRAND_DARK}">5 segundos.</span></div>
   <svg style="position:absolute;left:0;top:0" width="1080" height="1920" viewBox="0 0 1080 1920">
     <circle cx="540" cy="1215" r="300" fill="none" stroke="{A.MENTA_CLARA}" stroke-width="10"/>
     <circle cx="540" cy="1215" r="250" fill="none" stroke="{A.MENTA}" stroke-width="12"/>

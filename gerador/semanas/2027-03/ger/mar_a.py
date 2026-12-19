@@ -138,7 +138,7 @@ def post_13():
     v5 = f"""<div style='display:flex;gap:18px'>{preco('No Pix', 'R$ 285', BRAND_DEEP, SOFT, SOFT)}{preco('No cartão', 'R$ 300', INK, '#fff', FIO)}</div>
 {faixa(I_EYE, 'A diferença tem de estar informada em local visível, antes da compra.', '#fff', BRAND_DARK, tam=32)}
 <div class='nota'>Preços de exemplo.</div>"""
-    s.append(direito(5, "Desconto no Pix pode. Escondido, não.", "O preço pode mudar conforme o prazo ou a forma de pagar.", v5,
+    s.append(direito(5, "Desconto no Pix pode.<br>Escondido, não.", "O preço pode mudar conforme o prazo ou a forma de pagar.", v5,
                      "Lei 13.455/2017 · Lei 10.962/2004, art. 5º-A.", T, 6, tam=76))
     s.append(fechamento_verde("Salve para a próxima compra.",
                               "Anote a compra e a data em Transações, no timtimcash. No plano Grátis, no computador ou no celular.", 7, T))

@@ -134,7 +134,7 @@ def post_31():
     <div style='width:60px;height:60px;border-radius:18px;background:#13261C;display:flex;align-items:center;justify-content:center'>{svg_icone(ip, 34, MENTA, 2)}</div></div>
   <div><div style='font-size:33px;font-weight:700;letter-spacing:-.03em;color:#fff'>{nome}</div><div style='font-size:24px;color:{DARK_TEXTO};margin-top:6px;line-height:1.25'>{sub}</div></div></div>"""
     s = [capa("tinta", f"""<div class='eyebrow'>timtimcash Premium</div>
-<div class='h1' style='font-size:100px'>Trimestre fechado. <span style='color:{MENTA}'>3 telas</span> para ler o seu começo de ano.</div>
+<div class='h1' style='font-size:100px'>Trimestre<br>fechado. <span style='color:{MENTA}'>3 telas</span><br>para ler o seu<br>começo de ano.</div>
 <div style='display:flex;gap:16px;margin-top:52px'>{tile(1, 'Diagnóstico', 'o resumo em uma frase', I_LUPA)}{tile(2, 'Cascata', 'da receita ao resultado', I_GRAFICO)}{tile(3, 'Comparar', 'este ano contra 2026', I_SETAS)}</div>""", 1, T)]
     d = REL["diag"]
     s.append(slide_tela("1 · Diagnóstico", "O trimestre numa frase.", "No exemplo, as saídas passaram das entradas em R$ 688,90. E a tela já diz de onde veio o maior desvio.",

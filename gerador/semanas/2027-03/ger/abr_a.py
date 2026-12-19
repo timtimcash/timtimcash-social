@@ -100,7 +100,7 @@ def post_11():
 {fonte("Decreto 6.306/2007, art. 15-B, com o Decreto 12.499/2025.")}</div>""", 4, T))
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>Antes de viajar</div>
-<div class='h2' style='font-size:78px'>A taxa do cartão não é a do noticiário.</div>
+<div class='h2' style='font-size:78px'>A taxa do cartão<br>não é a do noticiário.</div>
 <div class='p' style='margin-top:22px;font-size:37px'>Cada banco tem a sua taxa de conversão, e ela muda todo dia.</div>
 <div class='visual' style='margin-top:40px'>{cartao(item(I_LUPA, "Onde ver", "No site ou no aplicativo do seu banco, que publica a taxa de cada dia.", tam_t=41, tam_s=31, pad=34)
     + item(I_SETAS, "O que comparar", "A taxa do seu cartão com a de outras formas de levar dinheiro, sempre com o IOF.", ultimo=True, tam_t=41, tam_s=31, pad=34), pad="14px 40px")}</div>""", 5, T))

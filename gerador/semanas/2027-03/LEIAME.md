@@ -40,3 +40,11 @@ Os demais usam números de exemplo ou dizem o período a que se referem, e são 
 - 24/03, 05/04, 07/04, 14/04, 19/04, 28/04 e 30/04: regras do IR de 2026; conferir com as de 2027, que a Receita publica em março (em 2026, no dia 16).
 - 27/03 (Reel) e 30/03 (Story): tetos da CMED de 2026; o de 2027 sai no fim de março.
 - 16/04, 18/04 e 22/04: euro de 15/12/2026, IPCA até novembro de 2026 e preço do Premium de dezembro de 2026.
+
+## Marca de 19/12/2026
+O manual da marca de 19/12/2026 trocou o "a" do logotipo pelo de dois andares, o desenho padrão da Inter, e tirou as variantes cv11 e ss01
+de todos os textos (`gerador/MARCA.md`). Os 40 posts de março e abril (os rascunhos de 12/03, 03/04 e 09/04 também) foram gerados de novo
+pelos mesmos geradores; textos, telas, tempos e trilhas não mudaram (o áudio de cada Reel e Story é idêntico ao anterior).
+- Três títulos ganharam uma quebra fixa para manter a composição aprovada: 13/03, slide 6 ("Desconto no Pix pode." / "Escondido, não.");
+  31/03, capa ("Trimestre" / "fechado. 3 telas" / "para ler o seu" / "começo de ano."); 11/04, slide 5 ("A taxa do cartão" / "não é a do noticiário.").
+- O Story de 09/03 é o de `posts/2027-01-19_story-iof-da-remessa/`, refeito com os de janeiro.
