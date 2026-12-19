@@ -154,7 +154,7 @@ CORPO = f"""
   <div id="ok"><span>{check(A.INK, 46)}Lançado</span></div>
 </div>
 
-{K.fim("Lance na hora. Transações no timtimcash.")}
+{K.fim("Lance na hora.<br>Transações no timtimcash.")}
 """
 
 JS = f"""

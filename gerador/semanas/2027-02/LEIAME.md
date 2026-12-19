@@ -56,3 +56,12 @@ Reels (vídeo inteiro renderizado de novo com as telas novas; a capa publicada f
 - 23/02: a conta separada só com a renda extra foi refeita; a folha de orçamentos tem "Nível: Nos grupos" e o total diz "1 grupo".
 - 25/02: a folha da Nova remessa não troca a instituição ao trocar o Para: "Corretora no exterior" é digitada. Enviado e IOF ficaram mais altos.
 - 27/02: janela de 390 × 1100 (a faixa "Você está em março de 2027" empurra a lista); linhas com a conta antes da categoria.
+
+## Marca de 19/12/2026
+O manual da marca de 19/12/2026 trocou o "a" do logotipo pelo de dois andares, o desenho padrão da Inter, e tirou as variantes cv11 e ss01
+de todos os textos (`gerador/MARCA.md`). Os 20 posts ativos de fevereiro foram gerados de novo com o logotipo novo e a Inter sem variantes;
+textos, telas, tempos e trilhas não mudaram (o áudio de cada Reel e Story é idêntico ao anterior).
+- Carrosséis de 01, 04, 06, 11, 13, 19, 22, 24 e 26/02: as equipes fa e fb, sem mudança de conteúdo; só algumas linhas quebraram em outro ponto.
+- Reels de 03, 05, 10, 12, 15, 20, 23, 25 e 27/02: vídeo e capa novos, trilha pela ordem antiga.
+- Stories de 02 e 16/02: `../../avulsos/2026-12-11_stories/stories.py`.
+- Os rascunhos de 17 e 18/02 ficaram como estavam.

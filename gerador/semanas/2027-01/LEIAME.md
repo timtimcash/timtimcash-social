@@ -50,3 +50,14 @@ Só mudou o que ficou diferente à vista; roteiro, tempos, capa e trilha dos Ree
 - 22/01: slides 2 (cópias em KB) e 6 (Ocultar valores). Restaurar e o aviso dos 30 minutos ficaram iguais.
 - 29/01: slides 3 e 5 (Rendimento ano a ano com "Em US$" e "Em R$"); recortes em 640 px.
 - 30/01 (Reel): as cinco telas; em fevereiro, Pendentes tem a faixa "Você está em fevereiro de 2027", e a câmera centra no salário e no dia 10.
+
+## Marca de 19/12/2026
+O manual da marca de 19/12/2026 trocou o "a" do logotipo pelo de dois andares, o desenho padrão da Inter, e tirou as variantes cv11 e ss01
+de todos os textos (`gerador/MARCA.md`). Os 20 posts ativos de janeiro foram gerados de novo com o logotipo novo e a Inter sem variantes;
+textos, telas, tempos e trilhas não mudaram (o áudio de cada Reel e Story é idêntico ao anterior).
+- Carrosséis de 02, 06, 08, 11, 14, 16, 20, 22 e 29/01: as equipes ja e jb, sem mudança de conteúdo; só algumas linhas quebraram em outro ponto.
+- Reels de 04, 07, 10, 13, 18, 21 e 30/01: vídeo e capa novos, trilha pela ordem antiga. No de 07/01 o fechamento ganhou uma quebra
+  fixa ("Lance na hora." numa linha, "Transações no timtimcash." na outra), como no aprovado.
+- Reel de 23/01 (Inflação pessoal): `../../avulsos/2026-12-14_novidades/inflacao_pessoal.py`, mesma trilha.
+- Stories de 05, 12 e 26/01: `../../avulsos/2026-12-11_stories/stories.py`. O Story de `2027-01-19_story-iof-da-remessa` (que sai em 09/03) também.
+- Os rascunhos de 15, 27 e 28/01 ficaram como estavam.
