@@ -37,3 +37,11 @@ No relatório em PDF (Exportar), os percentuais de "Despesas por categoria" saem
 
 ## Premium (19/11/2026)
 No lançamento do Premium, os posts ainda agendados que diziam "Gratuito para o controle financeiro" foram refeitos e aprovados pelo dono em 19/11/2026, e os que mostram recursos do Premium ganharam uma frase na legenda. O último slide de 02, 04, 07, 10, 16, 21 e 23/12 trocou "Gratuito para o controle financeiro" por "No plano Grátis", com o texto alternativo junto. O Diagnóstico de 11 e 21/12 é o de Relatórios, que fica no Grátis. As legendas de 09, 12, 17, 18 e 28/12 ganharam "Remessas ao exterior são do timtimcash Premium.", e a de 06/12 diz que Remessas é do Premium. As trocas dos roteiros estão em `equipes/` e as de legenda e texto alternativo, em `dados/`; nas artes, só o último slide mudou.
+
+## Marca de 19/12/2026
+O manual da marca revisado em 19/12/2026 trocou o "a" do nome pelo de dois andares (o desenho padrão da Inter) e tirou as variantes
+cv11 e ss01 de todos os textos. Os arquivos de `gerador/marca/` foram trocados pelos novos, e os geradores deixaram de pedir as variantes.
+Refeitos com a marca nova, sem mudar texto, tela, tempo ou trilha: o Reel de 20/12 (vídeo e capa; trilha igual, mesma semente), os
+carrosséis de 21, 23 e 27/12 (os 7 slides de cada) e o vídeo de Boas festas (22/12, para o Story de 24/12; o título volta a quebrar em três
+linhas, como o aprovado).
+

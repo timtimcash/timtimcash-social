@@ -43,7 +43,7 @@ TELAS = {1: "Contas e carteiras", 2: "Visão geral", 3: "Orçamentos", 4: "Simul
 
 COR_EYEBROW = {"papel": BRAND_DARK, "tinta": MENTA, "suave": BRAND_DEEP, "verde": "#FFFFFF"}
 COR_NOME = {"papel": INK, "tinta": "#FFFFFF", "suave": INK, "verde": "#FFFFFF"}
-# sem aspas no estilo em linha (o HTML dos kits usa aspas simples nos atributos); cv11 e ss01 vêm do body dos kits
+# sem aspas no estilo em linha (o HTML dos kits usa aspas simples nos atributos); a Inter vai sem variantes (manual de 19/12/2026)
 FONTE = "font-family:Inter,sans-serif;font-variant-numeric:tabular-nums"
 
 
@@ -94,7 +94,7 @@ def _demo(destino):
         f"<div style='display:flex;gap:48px;align-items:flex-start'>{''.join(selo_com_nome(k, 150, f) for k in range(1, 5))}</div></div>"
         for f, cor in fundos)
     html = (f"<!doctype html><html><head><meta charset='utf-8'><style>{fontes}*{{margin:0;padding:0;box-sizing:border-box}}"
-            f"body{{font-family:'Inter';-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01';width:960px}}"
+            f"body{{font-family:'Inter';-webkit-font-smoothing:antialiased;width:960px}}"
             f"</style></head><body>{linhas}</body></html>")
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--font-render-hinting=none"])

@@ -30,7 +30,7 @@ CINZA_ESCURO = "#B9B5A8"
 VERMELHO_SUAVE = "#FBEAEA"
 AMBAR_SUAVE = "#FBF1DC"
 CORAL_PALIDO = "#F6D9CD"
-FONTE_SVG = "font-family='Inter' style='font-feature-settings:\"tnum\",\"cv11\",\"ss01\"'"
+FONTE_SVG = "font-family='Inter' style='font-feature-settings:\"tnum\"'"
 
 
 def tela(pasta, nome):

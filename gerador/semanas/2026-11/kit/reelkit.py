@@ -42,7 +42,7 @@ def css(extra=""):
     return f"""{A.font_faces()}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:1080px;height:1920px;overflow:hidden;background:{A.BG}}}
-body{{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01';color:{A.INK}}}
+body{{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;color:{A.INK}}}
 .cena{{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}}
 .papel{{background:{A.BG};color:{A.INK}}}
 .verde{{background:{A.BRAND};color:#fff}}

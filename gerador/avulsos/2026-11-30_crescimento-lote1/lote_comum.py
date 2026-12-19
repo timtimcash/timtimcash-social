@@ -26,7 +26,7 @@ CSS_COMUM = f"""
 .tt{{position:absolute;left:90px;top:352px;width:880px;font-size:84px;line-height:1.02;font-weight:700;letter-spacing:-.045em;text-wrap:balance;opacity:0}}
 .tt b{{color:{A.BRAND_DARK}}}
 .rot{{font-size:36px;font-weight:600;color:{A.MUTED};letter-spacing:-.01em}}
-.num{{font-variant-numeric:tabular-nums;font-feature-settings:'tnum','cv11','ss01'}}
+.num{{font-variant-numeric:tabular-nums;font-feature-settings:'tnum'}}
 .ex{{position:absolute;left:90px;width:880px;top:1545px;font-size:30px;font-weight:500;color:{A.MUTED};opacity:0}}
 #tk{{z-index:4;visibility:hidden}}
 .tk-t{{position:absolute;left:90px;top:700px;width:880px;font-size:120px;line-height:1.0;font-weight:700;letter-spacing:-.05em;text-wrap:balance}}

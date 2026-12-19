@@ -189,7 +189,7 @@ def sankey_cestas(W=896, H=590, col=172, gap=7):
         return out
     pe, pd = pos(esq), pos(dir_)
     xa, xb = col, W - col
-    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\",\"cv11\",\"ss01\"'"
+    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\"'"
     el = []
     for k in ordem:
         (y0, h0), (y1, h1) = pe[k], pd[k]
@@ -414,7 +414,7 @@ def pilha_iso(W=896, H=640):
         rot.append((nome, v, xr, yr))
         z = z1
     xl = 620
-    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\",\"cv11\",\"ss01\"'"
+    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\"'"
     # rótulos de baixo para cima, com 92 px de distância no mínimo (as lajes de cima são finas)
     ys = []
     for i, (nome, v, xr, yr) in enumerate(rot):
@@ -577,7 +577,7 @@ def alvo(W=896, H=680):
     cx, cy = 448, 356
     raios = [318, 238, 158, 78]
     cores = ["#FFFFFF", SOFT, BRAND, INK]
-    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\",\"cv11\",\"ss01\"'"
+    fonte_ = "font-family='Inter' style='font-feature-settings:\"tnum\"'"
     el = []
     for r, cor in zip(raios, cores):
         borda = f" stroke='{CINZA_MEDIO}' stroke-width='3'" if cor == "#FFFFFF" else ""

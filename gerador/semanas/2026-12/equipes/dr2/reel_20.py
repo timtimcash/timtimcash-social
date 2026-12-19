@@ -96,7 +96,7 @@ def arquivo(w, cor, traco=10, ano="2026", tam=None, fundo="none", ident=""):
     fill="{fundo}" stroke="{cor}" stroke-width="{traco}" stroke-linejoin="round"/>
   <path d="M{w - d} {traco / 2} V{d - 14} q0 14 14 14 H{w - traco / 2}" fill="none" stroke="{cor}" stroke-width="{traco}" stroke-linejoin="round" stroke-linecap="round"/>
   <text x="{w / 2 - 4}" y="{h * 0.62:.0f}" text-anchor="middle" font-family="Inter" font-weight="700" font-size="{tam:.0f}" letter-spacing="-2"
-    fill="{cor}" style="font-feature-settings:'tnum','cv11','ss01'">{ano}</text>
+    fill="{cor}" style="font-feature-settings:'tnum'">{ano}</text>
 </svg>"""
 
 

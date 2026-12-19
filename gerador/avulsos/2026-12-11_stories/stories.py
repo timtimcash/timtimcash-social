@@ -117,7 +117,7 @@ CSS = f"""
 #res{{position:absolute;left:90px;top:1090px;width:900px;opacity:0}}
 #res .rot{{font-size:34px;font-weight:600;color:{A.MUTED};letter-spacing:-.01em}}
 #res .n{{margin-top:8px;font-size:112px;line-height:1.02;font-weight:700;letter-spacing:-.05em;color:{A.BRAND_DARK};
-  font-variant-numeric:tabular-nums;font-feature-settings:'tnum','cv11','ss01';text-wrap:balance}}
+  font-variant-numeric:tabular-nums;font-feature-settings:'tnum';text-wrap:balance}}
 #res .n.txt{{font-size:96px}}
 #res .n .suf{{font-size:56px;letter-spacing:-.035em}}
 .lx{{font-size:38px;line-height:1.28;font-weight:500;color:{A.INK};letter-spacing:-.02em;margin-top:14px;opacity:0;text-wrap:balance}}

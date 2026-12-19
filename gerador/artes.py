@@ -86,7 +86,7 @@ CSS = f"""
 {font_faces()}
 *{{box-sizing:border-box;margin:0;padding:0}}
 html,body{{width:1080px;height:1350px;overflow:hidden}}
-body{{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased;font-feature-settings:'cv11','ss01'}}
+body{{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}}
 .slide{{position:relative;width:1080px;height:1350px;padding:84px 92px;display:flex;flex-direction:column}}
 .light{{background:{BG};color:{INK}}}
 .green{{background:{BRAND};color:#fff}}

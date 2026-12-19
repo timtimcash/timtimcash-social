@@ -87,7 +87,7 @@ CORPO = f"""
 <div class="cena" id="cena">
   <div id="top">
     <div class="eyebrow">Fim de ano</div>
-    <div class="h1">Seu dinheiro deixa <span style="color:{A.BRAND_DARK}">pistas</span> todos os dias.</div>
+    <div class="h1">Seu dinheiro<br>deixa <span style="color:{A.BRAND_DARK}">pistas</span><br>todos os dias.</div>
   </div>
   <div id="f2">
     <div class="eyebrow">2027</div>
