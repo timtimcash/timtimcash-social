@@ -1,2 +1,12 @@
 __pycache__/
 *.pyc
+
+# Saídas intermediárias de render (vídeos e áudios de trabalho); a versão final fica em posts/
+gerador/avulsos/2026-11-30_crescimento-lote1/saida_som/
+gerador/avulsos/2026-11-30_crescimento-lote1/saida_v2/
+gerador/avulsos/2026-11-30_crescimento-lote1/trabalho_som/
+gerador/avulsos/2026-11-30_crescimento-lote1/trabalho_v2/
+gerador/avulsos/2026-12-11_stories/saida/
+gerador/avulsos/2026-12-11_stories/trabalho/
+gerador/semanas/2026-12/equipes/dr2/trabalho/20/
+gerador/semanas/2026-12/equipes/dr2/trabalho/22/
