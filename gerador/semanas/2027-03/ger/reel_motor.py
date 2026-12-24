@@ -11,6 +11,7 @@ Zona segura: nada importante acima de 270 px nem abaixo de 1600 px.
 """
 import os, sys, json, subprocess
 REPO = "/home/claude/timtimcash-social/gerador"
+sys.path.insert(0, os.path.join(REPO, "semanas", "2026-11", "kit"))
 sys.path.insert(0, os.path.join(REPO, "semanas", "2027-01", "equipes", "jr"))
 sys.path.insert(0, os.path.join(REPO, "avulsos", "2026-11-30_crescimento-lote1"))
 import comum as C                                   # noqa: E402
@@ -24,6 +25,8 @@ NB = " "
 DT = K.DARK_TEXTO
 FECHO = 2.75
 
+ESC = 900 / 780          # escala da janela
+ALT_JANELA = 950         # altura da janela, na medida do kit (950 × 1,1538 = 1.096 px, até 1.648)
 CSS = f"""
 #h{{z-index:5}}
 #h .eyebrow{{position:absolute;left:92px;top:300px}}
@@ -46,13 +49,17 @@ CSS = f"""
 .trilho i{{display:block;height:100%;width:0;border-radius:36px;background:{A.MENTA}}}
 .tit{{font-size:64px}}
 .janela.curta{{height:var(--h)}}
+/* 24/12/2026: a tela real ocupa a largura do texto (900 px); a janela de 780 px do kit cresce 1,1538 vezes */
+.nota{{left:92px;top:506px}}
+.janela{{left:90px;top:552px;height:{ALT_JANELA}px;transform-origin:0 0}}
+.marca{{position:absolute;right:90px;top:286px}}
 """
 
 JS = r"""
 function anima(t){
   document.querySelectorAll('[data-a]').forEach(e => {
     const c = e.closest('[data-t0]'); const t0 = c ? parseFloat(c.dataset.t0) : 0;
-    const a = t0 + parseFloat(e.dataset.a), b = e.dataset.b ? t0 + parseFloat(e.dataset.b) : 0, d = parseFloat(e.dataset.d || .4);
+    const a = t0 + parseFloat(e.dataset.a) - (e.closest('#h') ? .5 : e.closest('.qd') ? .28 : 0), b = e.dataset.b ? t0 + parseFloat(e.dataset.b) : 0, d = parseFloat(e.dataset.d || .4);
     if (e.dataset.conta !== undefined){ const [v0,v1,casas,pre,suf] = e.dataset.conta.split('|'); const p = pout(t,a,a+d);
       e.textContent = pre + fmt((+v0) + ((+v1)-(+v0))*p, +casas) + suf; return; }
     if (e.dataset.larg !== undefined){ e.style.width = (parseFloat(e.dataset.larg)*pout(t,a,a+d))+'px'; return; }
@@ -63,12 +70,19 @@ function anima(t){
     e.style.opacity = Math.min(vin, 1-vout); e.style.transform = `translateY(${(1-vin)*dy - vout*dy*.5}px)`;
   });
 }
+// janela da tela real. Mesma imagem da cena anterior: a câmera corre dentro da janela. Imagem nova: a janela entra pela direita e empurra a anterior.
+function janelaM(c, t){ const e = $(c.j), n = $(c.n), fimc = c.fim ? 1e9 : c.b + .05; let x = 0, y = 0, o = 1;
+  if (t < c.a || (t >= fimc + (c.prox === 'empurra' ? .5 : c.prox ? 0 : .4))) { e.style.opacity = 0; n.style.opacity = 0; return; }
+  if (c.ant === 'empurra') x = 1080*(1-prog(t, c.a, c.a+.5)); else if (c.ant === 'gancho') y = 70*(1-pout(t, c.a, c.a+.6)); else if (!c.ant) { const v = prog(t, c.a, c.a+.55); y = (1-v)*80; o = v; }
+  if (!c.fim && t > fimc) { if (c.prox === 'empurra') x = -1080*prog(t, fimc, fimc+.5); else if (!c.prox) { const s = prog(t, c.b, c.b+.35); o = 1-s; y = -s*40; } }
+  e.style.opacity = o; e.style.transform = `translate(${x}px,${y}px) scale(${ESC})`;
+  n.style.opacity = c.ant && c.ant !== 'gancho' ? (t < fimc ? 1 : (c.prox ? 0 : o)) : (t < fimc || !c.prox ? o : 0); n.style.transform = `translateY(${c.ant && c.ant !== 'gancho' ? 0 : y}px)`; }
 function render(t){
   anima(t); saiCima('h', t, G);
   CENAS.forEach(c => {
     if (c.tipo === 'tela'){
-      titulo(c.t, t, c.a, c.fim ? 0 : c.b); janela(c.j, t, c.a, c.fim ? 0 : c.b); janela(c.n, t, c.a, c.fim ? 0 : c.b);
-      let topo = c.topo; (c.pans || []).forEach(p => { topo += (p[0]-topo)*prog(t, c.a+p[1], c.a+p[2]); }); pan(c.s, topo);
+      titulo(c.t, t, c.ant === 'gancho' ? c.a - .3 : c.a, c.fim ? 0 : c.b); janelaM(c, t);
+      let topo = c.ant === 'corre' ? c.topo0 + (c.topo-c.topo0)*prog(t, c.a, c.a+.7) : c.topo; (c.pans || []).forEach(p => { topo += (p[0]-topo)*prog(t, c.a+p[1], c.a+p[2]); }); pan(c.s, topo);
       c.aneis.forEach(r => anel(r.id, t, c.a+r.a, r.b ? c.a+r.b : (c.fim ? 0 : c.b)));
       if (c.troca){ let k = 0; c.troca.forEach(([ti, kk]) => { if (t >= c.a+ti) k = kk; }); so(c.ids, k); }
       (c.toques || []).forEach(q => toque(q.id, t, c.a+q.t));
@@ -94,12 +108,22 @@ def din(v, **k):
     return C.din(v, **k)
 
 
+def enquadra(c, pasta, i):
+    """O alto da janela em cada cena: se um anel passar da borda de baixo, a tela sobe o necessário."""
+    vis, topo = ALT_JANELA / 2, c["topo"]
+    if c.get("pans") or not c.get("aneis"): return topo
+    y0 = min(x[0][1] for x in c["aneis"]); y1 = max(x[0][1] + x[0][3] for x in c["aneis"])
+    if y1 - topo > vis - 14: topo = min(y1 - vis + 14, y0 - 12)
+    if y1 - topo > vis: print("ATENCAO anel fora da janela", pasta, i, y0, y1, topo)
+    return round(topo, 1)
+
+
 def montar(r):
     """Devolve (html, capa_html, dur, eventos, tempos das cenas)."""
     G = r["gancho"].get("dur", 2.6)
-    nb = lambda h: h.replace("R$ ", "R$\u00a0").replace("US$ ", "US$\u00a0")     # o valor não se separa do "R$" no fim da linha
+    nb = K.sem_quebra     # o valor não se separa do "R$" no fim da linha
     r = dict(r); r["gancho"] = dict(r["gancho"], frase=nb(r["gancho"]["frase"])); r["capa"] = dict(r["capa"], titulo=nb(r["capa"]["titulo"]))
-    r["cenas"] = [dict(c, tit=nb(c["tit"])) if c.get("tit") else c for c in r["cenas"]]
+    r["cenas"] = [dict(c, **{k: nb(c[k]) for k in ("tit", "html") if c.get(k)}) for c in r["cenas"]]
     corpo_base, extras, cenas_js, poe = [], [], [], []
     t = G + .05
     n = len(r["cenas"])
@@ -115,7 +139,7 @@ def montar(r):
                               f'<div class="janela" id="j{i}"{estilo}>{C.camadas("s" + str(i), list(zip(ids, imgs)), extra)}</div>')
             for k, x in enumerate(an): poe.append(f"poeAnel('a{i}_{k}', {json.dumps([round(v, 1) for v in x[0][:4]])}, {x[4] if len(x) > 4 else 10});")
             for k, x in enumerate(tq): poe.append(f"poeToque('{i}_{k}', {x[0]}, {x[1]});")
-            cenas_js.append(dict(tipo="tela", t=f"t{i}", j=f"j{i}", n=f"n{i}", s=f"s{i}", a=round(a, 3), b=round(b, 3), fim=ult, topo=c["topo"], pans=c.get("pans", []),
+            cenas_js.append(dict(tipo="tela", t=f"t{i}", j=f"j{i}", n=f"n{i}", s=f"s{i}", a=round(a, 3), b=round(b, 3), fim=ult, topo=enquadra(c, r["pasta"], i), pans=c.get("pans", []), imgs=imgs,
                                  aneis=[dict(id=f"a{i}_{k}", a=x[1], b=x[2]) for k, x in enumerate(an)], ids=ids, troca=c.get("troca"),
                                  toques=[dict(id=f"{i}_{k}", t=x[2]) for k, x in enumerate(tq)]))
         else:
@@ -125,14 +149,19 @@ def montar(r):
             (extras if fundo != "papel" else corpo_base).append(bloco)
             cenas_js.append(dict(tipo="quadro", q=f"q{i}", a=round(a, 3), b=round(b, 3), fim=ult))
         t = b + .05
+    if cenas_js[0]["tipo"] == "tela": cenas_js[0]["ant"] = "gancho"        # a primeira tela já está lá quando o gancho sobe
+    for p, c in zip(cenas_js, cenas_js[1:]):                 # como uma cena de tela passa para a outra
+        if p["tipo"] == c["tipo"] == "tela":
+            p["prox"] = c["ant"] = "corre" if p["imgs"][-1] == c["imgs"][0] else "empurra"
+            c["topo0"] = p["pans"][-1][0] if p["pans"] else p["topo"]
     FIM = round(t - .05, 3); DUR = round(FIM + FECHO, 2)
     g = r["gancho"]
     corpo = f"""
 <div class="cena papel" id="c">{''.join(corpo_base)}</div>
 {''.join(extras)}
-<div class="cena tinta" id="h" data-t0="0"><div class="eyebrow">{g["eb"]}</div><div class="q" style="{g.get('estilo', '')}">{g["frase"]}</div>{g.get("extra", "")}</div>
+<div class="cena tinta" id="h" data-t0="0"><div class="marca">{A.logo("dark", 58)}</div><div class="eyebrow">{g["eb"]}</div><div class="q" style="{g.get('estilo', '')}">{g["frase"]}</div>{g.get("extra", "")}</div>
 {K.fim(*r["fim"])}"""
-    js = f"const G={G}, FIM={FIM};\nconst CENAS={json.dumps(cenas_js)};\n{''.join(poe)}\n" + JS
+    js = f"const G={G}, FIM={FIM}, ESC={ESC:.5f};\nconst CENAS={json.dumps(cenas_js)};\n{''.join(poe)}\n" + JS
     html = C.pagina(corpo, CSS + r.get("css", ""), js)
     cp = r["capa"]; fundo = cp["fundo"]
     cor_t = {"papel": A.INK, "tinta": "#fff", "suave": A.INK, "verde": "#fff"}[fundo]
@@ -146,12 +175,17 @@ def montar(r):
 
 def reel(r):
     html, capa_html, DUR, G, FIM, eventos = montar(r)
+    if os.environ.get("REEL_PREVIA", "").startswith("auto"):          # começo, fim do gancho, o meio e o fim de cada cena, fechamento
+        ts = [0, G - .1] + [x for a, b in zip(eventos, eventos[1:]) for x in (a + .3, a + (b - a) * .55, b - .3)] + [FIM + 1.2]
+        os.environ["REEL_PREVIA"] = " ".join(f"{x:.2f}" for x in ts); r["_auto"] = True
     saida = os.path.join(BASE, r["pasta"]); trab = os.path.join(TRAB, r["pasta"])
     K.executar(html, DUR, saida, trab, capa_html=capa_html)
-    if os.environ.get("REEL_PREVIA"):
+    if os.environ.get("REEL_PREVIA") or os.environ.get("REEL_CAPA"):
+        if r.get("_auto"): os.environ["REEL_PREVIA"] = "auto"
         print(r["pasta"], "dur", DUR, "cenas", [round(e, 2) for e in eventos]); return DUR
     notas = [(e + .25, n) for e, n in zip(eventos[:-1], [72, 76, 79, 84, 86, 88])]
-    wav = trilha(DUR, G, eventos, FIM, r["semente"], os.path.join(trab, "trilha.wav"), notas, r.get("tom", 0), r.get("bpm", 110))
+    pronto = os.path.join(os.environ.get("REEL_SOM_PRONTO", "/x"), r["pasta"], "reel.mp4")          # reaproveita a trilha já aprovada, sem mudar um segundo
+    wav = pronto if os.path.exists(pronto) else trilha(DUR, G, eventos, FIM, r["semente"], os.path.join(trab, "trilha.wav"), notas, r.get("tom", 0), r.get("bpm", 110))
     video = os.path.join(saida, "reel.mp4"); final = os.path.join(saida, "video.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", wav, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2", "-t", f"{DUR:.3f}", "-movflags", "+faststart",

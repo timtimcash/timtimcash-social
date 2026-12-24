@@ -118,16 +118,162 @@ body{{font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}}
 .azulejo{{display:flex;align-items:center;justify-content:center;background:{SOFT};color:{BRAND_DARK};border-radius:28%}}
 .num{{font-variant-numeric:tabular-nums}}
 .head,.body,.foot{{position:relative;z-index:1}}
+/* ---- moldura de 24/12/2026: título sempre no mesmo lugar, visual que ocupa o resto, progresso no alto ---- */
+.slide.m3{{padding:60px 92px 52px}}
+.m3 .prog{{display:flex;gap:10px;height:8px;flex:none}}
+.m3 .prog i{{flex:1;border-radius:4px;background:#E4E1D6}}
+.m3 .prog i.on{{background:{BRAND}}}
+.m3.green .prog i{{background:{BRAND_DARK}}}
+.m3.green .prog i.on{{background:#fff}}
+.m3.miolo .head{{height:44px;margin-top:30px;flex:none}}
+.m3.miolo .sobre .eyebrow{{margin:0;white-space:nowrap}}
+.m3 .body{{justify-content:flex-start;min-height:0}}
+.m3.miolo .body{{padding-top:34px}}
+.m3.miolo .body.livre{{justify-content:center;padding-top:0}}
+.m3 .h1,.m3 .h2,.m3 .h3{{letter-spacing:-.047em}}
+.m3.miolo .p{{margin-top:22px!important;font-size:37px!important;line-height:1.36}}
+.m3 .resto{{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;justify-content:center}}
+.m3.miolo .resto{{margin:34px 0 26px}}
+.m3 .resto .visual{{margin-top:0!important}}
+.m3.miolo .palco{{background:{SOFT};border-radius:44px;margin:32px -44px 24px;padding:36px 44px 26px;align-items:center}}
+.m3 .palco .nota{{color:{BRAND_DEEP}}}
+.m3 .palco .conteudo{{width:100%}}
+.m3 .foot{{height:44px;flex:none}}
+.m3.capa{{padding:74px 92px 58px}}
+.m3.capa .head{{height:52px;flex:none}}
+.m3.capa .body{{padding-top:62px}}
+.m3.capa .body.livre{{padding-top:30px;justify-content:center}}
+.m3.capa .eyebrow{{margin-bottom:26px}}
+.m3.capa .resto{{margin:44px 0 34px}}
+.m3.capa .foot{{height:76px}}
+.vai{{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:{INK};color:#fff}}
+.dark .vai{{background:{MENTA};color:{INK}}}
+.soft .vai{{background:{BRAND_DEEP};color:#fff}}
+.green .vai{{background:#fff;color:{BRAND_DARK}}}
+.m3.fecho .head{{height:60px;margin-top:38px;flex:none}}
+.fim-t{{font-size:104px;line-height:1.0;font-weight:700;letter-spacing:-.05em;text-wrap:balance}}
+.fim-l{{font-size:44px;line-height:1.28;font-weight:500;letter-spacing:-.03em;margin-top:34px;text-wrap:balance}}
+.m3.fecho .body{{justify-content:center;padding-bottom:12px}}
+.m3.fecho .pill{{margin-top:52px;align-self:flex-start}}
+.acoes{{display:flex;background:{BRAND_DARK};border-radius:40px;margin:0 -36px 34px;padding:34px 14px;flex:none;position:relative;z-index:1}}
+.acoes>div{{flex:1;padding:0 30px;border-left:2px solid rgba(255,255,255,.22)}}
+.acoes>div:first-child{{border-left:0}}
+.acoes b{{display:block;font-size:36px;font-weight:700;letter-spacing:-.03em;margin-top:16px}}
+.acoes span{{display:block;font-size:27px;font-weight:500;line-height:1.25;margin-top:6px;letter-spacing:-.015em;text-wrap:balance}}
 .bigwater{{position:absolute;z-index:0;right:-30px;bottom:-300px;font-size:760px;font-weight:700;letter-spacing:-.06em;line-height:1;color:{BRAND_DARK};pointer-events:none}}
 """
 
-def page(inner, theme="light"):
-    return f"<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='slide {theme}'>{inner}</div></body></html>"
+# Ajuste no navegador: o sobretítulo do slide vai para o alto, o título ganha o maior corpo que cabe em 2 linhas (3 na capa) e o
+# que vem depois dele cresce até ocupar o espaço que sobra. A tela real entra num palco verde suave, da largura do slide.
+AJUSTE = r"""
+(function(){
+  const S = document.querySelector('.slide.m3'); if (!S) { window.__pronto = true; return; }
+  if (S.classList.contains('fecho')) { document.fonts.load('700 80px Inter').then(() => document.fonts.ready).then(() => {
+    const T = document.querySelector('.fim-t'), r = document.createRange(); r.selectNodeContents(T);
+    const f = T.querySelectorAll('br').length + 1, n = () => Math.round(T.getBoundingClientRect().height / parseFloat(T.style.fontSize));
+    let ok = false;
+    if (f > 1) for (const tam of [112, 108, 104, 100, 96, 92, 88, 84, 80, 76]) { T.style.fontSize = tam + 'px'; if (n() === f && T.scrollWidth <= T.clientWidth + 1) { ok = true; break; } }
+    if (!ok) for (const tam of [112, 104, 98, 92, 86, 80, 74]) { T.style.fontSize = tam + 'px'; if (n() <= (tam > 98 ? 2 : 3) && T.scrollWidth <= T.clientWidth + 1) break; }
+    window.__pronto = true; }); return; }
+  const capa = S.classList.contains('capa'), B = S.querySelector('.body');
+  const linhas = e => { const r = document.createRange(); r.selectNodeContents(e); const ys = [];
+    for (const q of r.getClientRects()) if (q.width > 1 && !ys.some(y => Math.abs(y - q.bottom) < q.height * .5)) ys.push(q.bottom); return ys.length; };
+  function ajusta(){
+    const eb = B.querySelector('.eyebrow');
+    if (!capa && eb) S.querySelector('.sobre').appendChild(eb);
+    const filhos = [...B.children].filter(e => e.tagName !== 'STYLE');
+    const ti = filhos.findIndex(e => e.matches('.h1,.h2,.h3') || e.querySelector('.h1,.h2,.h3'));
+    if (ti < 0 || filhos[ti].querySelector('img,.card') ) { B.classList.add('livre'); window.__info = {livre: true}; window.__pronto = true; return; }
+    let k = ti + 1; while (k < filhos.length && filhos[k].matches('.p')) k++;
+    const resto = document.createElement('div'); resto.className = 'resto';
+    const cont = document.createElement('div'); cont.className = 'conteudo'; resto.appendChild(cont);
+    filhos.slice(k).forEach(e => cont.appendChild(e)); B.appendChild(resto);
+    if (!capa && cont.querySelector('img')) resto.classList.add('palco');
+    // título
+    const T = filhos[ti].matches('.h1,.h2,.h3') ? filhos[ti] : filhos[ti].querySelector('.h1,.h2,.h3');
+    const fixo = S.dataset.titulo ? [parseFloat(S.dataset.titulo)] : null;
+    const tams = fixo || (capa ? [132, 126, 120, 114, 108, 102, 96, 90] : [84, 80, 76, 72, 68, 64, 60]);
+    const palco = resto.classList.contains('palco'); let feito = false;
+    if (palco && !fixo) for (const tam of [84, 80, 76, 72, 68]) { T.style.fontSize = tam + 'px'; T.style.lineHeight = 1.04;       // com tela real, título de 1 linha
+      if (linhas(T) === 1 && T.scrollWidth <= T.clientWidth + 1) { feito = true; break; } }
+    if (capa && !fixo && T.querySelectorAll('br').length === 1) for (const tam of [120, 114, 108, 102, 98, 94]) { T.style.fontSize = tam + 'px'; T.style.lineHeight = .99;      // duas frases, duas linhas
+      if (linhas(T) === 2 && T.scrollWidth <= T.clientWidth + 1) { feito = true; break; } }
+    if (!feito) for (const tam of tams) { T.style.fontSize = tam + 'px'; T.style.lineHeight = capa ? .99 : 1.04;
+      const n = linhas(T), cabe = T.scrollWidth <= T.clientWidth + 1;
+      if (cabe && (n <= 2 || (capa && n <= 3 && tam <= 114) || (capa && n > 3 && tam <= 96) || (!capa && tam <= 60))) break; }
+    // o que vem depois: zoom até ocupar a altura livre, sem passar da largura
+    const zmax = parseFloat(S.dataset.zmax || (cont.querySelector('img') ? 1.5 : 1.3));
+    const lim = resto.getBoundingClientRect(), cs = getComputedStyle(resto);
+    const altura = lim.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const x0 = resto.classList.contains('palco') ? lim.left + 24 : 64, x1 = 1080 - x0;
+    const els = [...cont.querySelectorAll('*')].filter(e => !e.closest('svg') || e.tagName === 'svg').filter(e => !(e.tagName === 'IMG' && getComputedStyle(e.parentElement).overflow === 'hidden'));
+    cont.style.zoom = 1; const larg = cont.getBoundingClientRect().width;
+    const base = els.map(e => ({e, sobra: e.scrollWidth - e.clientWidth}));
+    // textos de colunas estreitas não podem ganhar linhas; os largos podem
+    const estreitos = els.filter(e => e.tagName !== 'svg' && [...e.childNodes].some(n => n.nodeType === 3 && n.textContent.trim())
+      && e.getBoundingClientRect().width < larg * .46).map(e => ({e, n: linhas(e)})).map(b => ({e: b.e, n: b.n >= 3 ? b.n + 2 : b.n}));
+    // linhas com itens lado a lado: a folga entre os itens não some, e uma grade que quebra em linhas não muda de número de colunas
+    const flex = els.filter(e => e.tagName !== 'svg' && /flex|grid/.test(getComputedStyle(e).display) && e.children.length > 1);
+    const vao = e => { let m = 1e9; const c = [...e.children].map(q => { const g = document.createRange(); g.selectNodeContents(q); const a = q.getBoundingClientRect(), b = g.getBoundingClientRect();
+        const cru = getComputedStyle(q).backgroundColor === 'rgba(0, 0, 0, 0)' && q.tagName !== 'svg' && b.width; return cru ? {top: a.top, bottom: a.bottom, left: b.left, right: b.right} : a; });
+      for (let i = 1; i < c.length; i++) if (c[i].left > c[i-1].left && c[i].top < c[i-1].bottom && c[i-1].top < c[i].bottom) m = Math.min(m, c[i].left - c[i-1].right); return m; };
+    const fileiras = e => new Set([...e.children].map(q => Math.round(q.getBoundingClientRect().top))).size;
+    const sobraDir = e => { const r = e.getBoundingClientRect(); let m = -1e9; for (const q of e.querySelectorAll('*')) { if (q.closest('svg') && q.tagName !== 'svg') continue; if (!q.children.length && q.textContent.trim()) { const g = document.createRange(); g.selectNodeContents(q); m = Math.max(m, g.getBoundingClientRect().right); } } return r.right - m; };
+    const cartoes = els.filter(e => e.matches('.card,.sombra') || parseFloat(getComputedStyle(e).borderTopLeftRadius) >= 20 && getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)').map(e => ({e, v: sobraDir(e)})).filter(b => b.v > 6 && b.v < 1e8);
+    const vaos = flex.map(e => ({e, v: vao(e), f: e.children.length >= 12 ? fileiras(e) : 0}));
+    cont.style.zoom = 1; const h1 = cont.getBoundingClientRect().height;
+    const fora1 = els.some(e => { const r = e.getBoundingClientRect(); return r.width && (r.right > x1 + 1 || r.left < x0 - 1); });
+    const bom = z => { cont.style.zoom = z; if (cont.getBoundingClientRect().height > altura) return false;
+      if (!fora1) for (const e of els) { const r = e.getBoundingClientRect(); if (r.width && (r.right > x1 + 1 || r.left < x0 - 1)) return false; }
+      for (const b of base) if (b.sobra <= 0 && b.e.clientWidth > 0 && b.e.scrollWidth - b.e.clientWidth > 1) return false;
+      for (const b of estreitos) if (linhas(b.e) > b.n) return false;
+      for (const b of cartoes) if (sobraDir(b.e) / z < Math.min(b.v, 22) - 1) return false;
+      for (const b of vaos) { if (b.v < 1e8 && vao(b.e) < Math.min(b.v - 1, 18)) return false; if (b.f && fileiras(b.e) !== b.f) return false; }
+      return true; };
+    if (capa) {      // na capa o desenho não se rearranja: só aumenta inteiro, a partir da esquerda ou do centro
+      cont.style.width = '896px'; let l = 1e9, r = -1e9; for (const e of els) { const q = e.getBoundingClientRect(); if (q.width && getComputedStyle(e).visibility !== 'hidden') { l = Math.min(l, q.left); r = Math.max(r, q.right); } }
+      const meio = (l + r) / 2 - 92, h = cont.getBoundingClientRect().height, esq = l < 100 && r < 900;
+      let z = Math.min(zmax, altura / h, (1080 - 2 * 76) / (r - l)); if (esq) z = Math.min(zmax, altura / h, (1004 - l) / (r - l)); z = Math.max(.6, z);
+      cont.style.zoom = z; cont.style.marginLeft = (esq ? 0 : (448 - meio * z) / z) + 'px';
+      window.__info = {z: +z.toFixed(2), titulo: T.style.fontSize, linhas: linhas(T), usa: +(cont.getBoundingClientRect().height / altura).toFixed(2)};
+      window.__pronto = true; return; }
+    let z = 1; if (fora1 && h1 <= altura) z = 1; else { z = .7; for (let q = .7; q <= zmax + .001; q += .01) if (bom(q)) z = q; }
+    cont.style.zoom = z;
+    // sobrou altura: os cartões ganham respiro por dentro, em vez de um vazio em volta
+    const h2 = cont.getBoundingClientRect().height;
+    if (h2 < altura * .86 && !resto.classList.contains('palco')) {
+      const cor = e => getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)' && parseFloat(getComputedStyle(e).borderTopLeftRadius) >= 14 && e.getBoundingClientRect().height > 105 && e.getBoundingClientRect().width > 150;
+      const blocos = els.filter(e => e.tagName !== 'svg' && getComputedStyle(e).position === 'static' && cor(e) && !els.some(p => p !== e && p.contains(e) && cor(p)));
+      const tops = new Set(blocos.map(e => Math.round(e.getBoundingClientRect().top)));
+      const guarda = blocos.map(e => e.style.cssText), largs = blocos.map(e => e.getBoundingClientRect().width), alt0 = blocos.map(e => e.getBoundingClientRect().height);
+      const volta = () => blocos.forEach((e, i) => { e.style.cssText = guarda[i]; });
+      if (blocos.length) for (let p = Math.min(40, (altura * .9 - h2) / (2 * tops.size)) / z; p > 5; p *= .6) {
+        blocos.forEach((e, i) => { const c = getComputedStyle(e), pt = parseFloat(c.paddingTop), pb = parseFloat(c.paddingBottom);
+          if (!pt && e.children.length > 1 && c.display === 'block') return;
+          if (!pt) { e.style.minHeight = (alt0[i] / z + 2 * p) + 'px'; if (c.display === 'block') { e.style.display = 'flex'; e.style.flexDirection = 'column'; e.style.justifyContent = 'center'; } return; }
+          e.style.paddingTop = (pt + p) + 'px'; e.style.paddingBottom = (pb + p) + 'px'; if (e.style.height) e.style.height = 'auto'; });
+        for (const e of blocos) { const pai = e.parentElement, c = getComputedStyle(pai); if (c.display !== 'flex' || c.flexDirection !== 'row') continue;      // cartões lado a lado: mesma altura
+          const irm = blocos.filter(q => q.parentElement === pai); if (irm.length < 2) continue; const h = Math.max(...irm.map(q => q.getBoundingClientRect().height)); irm.forEach(q => { q.style.minHeight = (h / z) + 'px'; }); }
+        const ok = cont.getBoundingClientRect().height <= altura * .97 && blocos.every((e, i) => Math.abs(e.getBoundingClientRect().width - largs[i]) < 2 && e.getBoundingClientRect().height < alt0[i] + 4 * p * z + 60)
+          && els.every(e => { const r = e.getBoundingClientRect(); return fora1 || !r.width || (r.right <= x1 + 1 && r.left >= x0 - 1); });
+        if (ok) break; volta(); } }
+    window.__info = {z: +z.toFixed(2), titulo: T.style.fontSize, linhas: linhas(T), usa: +(cont.getBoundingClientRect().height / altura).toFixed(2)};
+    window.__pronto = true;
+  }
+  document.fonts.load('700 80px Inter').then(() => document.fonts.ready).then(() => {
+    const im = [...document.images].filter(i => !i.complete); Promise.all(im.map(i => new Promise(r => { i.onload = i.onerror = r; }))).then(ajusta); });
+})();
+"""
+
+def page(inner, theme="light", dados=""):
+    return f"<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><style>{CSS}</style></head><body><div class='slide {theme}'{dados}>{inner}</div><script>{AJUSTE}</script></body></html>"
+
+def progresso(idx, total):
+    return "<div class='prog'>" + "".join(f"<i class='{'on' if i < idx else ''}'></i>" for i in range(total)) + "</div>"
 
 def header(theme, idx=None, total=None):
     v = "color" if theme == "light" else "white"
-    right = f"<div class='count'>{idx}/{total}</div>" if idx else ""
-    return f"<div class='head'><div class='brand'>{logo_horizontal(v, 44)}</div>{right}</div>"
+    return f"<div class='head'><div class='brand'>{logo_horizontal(v, 44)}</div></div>"
 
 def footer(last=False, single=False):
     if single or last:
@@ -136,9 +282,13 @@ def footer(last=False, single=False):
         right = f"<span class='swipe'>Arraste {ARROW}</span>"
     return f"<div class='foot'><span>{HANDLE}</span>{right}</div>"
 
-def slide(theme, body, idx=None, total=None, single=False, extra=""):
-    last = idx is not None and idx == total
-    return page(extra + header(theme, idx, total) + f"<div class='body'>{body}</div>" + footer(last=last, single=single), theme)
+def slide(theme, body, idx=None, total=None, single=False, extra="", dados=""):
+    """Slide de dentro. Moldura de 24/12/2026: progresso no alto, sobretítulo e símbolo na mesma linha, título fixo."""
+    if single or not idx:
+        return page(extra + header(theme) + f"<div class='body' style='justify-content:center'>{body}</div>" + footer(single=True), theme)
+    simbolo = logo("color" if theme == "light" else "white" if theme == "green" else "dark", 34)
+    head = f"{progresso(idx, total)}<div class='head'><div class='sobre'></div><div class='brand'>{simbolo}</div></div>"
+    return page(extra + head + f"<div class='body'>{body}</div>" + footer(last=idx == total), theme + " m3 miolo", dados)
 
 # ---------------------------------------------------------------- visuais
 def v_month_bar():

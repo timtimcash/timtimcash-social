@@ -110,7 +110,7 @@ CSS = f"""
 /* gancho */
 #g .eyebrow{{position:absolute;left:90px;top:300px}}
 #gNum{{position:absolute;left:84px;top:345px;font-size:180px;font-weight:700;letter-spacing:-.055em;line-height:1;color:{A.INK};white-space:nowrap}}
-#gNum .rs{{font-size:.36em;color:{A.MUTED};margin-right:.2em}}
+#gNum .rs{{font-size:.36em;color:{A.MUTED};margin-right:.3em;letter-spacing:-.01em;font-weight:600}}
 #gSub{{position:absolute;left:90px;top:548px;font-size:88px;font-weight:700;letter-spacing:-.05em;line-height:1;color:{A.INK}}}
 #gSub b{{color:{K.CORAL_TXT}}}
 .cs{{position:absolute;width:{CEL}px;text-align:center;font-size:30px;font-weight:700;color:{A.MUTED}}}

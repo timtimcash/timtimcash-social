@@ -34,7 +34,7 @@ def r01():
   <div class="x" style="top:990px" data-a="1.2" data-pop="1"><span style="display:inline-block;transform:rotate(-4deg);border:10px solid {cor};color:{cor};border-radius:28px;padding:14px 40px;font-size:96px;font-weight:700;letter-spacing:.04em">{txt}</span></div>
   <div class="x card" style="top:1220px;padding:32px 38px" data-a="1.7"><div style="font-size:40px;font-weight:600;letter-spacing:-.025em;line-height:1.25">{fato}</div></div>""" + fonte(fnt, 1510, 1.7))
     return dict(pasta=P01, semente=20270401, tom=2, bpm=118,
-        capa=dict(fundo="papel", eb="1º de abril", titulo="Verdade ou mentira? 3 frases sobre dinheiro.", tam=120, extra=f"""
+        capa=dict(fundo="papel", eb="1º de abril", titulo="Verdade ou<br>mentira?", tam=150, extra=f"""
   <div class="x" style="top:1080px;display:flex;gap:26px">
     <span style="transform:rotate(-4deg);border:10px solid {BRAND};color:{BRAND};border-radius:28px;padding:12px 34px;font-size:82px;font-weight:700;letter-spacing:.04em">VERDADE</span></div>
   <div class="x" style="top:1290px;display:flex;justify-content:flex-end">
@@ -75,7 +75,7 @@ def r05():
   <div class="x card" style="top:600px;padding:20px 44px 30px"><div>{lin("Plano de saúde", rs(PLANO), .3)}{lin("Escola, até o limite", rs(INSTR), .7)}{lin("1 dependente", rs(DEP), 1.1)}</div>
     <div style="display:flex;justify-content:space-between;align-items:baseline;padding-top:26px" data-a="1.6"><span style="font-size:44px;font-weight:700">Soma</span><span class="bn" style="font-size:84px;color:{INK}">{rs(DEDUC)}</span></div></div>
   <div class="x pq" style="top:1330px" data-a="1.9">Saúde não tem limite. Educação: até {rs(INSTR)} por pessoa. Dependente: {rs(DEP)} cada.</div>""" + fonte("Lei 9.250/1995, art. 8º · Receita Federal, tabelas de 2026.", 1500, 1.9)),
-            dict(tipo="quadro", dur=3.8, fundo="suave", tit="Vale o <b>maior desconto</b>. No exemplo, o simplificado.", html=f"""
+            dict(tipo="quadro", dur=3.8, fundo="suave", tit="Vale o <b>maior desconto</b>.<br>No exemplo, o simplificado.", html=f"""
   <div class="x" style="top:640px" data-a=".3"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="rt">Simplificado</span><b class="bn" style="font-size:84px">{rs(SIMPL, 0)}</b></div>
     <div class="trilho" style="margin-top:12px;background:#fff"><i style="background:{BRAND}" data-larg="900" data-a=".4" data-d=".9"></i></div></div>
   <div class="x" style="top:900px" data-a="1.0"><div style="display:flex;justify-content:space-between;align-items:baseline"><span class="rt">Completo</span><b class="bn" style="font-size:84px">{rs(DEDUC, 0)}</b></div>
@@ -94,7 +94,7 @@ def r09():
     d.update(EMPATA=EMPATA, CEM=CEM)
     vmax = max(f(d["MINHA"]), f(d["IPCA"])) * 1.1
     base.update(tom=-1, bpm=104,
-        capa=dict(fundo="tinta", eb="Inflação pessoal", titulo=f"O IPCA de {d['MES_B']} saiu. Quanto o seu salário precisa subir?", tam=104, extra=f"""
+        capa=dict(fundo="tinta", eb="Inflação pessoal", titulo="Quanto o seu salário precisa subir?", tam=124, extra=f"""
   <div class="x" style="top:1080px"><div class="rt">Reajuste que empata, no exemplo</div><div class="bn" style="font-size:250px;color:{MENTA};margin-top:6px">{EMPATA}%</div>
     <div class="pq" style="margin-top:16px">IPCA do período: {d['IPCA']}%</div></div>"""),
         gancho=dict(eb="Inflação pessoal", frase=f"O IPCA de {d['MES_B']} saiu. Quanto o seu salário precisa <b>subir</b>?", estilo="font-size:96px", extra=
@@ -131,7 +131,7 @@ def r12b():
             + '<div class="x pq" style="top:1440px" data-a="1.7">Prazo até o vencimento. Cartão de exemplo: fecha dia 3, vence dia 10.</div>'),
         cenas=[
             dict(tipo="tela", dur=3.8, img=img, topo=c["titulo"][1] - 40, tit="Todo cartão tem dois dias: o que <b>fecha</b> e o que <b>vence</b>.",
-                 aneis=[([c["titulo"][0] - 6, c["titulo"][1] - 4, 300, 62], .6, 0)]),
+                 aneis=[([c["titulo"][0] - 2, c["titulo"][1] - 3, 258, 58], .6, 0)]),
             dict(tipo="tela", dur=4.0, img=img, topo=c["titulo"][1] - 40, tit="A compra de 04/04 entrou na fatura que só vence em <b>10 de maio</b>.",
                  aneis=[(c["geladeira"][:4], .5, 2.0, "", 2), ([c["fatura"][0], c["fatura"][1], c["fatura"][2], c["fatura"][3]], 1.9, 0, "", 2)]),
             dict(tipo="quadro", dur=3.6, tit="Prazo maior <b>não é desconto</b>: a compra já ocupa o limite.", html=f"""
@@ -152,7 +152,7 @@ def r16():
     eq = re.search(r"No equilíbrio \(R\$ ([\d,]+)\)", c["equilibrio"][4]).group(1)
     R16.update(GE=GE, PE=PE, PR=PR, PP=PP, QUEDA=QUEDA, CMED=CMED, CHOJE=CHOJE, DEV=DEV, EQ=eq)
     return dict(pasta=P16, semente=20270416, tom=-3, bpm=100,
-        capa=dict(fundo="suave", eb="Investir lá fora", titulo="Rendeu em euro. Perdeu em reais.", tam=128, extra=f"""
+        capa=dict(fundo="suave", eb="Investir lá fora", titulo="Rendeu em euro.<br>Perdeu em reais.", tam=114, extra=f"""
   <div class="x" style="top:1010px"><div class="rt">Em euro</div><div class="bn" style="font-size:190px;color:{BRAND_DARK};margin-top:6px">+{PE}%</div></div>
   <div class="x" style="top:1300px"><div class="rt">Em reais</div><div class="bn" style="font-size:190px;color:{CORAL_F};margin-top:6px">−{PP}%</div></div>"""),
         gancho=dict(eb="Investir lá fora", frase="Rendeu em euro. <b>Perdeu em reais.</b>", extra=f"""
@@ -161,11 +161,11 @@ def r16():
   <div class="x pq" style="top:1450px" data-a="1.7">A mesma carteira, no mesmo dia. Exemplo ilustrativo.</div>"""),
         cenas=[
             dict(tipo="tela", dur=3.8, img=img, topo=c["topo"][1] - 20, tit=f"Em Remessas: <b>+{PE}% em euro</b> e −{PP}% em reais.",
-                 aneis=[([22, c["chip_eur"][1] - 14, 330, 46], .6, 0)]),
+                 aneis=[([24, c["chip_eur"][1] - 4, 326, 25], .6, 0)]),
             dict(tipo="tela", dur=4.4, img=img, topo=c["de_onde"][1] - 14, tit=f"O euro ficou {QUEDA}% mais barato e devolveu <b>R$ {DEV}</b>.",
                  aneis=[(c["frase"][:4], .7, 0, "coral", 8)]),
             dict(tipo="tela", dur=4.0, img=img, topo=c["cambio"][1] - 14, tit=f"O ponto de equilíbrio: euro a <b>R$ {eq}</b>. Abaixo dele, prejuízo em reais.",
-                 aneis=[(c["equilibrio"][:4], .7, 0, "", 4)]),
+                 aneis=[([c["equilibrio"][0] - 6, c["equilibrio"][1], c["equilibrio"][2] + 12, c["equilibrio"][3]], .7, 0, "", 4)]),
         ],
         fim=("Remessas ao exterior no timtimcash Premium", "Cada moeda na sua moeda, e em reais."))
 R16 = {}

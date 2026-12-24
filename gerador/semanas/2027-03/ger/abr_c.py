@@ -162,10 +162,18 @@ def post_22():
         return f"""<div style='background:{TINTA_2};border:2px solid {TINTA_FIO};border-radius:24px;padding:22px 24px;display:flex;align-items:center;gap:18px'>
   <div style='width:56px;height:56px;border-radius:16px;background:#13261C;display:flex;align-items:center;justify-content:center;flex:none'>{svg_icone(ip, 32, MENTA, 2)}</div>
   <span style='font-size:31px;font-weight:700;letter-spacing:-.03em;color:#fff;line-height:1.15'>{nome}</span></div>"""
-    chips = [(I_LUPA, "Relatórios e Diagnóstico"), (I_SETAS, "Comparar"), (I_ALTA, "Simulação futura"), (I_GLOBO, "Remessas ao exterior"), (I_PERCENT, "Inflação pessoal"), (I_COROA, "E nenhum limite")]
+    # mosaico com quatro telas reais do post
+    a_, b_, c_, k_ = REL22["mudou"], SIM22["painel"], REM22["topo"], INF22["kpi"]
+    quadro = lambda html, x, y: f"<div style='position:absolute;left:{x}px;top:{y}px'>{html}</div>"
+    mosaico = f"""<div style='position:relative;width:896px;height:652px'>
+{quadro(rec(P22, "celular-simulacao.png", b_[1], b_[1] + 252, largura=438, x0=14, x1=376), 0, 0)}
+{quadro(rec(P22, "celular-remessas.png", c_[1] + 53, c_[1] + 53 + 168, largura=438, x0=14, x1=376), 458, 0)}
+{quadro(rec(P22, "celular-inflacao.png", k_[0][2] - 10, k_[2][2] + k_[2][4] + 10, largura=438, x0=14, x1=376), 0, 325)}
+{quadro(rec(P22, "celular-relatorios-marco.png", a_[1], a_[1] + 346, largura=438, x0=14, x1=376), 458, 230)}
+</div><div style='text-align:center;font-size:24px;font-weight:500;color:{DARK_TEXTO}'>Telas reais do timtimcash, com dados de exemplo.</div>"""
     s = [capa("tinta", f"""<div class='eyebrow'>timtimcash Premium</div>
 <div class='h1' style='font-size:118px'>O que entra <span style='color:{MENTA}'>no plano.</span></div>
-<div style='display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:52px'>{''.join(chip(*c) for c in chips)}</div>""", 1, T)]
+{mosaico}""", 1, T)]
     m = REL22["mudou"]
     s.append(slide_tela("1 · Relatórios e Diagnóstico", "O que mudou no mês.", "Os maiores desvios em relação à sua média de 12 meses. No exemplo, o transporte de março ficou R$ 459,05 acima.",
                         rec(P22, "celular-relatorios-marco.png", m[1], m[1] + m[3], largura=630, x0=14, x1=376), 2, T, tam_h=76, tam_p=34, mt=28))
@@ -221,7 +229,7 @@ def post_26():
     + it(None, "Escolha como pagar", "À vista ou em quantas vezes. Parcela também é conta do mês.", 3, True), pad="10px 40px")}</div>""", 2, T))
     y0, y1 = C26["busca"][1] - 14, C26["linha"][1] + C26["linha"][3] + 6
     s.append(slide_tela("No timtimcash", "O teto vira limite.", "Em Orçamentos, Definir orçamentos: procure Presentes e doações e digite o valor. A barra mostra quando o gasto chega perto do limite.",
-                        rec(P26, "celular-definir-limites-presentes.png", y0, y1, largura=680, x0=14, x1=376), 3, T, tam_h=84, tam_p=35))
+                        rec(P26, "celular-definir-limites-presentes.png", y0, y1, largura=720, x0=1, x1=389), 3, T, tam_h=84, tam_p=35))
     def parc(n):
         return f"""<div style='flex:1;background:#fff;border:2px solid {FIO};border-radius:26px;padding:26px 12px;text-align:center' class='sombra'>
   <div style='font-size:25px;font-weight:700;letter-spacing:.08em;color:{MUTED}'>{n}ª FATURA</div><div class='big' style='font-size:46px;margin-top:10px;white-space:nowrap'>{reais(PARC)}</div></div>"""

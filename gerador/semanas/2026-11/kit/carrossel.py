@@ -54,17 +54,32 @@ TEMA = {"papel": ("light", "color"), "tinta": ("dark", "dark"), "suave": ("soft"
 NOTA_TELA = "<div class='nota' style='text-align:center'>Tela real do timtimcash, com dados de exemplo.</div>"
 
 
-def capa(fundo, corpo, idx, total):
-    """Capa no fundo do calendário: só sobretítulo, título curto e um visual forte (sem parágrafo)."""
+I_SALVAR = '<path d="M6.500 3.500h11v17L12 16.500l-5.500 4z"/>'.replace(".500", ".5")
+I_ENVIAR = '<path d="M21 3 10.500 13.500M21 3l-6.500 18-4-7.500L3 9.500z"/>'.replace(".500", ".5")
+I_SEGUIR = '<circle cx="10" cy="8" r="3.800"/><path d="M3 20c.700-3.700 3.300-5.500 7-5.500 1.600 0 3 .300 4.100 1"/><path d="M18.500 14.500v6M15.500 17.500h6"/>'
+for _q in ("I_SEGUIR",):
+    globals()[_q] = re.sub(r"(\.\d)00\b", r"\1", globals()[_q])
+
+
+def capa(fundo, corpo, idx, total, dados=""):
+    """Capa no fundo do calendário: só sobretítulo, título curto e um visual forte (sem parágrafo). Sem contador: o Instagram já
+    mostra "1/7" no post e, na grade, põe o ícone do carrossel nesse canto."""
     tema, logo_var = TEMA[fundo]
-    head = f"<div class='head'><div class='brand'>{logo_horizontal(logo_var, 44)}</div><div class='count'>{idx}/{total}</div></div>"
-    return page(EXTRA + EXTRA_CAPA + head + f"<div class='body'>{corpo}</div>" + footer(), tema)
+    head = f"<div class='head'><div class='brand'>{logo_horizontal(logo_var, 48)}</div></div>"
+    seta = ARROW.replace('width="30" height="30"', 'width="38" height="38"')
+    pe = f"<div class='foot'><span>{HANDLE}</span><span class='vai'>{seta}</span></div>"
+    return page(EXTRA + EXTRA_CAPA + head + f"<div class='body'>{corpo}</div>" + pe, tema + " m3 capa", dados)
 
 
 def fechamento_verde(titulo, lead, idx, total):
-    return slide("green", EXTRA + f"""
-<div class='h2'>{titulo}</div>
-<div class='lead'>{lead}</div>{v_cta_pill()}""", idx, total)
+    """Último slide: o que fazer com o post (salvar, enviar, seguir) e o caminho para o site."""
+    titulo = re.sub(r"(?<=[a-zà-ú0-9][.?!]) (?=[A-ZÀ-Ú0-9])", "<br>", titulo)          # uma frase por linha
+    def acao(icone, nome, texto):
+        return f"<div>{svg_icone(icone, 58, '#fff', 1.9)}<b>{nome}</b><span>{texto}</span></div>"
+    acoes = acao(I_SALVAR, "Salve", "para consultar depois") + acao(I_ENVIAR, "Envie", "para quem vai usar") + acao(I_SEGUIR, "Siga", "posts novos toda semana")
+    return page(EXTRA + progresso(idx, total) + f"<div class='head'><div class='brand'>{logo_horizontal('white', 54)}</div></div>"
+                + f"<div class='body'><div class='fim-t'>{titulo}</div><div class='fim-l'>{lead}</div><span class='pill'>Link na bio {ARROW}</span></div>"
+                + f"<div class='acoes'>{acoes}</div>" + footer(last=True), "green m3 fecho")
 
 
 def recorte(caminho, y0, y1, largura=760, x0=0, x1=None, raio=24):
@@ -74,12 +89,12 @@ def recorte(caminho, y0, y1, largura=760, x0=0, x1=None, raio=24):
     x1 = x1 or w
     esc = largura / (x1 - x0)
     alt = (y1 - y0) * esc
-    return f"""<div class='sombra' style='width:{largura}px;height:{alt:.0f}px;overflow:hidden;border-radius:{raio}px;background:#fff;border:1px solid {FIO};margin:0 auto'>
+    return f"""<div class='sombra' style='flex:none;width:{largura}px;height:{alt:.0f}px;overflow:hidden;border-radius:{raio}px;background:#fff;border:1px solid {FIO};margin:0 auto'>
   <img src="file://{caminho}" style='display:block;width:{w * esc:.1f}px;height:auto;margin-top:{-y0 * esc:.1f}px;margin-left:{-x0 * esc:.1f}px'></div>"""
 
 
 def svg_icone(caminhos, tam=42, cor=BRAND_DARK, traco=2):
-    return f"<svg width='{tam}' height='{tam}' viewBox='0 0 24 24' fill='none' stroke='{cor}' stroke-width='{traco}' stroke-linecap='round' stroke-linejoin='round'>{caminhos}</svg>"
+    return f"<svg style='flex:none' width='{tam}' height='{tam}' viewBox='0 0 24 24' fill='none' stroke='{cor}' stroke-width='{traco}' stroke-linecap='round' stroke-linejoin='round'>{caminhos}</svg>"
 
 
 def azulejo(caminhos, tam=84, icone=42):
@@ -127,6 +142,7 @@ def sem_quebra(html):
     html = html.replace("R$ ", "R$\u00a0").replace("US$ ", "US$\u00a0").replace("\u20ac ", "\u20ac\u00a0")
     html = re.sub(r"(\d) (meses|mês|dias|dia|anos|ano|vezes|parcelas|pedidos|categorias)\b", "\\1\u00a0\\2", html)
     html = re.sub(r"\b(dia|dias) (\d)", "\\1\u00a0\\2", html)
+    html = re.sub(r"(?<=[ >])(e|pré)-(mail|preenchida)", "\\1\u2011\\2", html)          # não quebra no hífen
     html = re.sub(r"(\d)x de", "\\1x\u00a0de", html)
     return html
 
@@ -146,7 +162,7 @@ MEDIR = """() => {
   }
   return {head: Math.round(hb.height), foot: Math.round(fb.height), sobra: body.scrollHeight - body.clientHeight,
           folga_topo: Math.round(topo - hb.bottom), folga_base: Math.round(fb.top - fundo),
-          dir: Math.round(dir), esq: Math.round(esq)};
+          dir: Math.round(dir), esq: Math.round(esq), ...(window.__info || {})};
 }"""
 
 
@@ -168,10 +184,10 @@ def renderizar(posts, saida=SAIDA, so=None):
             for i, html in enumerate(fn(), 1):
                 hp = os.path.join(html_dir, f"{nome}_{i:02d}.html")
                 open(hp, "w", encoding="utf-8").write(html)
-                pg.goto("file://" + hp); pg.evaluate("document.fonts.ready"); pg.wait_for_timeout(200)
+                pg.goto("file://" + hp); pg.wait_for_function("window.__pronto === true"); pg.wait_for_timeout(120)
                 m = pg.evaluate(MEDIR)
-                ruim = (m["head"] < 63 or m["foot"] < 39 or m["sobra"] > 0 or m["folga_topo"] < 36
-                        or m["folga_base"] < 36 or m["dir"] > 1080 - 60 or m["esq"] < 60)
+                ruim = (m["foot"] < 39 or (m["sobra"] > 0 and i > 1) or m["folga_topo"] < 10 or m["folga_base"] < 10
+                        or m["dir"] > 1080 - 40 or m["esq"] < 40)
                 problemas += ruim
                 png = pg.screenshot()
                 Image.open(io.BytesIO(png)).convert("RGB").save(os.path.join(destino, f"{i:02d}.jpg"), "JPEG",

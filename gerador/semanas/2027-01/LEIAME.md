@@ -61,3 +61,6 @@ textos, telas, tempos e trilhas não mudaram (o áudio de cada Reel e Story é i
 - Reel de 23/01 (Inflação pessoal): `../../avulsos/2026-12-14_novidades/inflacao_pessoal.py`, mesma trilha.
 - Stories de 05, 12 e 26/01: `../../avulsos/2026-12-11_stories/stories.py`. O Story de `2027-01-19_story-iof-da-remessa` (que sai em 09/03) também.
 - Os rascunhos de 15, 27 e 28/01 ficaram como estavam.
+
+## Revisão visual de 24/12/2026
+Os posts ainda por publicar ganharam a moldura nova (`gerador/MARCA.md`): carrosséis, capas dos Reels, entrada e saída dos títulos nos vídeos e o formato dos Stories. Fatos, textos, datas e trilhas não mudaram.

@@ -61,13 +61,13 @@ def post_01():
 </div>{fonte("Lei 14.754/2023, art. 2º.")}</div>""", 5, T))
     c = cx(P01)["celular-exportar-2026.png"]
     assert "Ano 2026" in c["periodo"][4] and "336 lançamentos" in c["total"][4]
-    esq = rec(P01, "celular-exportar-2026.png", c["titulo"][1] - 24, c["periodo"][1] + c["periodo"][3] + 24, largura=430)
-    dir_ = rec(P01, "celular-exportar-2026.png", c["formato"][1] - 18, c["botao"][1] + c["botao"][3] + 16, largura=430)
+    esq = rec(P01, "celular-exportar-2026.png", c["titulo"][1] - 24, c["periodo"][1] + c["periodo"][3] + 24, largura=700)
+    dir_ = rec(P01, "celular-exportar-2026.png", c["formato"][1] - 18, c["botao"][1] + c["botao"][3] + 16, largura=700)
     s.append(slide("light", EXTRA + f"""
 <div class='eyebrow'>No timtimcash</div>
 <div class='h3'>O ano de 2026 num arquivo.</div>
 <div class='p' style='margin-top:16px;font-size:35px'>Em Exportar, escolha o ano e o formato Excel. Sai tudo o que você lançou, para conferir com os informes.</div>
-<div class='visual' style='margin-top:40px'><div style='display:flex;gap:24px;align-items:center'>{esq}{dir_}</div>{NOTA_TELA}</div>""", 6, T))
+<div class='visual' style='margin-top:40px'><div style='display:flex;flex-direction:column;gap:20px;align-items:center'>{esq}{dir_}</div>{NOTA_TELA}</div>""", 6, T))
     s.append(fechamento_verde("Junte agora. Declare sem correria.",
                               "Exportar no timtimcash. No plano Grátis, no computador ou no celular.", 7, T))
     return [sem_quebra(h) for h in s]
@@ -84,11 +84,21 @@ def direito(n, titulo, texto, visual, fonte_txt, T, idx, tam=84):
 
 def post_13():
     T = 7
-    bolas = "".join(f"<div style='width:132px;height:132px;border-radius:40px;background:#fff;display:flex;align-items:center;justify-content:center;flex:none' class='sombra'>"
-                    f"{svg_icone(ip, 62, BRAND_DARK, 1.8)}</div>" for ip in (I_CLOCK, I_TAG, I_EYE, I_FERRAMENTA, I_PIX))
+    # a caixa da compra, com o selo da devolução
+    codigo = "".join(f"<rect x='{470 + x}' y='330' width='{w}' height='74' fill='{INK}'/>" for x, w in ((0, 6), (12, 3), (20, 9), (34, 4), (44, 3), (52, 10), (68, 4), (78, 7), (91, 3), (100, 9), (114, 4), (124, 6)))
+    caixa_ = f"""<div style='position:relative;width:896px;height:560px'><svg width='896' height='560' viewBox='0 0 896 560' fill='none' style='display:block;overflow:visible'>
+  <ellipse cx='448' cy='540' rx='350' ry='20' fill='{BRAND_DEEP}' opacity='.16'/>
+  <path d='M128 150 208 40h480l80 110z' fill='#EFECE2'/><path d='M400 150l22-110h52l22 110z' fill='{BRAND}'/>
+  <path d='M128 150h640v352a34 34 0 0 1-34 34H162a34 34 0 0 1-34-34z' fill='#fff'/><path d='M400 150h96v112l-24-18-24 18-24-18-24 18z' fill='{BRAND}'/>
+  <path d='M128 150h640' stroke='#DDD9CC' stroke-width='4'/>
+  <rect x='440' y='300' width='260' height='190' rx='16' fill='{BG}' stroke='{FIO}' stroke-width='3'/>{codigo}
+  <rect x='470' y='424' width='180' height='12' rx='6' fill='{CINZA_MEDIO}'/><rect x='470' y='450' width='120' height='12' rx='6' fill='{CINZA_CLARO}'/>
+  <g stroke='{CINZA_ESCURO}' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'><path d='M182 480v-62M164 436l18-18 18 18M242 480v-62M224 436l18-18 18 18'/></g></svg>
+  <div style='position:absolute;left:640px;top:-22px;width:216px;height:216px;border-radius:50%;background:{INK};box-shadow:0 0 0 14px {SOFT};display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff'>
+    <span class='big' style='font-size:104px;line-height:.92;color:{MENTA}'>7</span><span style='font-size:29px;font-weight:700;letter-spacing:-.02em;line-height:1.1;text-align:center'>dias para<br>desistir</span></div></div>"""
     s = [capa("suave", f"""<div class='eyebrow'>Dia do Consumidor · 15 de março</div>
-<div class='h1' style='font-size:104px'>Comprou pela internet? <span style='color:{BRAND_DEEP};white-space:nowrap'>5 direitos</span> que valem para você.</div>
-<div style='display:flex;justify-content:space-between;margin-top:64px'>{bolas}</div>""", 1, T)]
+<div class='h1' style='font-size:104px'>Comprou online?<br><span style='color:{BRAND_DEEP};white-space:nowrap'>5 direitos seus.</span></div>
+{caixa_}""", 1, T)]
 
     # 1 · 7 dias para desistir
     dias = "".join(f"<div style='flex:1;height:132px;border-radius:22px;background:{BRAND if i < 7 else CINZA_CLARO};display:flex;align-items:center;justify-content:center;"
@@ -128,7 +138,7 @@ def post_13():
 <div style='font-size:26px;font-weight:700;letter-spacing:.1em;color:{MUTED}'>PRAZO PARA CONSERTAR</div>
 {barra_('Loja ou fabricante', '30 dias', 190, CORAL_PALIDO, CORAL_FORTE)}
 <div style='font-size:27px;color:{MUTED};margin-top:20px;line-height:1.32'>Não consertou em 30 dias? Você escolhe: troca, dinheiro de volta ou desconto no preço.</div>""", pad="30px 40px")
-    s.append(direito(4, "Veio com defeito? Reclame.", "O prazo conta da entrega. Em defeito escondido, do dia em que ele aparece.", v4,
+    s.append(direito(4, "Veio com defeito?<br>Reclame.", "O prazo conta da entrega. Em defeito escondido, do dia em que ele aparece.", v4,
                      "Código de Defesa do Consumidor, arts. 18 e 26.", T, 5, tam=78))
 
     # 5 · desconto no Pix pode; escondido, não
@@ -169,14 +179,18 @@ def numero(n, titulo, sub, esq, dir_, obs, T, idx, rot_esq="VOCÊ DECLARA", rot_
 
 def post_17():
     T = 7
-    linhas = "".join(f"""<div style='display:flex;align-items:center;gap:20px;padding:19px 0;{'' if i == 3 else f'border-bottom:2px solid {MENTA};'}'>
-  <span class='big' style='font-size:54px;color:{BRAND_DEEP};width:52px'>{i + 1}</span>
-  <div style='flex:1'><div style='font-size:36px;font-weight:700;letter-spacing:-.03em'>{t}</div><div style='font-size:25px;color:{BRAND_DEEP};margin-top:2px'>{sub}</div></div>
-  <div style='width:58px;height:58px;border-radius:50%;background:#fff;color:{BRAND_DARK};font-size:40px;font-weight:700;display:flex;align-items:center;justify-content:center'>=</div></div>"""
-                     for i, (t, sub) in enumerate(QUATRO))
+    # as duas folhas, lado a lado: três números batem e um não (valores de exemplo)
+    PARES = [("Rendimentos", "62.400,00", "62.400,00"), ("Imposto retido", "3.180,40", "3.180,40"), ("Despesas médicas", "4.250,00", "3.250,00"), ("Dependentes", "1", "1")]
+    assert [p[0] for p in PARES] == [q[0] for q in QUATRO]
+    def folha_(rot, k):
+        ls = "".join(f"""<div style='height:104px;display:flex;flex-direction:column;justify-content:center;border-top:2px solid {FIO}'><span style='font-size:23px;font-weight:600;color:{MUTED}'>{p[0]}</span>
+  <b class='big' style='font-size:42px;line-height:1.1;color:{INK if p[1] == p[2] else CORAL_FORTE}'>{p[k]}</b></div>""" for p in PARES)
+        return f"<div class='sombra' style='width:414px;background:#fff;border-radius:28px;padding:26px 34px 12px'><div style='font-size:23px;font-weight:700;letter-spacing:.1em;color:{BRAND_DARK};padding-bottom:18px;white-space:nowrap'>{rot}</div>{ls}</div>"
+    sinais = "".join(f"<div style='position:absolute;left:409px;top:{85 + 104 * i}px;width:78px;height:78px;border-radius:50%;background:{BRAND if p[1] == p[2] else CORAL};box-shadow:0 0 0 9px {SOFT};color:#fff;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:700;line-height:1'>{'=' if p[1] == p[2] else '≠'}</div>" for i, p in enumerate(PARES))
+    linhas = f"<div style='position:relative;display:flex;justify-content:space-between'>{folha_('VOCÊ DECLARA', 1)}{folha_('A RECEITA RECEBE', 2)}{sinais}</div><div style='font-size:24px;font-weight:600;color:{BRAND_DEEP};margin-top:20px;text-align:center'>Valores de exemplo.</div>"
     s = [capa("suave", f"""<div class='eyebrow'>Imposto de Renda 2027</div>
 <div class='h1' style='font-size:104px'>Malha fina: <span style='color:{BRAND_DEEP};white-space:nowrap'>4 números</span> que precisam bater.</div>
-<div style='margin-top:44px'>{linhas}</div>""", 1, T)]
+{linhas}""", 1, T)]
 
     pontos = "".join(f"<i style='display:block;width:38px;height:38px;border-radius:11px;background:{CORAL if i < 5 else CINZA_CLARO}'></i>" for i in range(100))
     s.append(slide("light", EXTRA + f"""

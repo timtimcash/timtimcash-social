@@ -48,3 +48,10 @@ pelos mesmos geradores; textos, telas, tempos e trilhas não mudaram (o áudio d
 - Três títulos ganharam uma quebra fixa para manter a composição aprovada: 13/03, slide 6 ("Desconto no Pix pode." / "Escondido, não.");
   31/03, capa ("Trimestre" / "fechado. 3 telas" / "para ler o seu" / "começo de ano."); 11/04, slide 5 ("A taxa do cartão" / "não é a do noticiário.").
 - O Story de 09/03 é o de `posts/2027-01-19_story-iof-da-remessa/`, refeito com os de janeiro.
+
+## Revisão visual de 24/12/2026
+A pedido do dono, todos os posts agendados de 27/12/2026 a 30/04/2027 ganharam a moldura nova (`gerador/MARCA.md`). Fatos, textos, datas e trilhas não mudaram.
+- Capas redesenhadas: 13/03 ("Comprou online? 5 direitos seus."), 14/04 (o apartamento do erro 1), 17/03 (as duas folhas que precisam bater), 22/04 e 31/03 (telas reais no lugar dos ícones).
+- Títulos menores nas capas dos Reels de 01/04 e 09/04; quebras de linha acertadas nas outras.
+- Reels: a janela da tela real passou de 780 para 900 px. Stories: logotipo no gancho, que alterna tinta, verde e verde-claro, e texto no maior corpo que cabe.
+- `REEL_CAPA=1` grava só a capa; `REEL_PREVIA=auto` grava os quadros de conferência; `REEL_SOM_PRONTO=<posts>` reaproveita a trilha que já está no post.

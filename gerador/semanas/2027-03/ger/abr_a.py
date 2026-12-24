@@ -86,7 +86,7 @@ def post_11():
 <div class='h2'>A taxa é a do dia da compra.</div>
 <div class='p' style='margin-top:22px;font-size:37px'>O valor em reais fica definido no dia do gasto e não muda até o vencimento.</div>
 <div class='visual' style='margin-top:40px'>{cartao(f'''<div style='position:relative;padding-top:6px'><div style='position:absolute;left:16.6%;right:16.6%;top:22px;height:4px;background:{FIO}'></div>
-  <div style='display:flex;position:relative'>{ponto('Compra', 'a taxa do dia vale', BRAND)}{ponto('Fechamento', 'mesmo valor em reais', CINZA_ESCURO)}{ponto('Vencimento', 'mesmo valor em reais', CINZA_ESCURO)}</div></div>''', pad='34px 30px 36px')}
+  <div style='display:flex;position:relative'>{ponto('Compra', 'a taxa do dia vale', BRAND)}{ponto('Fechamento', 'não muda mais', CINZA_ESCURO)}{ponto('Vencimento', 'não muda mais', CINZA_ESCURO)}</div></div>''', pad='34px 30px 36px')}
 {faixa(I_CLOCK, "O banco publica a taxa de cada dia até as 10h do dia seguinte, e guarda o histórico.", SOFT, BRAND_DARK, tam=31)}
 {fonte("Banco Central, Resolução BCB 277/2022.")}</div>""", 3, T))
     s.append(slide("light", EXTRA + f"""
@@ -119,13 +119,16 @@ ERROS = [("Atualizar pelo valor de mercado.", "o preço de hoje do imóvel ou do
 
 def post_14():
     T = 7
-    def chip(i, t):
-        return f"""<div style='display:flex;align-items:center;gap:20px;padding:16px 0;{'' if i == 4 else f'border-bottom:2px solid {FIO};'}'>
-  <div style='width:54px;height:54px;border-radius:50%;background:{VERMELHO_SUAVE};display:flex;align-items:center;justify-content:center;flex:none'>{svg_icone(I_X, 30, CORAL_FORTE, 2.8)}</div>
-  <span style='font-size:35px;font-weight:700;letter-spacing:-.03em;color:{INK}'>{t.rstrip('.')}</span></div>"""
+    def linha_(rot, v, certo):          # o erro 1, na capa: o valor de hoje riscado e o que foi pago
+        return f"""<div style='display:flex;align-items:center;gap:26px;margin-top:{28 if certo else 32}px;padding:22px 28px;border-radius:26px;background:{SOFT if certo else VERMELHO_SUAVE}'>
+  <div style='width:76px;height:76px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;flex:none'>{svg_icone(I_CHECK if certo else I_X, 44, BRAND_DARK if certo else CORAL_FORTE, 3)}</div>
+  <span style='flex:1;font-size:36px;font-weight:600;color:{BRAND_DEEP if certo else CORAL_FORTE}'>{rot}</span>
+  <b class='big' style='font-size:80px;line-height:1;position:relative;color:{BRAND_DEEP if certo else CORAL_FORTE}'>{v}{'' if certo else f"<i style='position:absolute;left:-8px;right:-8px;top:52%;height:7px;border-radius:4px;background:{CORAL};transform:rotate(-3deg)'></i>"}</b></div>"""
     s = [capa("verde", f"""<div class='eyebrow'>Imposto de Renda 2027</div>
 <div class='h1' style='font-size:104px'>Bens e direitos: <span style='color:{SOFT};white-space:nowrap'>5 erros</span> que dão trabalho.</div>
-<div style='background:#fff;border-radius:30px;padding:10px 38px;margin-top:48px' class='sombra'>{''.join(chip(i, e[0]) for i, e in enumerate(ERROS))}</div>""", 1, T)]
+<div style='background:#fff;border-radius:36px;padding:34px 44px 40px' class='sombra'>
+  <div style='display:flex;align-items:center;gap:24px;padding-bottom:26px;border-bottom:2px solid {FIO}'>{azulejo(I_CASA, 92, 52)}<span style='flex:1;font-size:40px;font-weight:700;letter-spacing:-.03em;color:{INK}'>Apartamento</span><span style='font-size:23px;font-weight:700;letter-spacing:.1em;color:{MUTED}'>EXEMPLO</span></div>
+  {linha_('hoje vale', 'R$ 480 mil', False)}{linha_('você pagou', 'R$ 320 mil', True)}</div>""", 1, T)]
     for i, (titulo, errado, certo, fnt) in enumerate(ERROS, 1):
         def lado(rot, txt, fundo, cor_rot, ic, cor_ic):
             return f"""<div style='background:{fundo};border-radius:26px;padding:30px 34px;display:flex;gap:24px;align-items:flex-start;margin-top:18px'>
@@ -174,7 +177,7 @@ def post_30():
 {fonte(fnt)}</div>""", i + 1, T))
     c = cx(P19R)["celular-pendentes-maio.png"]
     s.append(slide_tela("No timtimcash", "Maio inteiro em Pendentes.", "O que vence e o que entra, antes de o mês começar. No exemplo, R$ 4.444,80 a pagar e a restituição prevista para o fim do mês.",
-                        rec(P19R, "celular-pendentes-maio.png", c["a_pagar"][1] - 62, c["a_receber"][1] + c["a_receber"][3] + 62, largura=600, x0=14, x1=376), 6, T, tam_h=76, tam_p=35))
+                        rec(P19R, "celular-pendentes-maio.png", c["a_pagar"][1] - 14, c["a_receber"][1] + c["a_receber"][3] + 47, largura=600, x0=14, x1=376), 6, T, tam_h=76, tam_p=35))
     s.append(fechamento_verde("Marque as 4. Comece pela primeira.",
                               "Pendentes no timtimcash. No plano Grátis, no computador ou no celular.", 7, T))
     return [sem_quebra(h) for h in s]

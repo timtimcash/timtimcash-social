@@ -26,6 +26,10 @@ def barra(top, rot, v, casas, suf, vmax, t, cor, cor_num="#fff", larg=900, pre="
   <div class="trilho" style="margin-top:16px"><i style="background:{cor}" data-larg="{larg * v / vmax:.0f}" data-a="{t + .05:.2f}" data-d=".8"></i></div></div>"""
 
 
+def folga(b, x=5):  # afasta o anel dos lados do texto
+    return [b[0] - x, b[1], b[2] + 2 * x, b[3]]
+
+
 def bx(b):          # caixa [x0, y0, x1, y1] -> [x, y, w, h]
     return [b[0], b[1], b[2] - b[0], b[3] - b[1]]
 
@@ -39,7 +43,7 @@ def r03():
     de_l = f"{MES[DE[:3]]} de {DE[4:]}"; ate_l = f"{MES[ATE[:3]]} de {ATE[4:]}"
     R03.update(ALTA=ALTA, HOJE=HOJE, DE=de_l, ATE=ate_l, CDI=cdi, POUP=poup)
     return dict(pasta=P03, semente=20270303, tom=1, bpm=110,
-        capa=dict(fundo="tinta", eb="Inflação", titulo="R$ 100 de 2017: quanto valem hoje?", tam=120, extra=f"""
+        capa=dict(fundo="tinta", eb="Inflação", titulo="R$ 100 de 2017:<br>quanto valem hoje?", tam=120, extra=f"""
   <div class="x" style="top:960px"><div class="rt">{de_l[0].upper() + de_l[1:]}</div><div class="bn" style="font-size:150px;color:{CINZA};margin-top:6px">R$ 100</div></div>
   <div class="x" style="top:1240px"><div class="rt">Hoje, para comprar o mesmo</div><div class="bn" style="font-size:220px;color:{MENTA};margin-top:6px"><span style="font-size:.44em;letter-spacing:-.01em;margin-right:.2em">R$</span>{HOJE}</div></div>"""),
         gancho=dict(eb="Inflação", frase=f"R$ 100 de 2017. Quanto precisa <b>hoje</b> para comprar o mesmo?", extra=f"""
@@ -82,7 +86,7 @@ def r07():
             dict(tipo="tela", dur=3.8, img=img, topo=2606, tit=f"2025 foi o contrário: {u25}% em dólar e <b>{r25}% em reais</b>.",
                  aneis=[([an["2025"][0] - 6, an["2025"][1] + 6, an["2025"][2] + 12, an["2025"][3] - 40], .5, 0, "coral")]),
             dict(tipo="tela", dur=3.6, img=img, topo=124, tit=f"Desde o começo: +{tot.group(2)}% em dólar, <b>+{tot.group(4)}% em reais</b>.",
-                 aneis=[([22, 296, 250, 76], .6, 0)]),
+                 aneis=[([24, 299, 246, 60], .6, 0)]),
         ],
         fim=("Remessas ao exterior no timtimcash Premium", "O rendimento e o câmbio, ano a ano."))
 R07 = {}
@@ -113,7 +117,7 @@ def r12(pasta=P12, semente=20270312, fundo="verde"):
             dict(tipo="tela", dur=3.8, img=img, topo=c["rsm"][1] - 24, tit=f"A sua inflação: <b>{MINHA}%</b>, {DIF} ponto {'acima' if LADO == 'Acima' else 'abaixo'} do IPCA.",
                  aneis=[(bx(c["kpi"][0][1:]), .6, 2.2, "", 8), (bx(c["kpi"][1][1:]), 2.1, 0, "", 8)]),
             dict(tipo="tela", dur=4.2, img=img, topo=l0[2] - 60, tit=f"De onde vem? <b>{G1}</b>: {G1PESO}% dos gastos, alta de {G1ALTA}%.",
-                 aneis=[(bx(l0[1:]), .6, 2.4, "", 6), (bx(l1[1:]), 2.3, 0, "", 6)]),
+                 aneis=[(folga(bx(l0[1:])), .6, 2.4, "", 6), (folga(bx(l1[1:])), 2.3, 0, "", 6)]),
             dict(tipo="tela", dur=3.4, img=img, topo=c["bolso"][1] + 10, tit="E o que isso muda <b>no seu bolso</b>, em reais por mês.",
                  aneis=[(bx(c["cx"][0][1:]), .6, 0, "", 10)]),
         ],
@@ -137,13 +141,13 @@ def r15():
     assert "Liquidificador" in c["item"][4] and "289,90" in c["item"][4] and "8 de março" in c["dia"][4]
     css = ".rg{display:block;height:100%;border-radius:34px;width:0}"
     return dict(pasta=P15, semente=20270315, tom=-1, bpm=112, css=css,
-        capa=dict(fundo="verde", eb="Dia do Consumidor", titulo="Deu defeito no dia 80. Ainda tem garantia?", tam=116,
+        capa=dict(fundo="verde", eb="Dia do Consumidor", titulo="Deu defeito<br>no dia 80. Ainda<br>tem garantia?", tam=116,
                   extra=regua(1130, 0, fundo_trilho=A.BRAND_DARK, cor="#fff", cor_txt="#fff", fixo=True)
                   + f'<div class="x" style="top:1330px;font-size:44px;font-weight:600;color:#fff;letter-spacing:-.02em">Produto durável: 90 dias para reclamar.</div>'),
         gancho=dict(eb="Dia do Consumidor", frase="Deu defeito no <b>dia 80</b>. Ainda tem garantia?", extra=regua(980, .3, ate=80) +
                     '<div class="x pq" style="top:1200px" data-a="1.5">Dias contados da entrega do produto.</div>'),
         cenas=[
-            dict(tipo="quadro", dur=3.8, tit="Tem. Produto durável: <b>90 dias</b> para reclamar de defeito.", html=
+            dict(tipo="quadro", dur=3.8, tit="Tem. Produto durável:<br><b>90 dias</b> para reclamar.", html=
                  regua(640, .3, fundo_trilho=FIO, cor=BRAND, cor_txt=MUTED) + f"""
   <div class="x card" style="top:860px;padding:36px 40px" data-a=".8"><div style="font-size:30px;font-weight:700;letter-spacing:.12em;color:{MUTED}">PRAZO PARA RECLAMAR</div>
     <div style="display:flex;gap:40px;margin-top:20px"><div><div class="bn" style="font-size:110px;color:{BRAND_DARK}">90 dias</div><div class="pq" style="margin-top:8px">produto durável</div></div>
@@ -156,7 +160,7 @@ def r15():
   <div class="x card" style="top:1100px;padding:34px 40px" data-a="1.5"><div style="font-size:42px;font-weight:600;letter-spacing:-.025em;line-height:1.25">A garantia do contrato é complementar à legal. Ela tem de vir por escrito.</div></div>
   <div class="x pq" style="top:1500px;font-size:28px" data-a="1.5"><b style="color:{INK}">Fonte:</b> Código de Defesa do Consumidor, art. 50.</div>"""),
             dict(tipo="tela", dur=3.8, img=img, topo=330, tit="Qual foi a data da compra? <b>A busca acha.</b>",
-                 aneis=[([56, c["busca"][1] - 8, 280, 54], .5, 1.7), ([c["dia"][0] + 4, c["dia"][1], c["dia"][2] - 8, c["item"][1] + c["item"][3] - c["dia"][1]], 1.6, 0)]),
+                 aneis=[([30, c["busca"][1] - 5, 330, 48], .5, 1.7), ([c["dia"][0] + 4, c["dia"][1], c["dia"][2] - 8, c["item"][1] + c["item"][3] - c["dia"][1]], 1.6, 0)]),
         ],
         fim=("Transações no timtimcash", "No plano Grátis, no computador ou no celular."))
 
@@ -175,7 +179,7 @@ def r19():
                 f'<span style="font-size:36px;font-weight:700;color:{MENTA if escuro else BRAND_DARK};width:120px">{d}</span><span style="flex:1;font-size:36px;font-weight:600;color:{cor};letter-spacing:-.02em">{n}</span>'
                 f'<span class="bn" style="font-size:44px;color:{cor}">R$ {v.replace(",00", "")}</span></div>')
     return dict(pasta=P19, semente=20270319, tom=0, bpm=114,
-        capa=dict(fundo="papel", eb="Contas a pagar", titulo="O que ainda vence este mês?", tam=124,
+        capa=dict(fundo="papel", eb="Contas a pagar", titulo="O que ainda<br>vence este mês?", tam=114,
                   extra="".join(chip(i, d, n, v, False) for i, (d, n, v, _) in enumerate(contas)).replace("top:880px", "top:880px").replace("top:1012px", "top:1012px")
                   + f'<div class="x" style="top:1420px;display:flex;justify-content:space-between;align-items:baseline"><span class="rt">A pagar até o fim de março</span><span class="bn" style="font-size:110px;color:{BRAND_DARK}">R$ {TOTAL}</span></div>'),
         gancho=dict(eb="Contas a pagar", frase="O que ainda <b>vence</b> este mês?", estilo="top:356px", extra="".join(chip(i, d, n, v) for i, (d, n, v, _) in enumerate(contas))
@@ -227,7 +231,7 @@ def r22():
   <div class="x card" style="top:1170px;padding:34px 40px;display:flex;align-items:center;gap:30px" data-a="2.0"><div class="bn" style="font-size:120px;color:{BRAND_DARK}">{br(VEZES, 1)}×</div>
     <div style="font-size:38px;font-weight:600;letter-spacing:-.025em;line-height:1.25">No exemplo, o quilo do ovo custa mais que o dobro do quilo da barra.</div></div>
   <div class="x pq" style="top:1500px;font-size:28px" data-a="2.0">Preços de exemplo, por quilo.</div>"""),
-            dict(tipo="quadro", dur=3.2, fundo="suave", tit="O ovo tem a festa. <b>O quilo ajuda a escolher.</b>", html=f"""
+            dict(tipo="quadro", dur=3.2, fundo="suave", tit="O ovo tem a festa.<br><b>O quilo ajuda a escolher.</b>", html=f"""
   <div class="x" style="top:700px;font-size:64px;font-weight:700;letter-spacing:-.04em;line-height:1.12;color:{INK}" data-a=".3">Antes de comprar, olhe o peso na embalagem e faça a conta.</div>
   <div class="x" style="top:1130px;display:flex;gap:22px" data-a="1.0"><div style="flex:1;background:#fff;border-radius:30px;padding:30px 34px"><div class="rt" style="color:{MUTED}">preço</div><div class="bn" style="font-size:80px;margin-top:6px">R$</div></div>
     <div style="display:flex;align-items:center;font-size:90px;font-weight:700;color:{BRAND_DEEP}">÷</div>
@@ -263,9 +267,9 @@ def r27():
   <div class="x card" style="top:1230px;padding:30px 38px" data-a="1.5"><div style="font-size:40px;font-weight:600;letter-spacing:-.025em;line-height:1.25">É teto, não aumento automático: a farmácia pode cobrar menos.</div></div>
   <div class="x pq" style="top:1500px;font-size:28px" data-a="1.5"><b style="color:{INK}">Fonte:</b> CMED, resolução de março de 2026. O teto de 2027 sai no fim de março.</div>"""),
             dict(tipo="tela", dur=4.4, img=[i0, i1], topo=236, troca=[[1.0, 1]], tit="Quanto você gasta? Busque <b>farmácia</b> em Transações.",
-                 toques=[(206, 423, .55)], aneis=[([56, c["busca"][1] - 8, 280, 54], 1.2, 0)]),
+                 toques=[(206, 423, .55)], aneis=[([30, c["busca"][1] - 5, 330, 48], 1.2, 0)]),
             dict(tipo="tela", dur=3.4, img=i1, topo=300, tit=f"No exemplo, <b>R$ {SOMA}</b> em {N} compras, só em 2027.",
-                 aneis=[([29, c["soma"][1] - 30, 332, 62], .6, 0)]),
+                 aneis=[([26, c["soma"][1] - 20, 204, 57], .6, 0)]),
         ],
         fim=("Transações no timtimcash", "A busca soma o que encontra. No plano Grátis."))
 R27 = {}

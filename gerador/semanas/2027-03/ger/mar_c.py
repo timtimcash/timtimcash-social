@@ -60,7 +60,7 @@ def post_05():
 <div class='h3' style='font-size:72px'>Limite por subcategoria.</div>
 <div class='p' style='margin-top:16px;font-size:35px'>Em Orçamentos, Definir limites, escolha o nível: nos grupos ou nas subcategorias.</div>
 <div class='visual' style='margin-top:30px'>{tira}<div style='height:14px'></div>{grupo}{NOTA_TELA}</div>""", 5, T))
-    s.append(fechamento_verde("O grupo mostra quanto. A subcategoria mostra onde.",
+    s.append(fechamento_verde("O grupo mostra quanto. A subcategoria, onde.",
                               "Categorias e subcategorias no timtimcash. No plano Grátis, no computador ou no celular.", 6, T))
     return [sem_quebra(h) for h in s]
 
@@ -128,14 +128,19 @@ m = re.search(r"A maior força foi (\w+), \+R\$ ([\d.]*\d)", CMP["texto"]); FORC
 
 def post_31():
     T = 6
-    def tile(n, nome, sub, ip):
-        return f"""<div style='flex:1;background:{TINTA_2};border:2px solid {TINTA_FIO};border-radius:30px;padding:28px 26px 26px;height:300px;display:flex;flex-direction:column;justify-content:space-between'>
-  <div style='display:flex;justify-content:space-between;align-items:flex-start'><span class='big' style='font-size:76px;line-height:.9;color:{MENTA}'>{n}</span>
-    <div style='width:60px;height:60px;border-radius:18px;background:#13261C;display:flex;align-items:center;justify-content:center'>{svg_icone(ip, 34, MENTA, 2)}</div></div>
-  <div><div style='font-size:33px;font-weight:700;letter-spacing:-.03em;color:#fff'>{nome}</div><div style='font-size:24px;color:{DARK_TEXTO};margin-top:6px;line-height:1.25'>{sub}</div></div></div>"""
+    # leque com as três telas reais do post
+    d0, c0, y00 = REL["diag"], REL["cascata"], CMP["dif"][1] - 100
+    def carta(html, x, y, g, n, lado="left"):
+        return (f"<div style='position:absolute;left:{x}px;top:{y}px;transform:rotate({g}deg);transform-origin:50% 60%'>{html}"
+                f"<div style='position:absolute;{lado}:30px;top:-46px;width:68px;height:68px;border-radius:21px;background:{MENTA};color:{INK};font-size:44px;font-weight:700;display:flex;align-items:center;justify-content:center'>{n}</div></div>")
+    leque = f"""<div style='position:relative;width:896px;height:640px'>
+{carta(rec(P31, "celular-relatorios-2027.png", d0[1], d0[1] + 400, largura=430, x0=14, x1=376), 6, 60, -5, 1)}
+{carta(rec(P31, "celular-comparar-2027.png", y00, y00 + 290, largura=430, x0=14, x1=376), 460, 100, 5, 3, "right")}
+{carta(rec(P31, "celular-relatorios-2027.png", c0[1], c0[1] + c0[3], largura=470, x0=14, x1=376), 213, 26, 0, 2)}
+</div><div style='text-align:center;font-size:24px;font-weight:500;color:{DARK_TEXTO}'>Telas reais do timtimcash, com dados de exemplo.</div>"""
     s = [capa("tinta", f"""<div class='eyebrow'>timtimcash Premium</div>
-<div class='h1' style='font-size:100px'>Trimestre<br>fechado. <span style='color:{MENTA}'>3 telas</span><br>para ler o seu<br>começo de ano.</div>
-<div style='display:flex;gap:16px;margin-top:52px'>{tile(1, 'Diagnóstico', 'o resumo em uma frase', I_LUPA)}{tile(2, 'Cascata', 'da receita ao resultado', I_GRAFICO)}{tile(3, 'Comparar', 'este ano contra 2026', I_SETAS)}</div>""", 1, T)]
+<div class='h1' style='font-size:100px'>Trimestre fechado.<br><span style='color:{MENTA}'>3 telas para ler.</span></div>
+{leque}""", 1, T)]
     d = REL["diag"]
     s.append(slide_tela("1 · Diagnóstico", "O trimestre numa frase.", "No exemplo, as saídas passaram das entradas em R$ 688,90. E a tela já diz de onde veio o maior desvio.",
                         rec(P31, "celular-relatorios-2027.png", d[1], d[1] + 452, largura=510, x0=14, x1=376), 2, T, tam_h=76, tam_p=35))

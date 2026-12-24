@@ -19,10 +19,10 @@ import os, sys, shutil
 AQUI = os.path.dirname(os.path.abspath(__file__))
 LOTE1 = os.path.join(AQUI, "..", "2026-11-30_crescimento-lote1")
 sys.path.insert(0, LOTE1)
-from lote_comum import K, A, gancho, pagina          # noqa: E402
+from lote_comum import K, A, pagina                  # noqa: E402
 from reels_janfev_som import trilha                  # noqa: E402
 
-NB = " "
+NB = "\u00a0"
 DUR, G, R, TK, FIM = 13.5, 1.7, 4.4, 8.2, 10.4
 SAIDA = os.path.join(AQUI, "saida"); TRAB = os.path.join(AQUI, "trabalho")
 
@@ -98,32 +98,43 @@ ST = [
 ]
 
 CSS = f"""
+/* 24/12/2026: gancho com o logotipo e a pergunta no maior corpo que cabe; o símbolo no alto das cenas; a resposta e a lição ocupam a altura */
+#gk{{z-index:5}}
+#gk .lg0{{position:absolute;left:90px;top:300px}}
+#gkeb{{position:absolute;left:92px;top:470px}}
+#gkt{{position:absolute;left:90px;top:530px;width:900px;font-size:156px;line-height:.98;font-weight:700;letter-spacing:-.052em;text-wrap:balance;transform-origin:0 0}}
+#gk.tinta #gkt b{{color:{A.MENTA}}} #gk.verde #gkt b{{color:{A.SOFT}}} #gk.suave #gkt b{{color:{A.BRAND_DEEP}}}
+#gkp{{position:absolute;left:90px;top:1500px;width:900px;font-size:34px;font-weight:600;letter-spacing:-.015em}}
+#gkp .t0{{margin-top:20px;height:10px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.18)}} #gk.suave #gkp .t0{{background:rgba(6,95,70,.16)}}
+#gkp i{{display:block;height:10px;width:0;border-radius:99px;background:{A.MENTA}}} #gk.verde #gkp i{{background:#fff}} #gk.suave #gkp i{{background:{A.BRAND}}}
+.alto{{position:absolute;left:90px;top:296px;width:900px;height:44px;display:flex;align-items:center;justify-content:space-between}}
 #corpo{{visibility:hidden}}
 #tk{{z-index:4;visibility:hidden}}
 #fim{{z-index:6}}
-.q{{position:absolute;left:90px;top:360px;width:900px;font-size:64px;line-height:1.08;font-weight:700;letter-spacing:-.04em;text-wrap:balance;opacity:0}}
-.op{{position:absolute;left:90px;width:900px;height:170px;border-radius:40px;background:#fff;border:4px solid {A.FIO};
+.q{{position:absolute;left:90px;top:390px;width:900px;font-size:76px;line-height:1.04;font-weight:700;letter-spacing:-.04em;text-wrap:balance;opacity:0}}
+.op{{position:absolute;left:90px;width:900px;height:180px;border-radius:44px;background:#fff;border:4px solid {A.FIO};
   display:flex;align-items:center;gap:34px;padding:0 44px;opacity:0;box-shadow:0 14px 34px -18px rgba(15,20,16,.18)}}
-.op .l{{flex:none;width:86px;height:86px;border-radius:50%;background:{A.BG};border:3px solid {A.FIO};display:flex;align-items:center;
+.op .l{{flex:none;width:92px;height:92px;border-radius:50%;background:{A.BG};border:3px solid {A.FIO};display:flex;align-items:center;
   justify-content:center;font-size:40px;font-weight:700;color:{A.MUTED}}}
-.op .t{{font-size:50px;font-weight:700;letter-spacing:-.035em;line-height:1.05}}
-#o0{{top:640px}} #o1{{top:850px}}
+.op .t{{font-size:54px;font-weight:700;letter-spacing:-.035em;line-height:1.05}}
+#o0{{top:620px}} #o1{{top:824px}}
 .op.certa{{background:{A.SOFT};border-color:{A.BRAND}}}
 .op.certa .l{{background:{A.BRAND};border-color:{A.BRAND};color:#fff}}
-#pense{{position:absolute;left:90px;top:1100px;width:900px;opacity:0}}
+#pense{{position:absolute;left:90px;top:1080px;width:900px;opacity:0}}
 #pense .r{{font-size:32px;font-weight:600;color:{A.MUTED};letter-spacing:-.01em}}
 #pense .trilho{{margin-top:22px;height:16px;border-radius:99px;background:{A.FIO};overflow:hidden}}
 #pense .enche{{height:16px;width:0;border-radius:99px;background:{A.BRAND}}}
-#res{{position:absolute;left:90px;top:1090px;width:900px;opacity:0}}
+#res{{position:absolute;left:90px;top:1066px;width:900px;opacity:0}}
+#rz{{width:900px}}
 #res .rot{{font-size:34px;font-weight:600;color:{A.MUTED};letter-spacing:-.01em}}
 #res .n{{margin-top:8px;font-size:112px;line-height:1.02;font-weight:700;letter-spacing:-.05em;color:{A.BRAND_DARK};
   font-variant-numeric:tabular-nums;font-feature-settings:'tnum';text-wrap:balance}}
 #res .n.txt{{font-size:96px}}
 #res .n .suf{{font-size:56px;letter-spacing:-.035em}}
 .lx{{font-size:38px;line-height:1.28;font-weight:500;color:{A.INK};letter-spacing:-.02em;margin-top:14px;opacity:0;text-wrap:balance}}
-.tk-t{{position:absolute;left:90px;top:560px;width:900px;font-size:100px;line-height:1.02;font-weight:700;letter-spacing:-.05em;text-wrap:balance}}
+.tk-t{{position:absolute;left:90px;top:430px;width:900px;font-size:136px;line-height:1.0;font-weight:700;letter-spacing:-.05em;text-wrap:balance}}
 .tk-t b{{color:{A.BRAND_DEEP}}}
-.tk-n{{position:absolute;left:90px;top:1300px;width:900px;font-size:32px;line-height:1.35;font-weight:500;color:{A.BRAND_DEEP};letter-spacing:-.01em;text-wrap:balance}}
+.tk-n{{position:absolute;left:90px;top:1470px;width:900px;padding-top:28px;border-top:3px solid rgba(6,95,70,.2);font-size:34px;line-height:1.35;font-weight:500;color:{A.BRAND_DEEP};letter-spacing:-.01em;text-wrap:balance}}
 .check{{display:none}}
 """
 
@@ -132,9 +143,17 @@ const G={G}, R={R}, TK={TK}, FIM={FIM};
 function vis(id, t, a, b){{ $(id).style.visibility = (t >= a && (b === undefined || t < b)) ? 'visible' : 'hidden'; }}
 function entra(id, t, a, b, dy){{ dy = dy===undefined ? 30 : dy; const e=$(id); const vin=pout(t,a,a+.3), vout=b ? prog(t,b,b+.22) : 0;
   e.style.opacity=Math.min(vin, 1-vout); e.style.transform=`translateY(${{(1-vin)*dy - vout*dy*.6}}px)`; }}
-function gancho(t, fimG){{ vis('gk', t, 0, fimG); const p = lin(t, 0, fimG); $('gkt').style.transform = `scale(${{1 + .045*p}})`;
-  $('gkeb').style.transform = `translateY(${{-10*p}}px)`; }}
+function gancho(t, fimG){{ vis('gk', t, 0, fimG); const p = lin(t, 0, fimG); $('gkt').style.transform = `scale(${{1 + .03*p}})`; $('gki').style.width = (900*p) + 'px'; }}
+// corpo do texto: o maior que cabe na altura e no número de linhas
+function ajusta(id, tams, linhas, alt, larg){{ const e = typeof id === 'string' ? $(id) : id; const g = document.createRange(); g.selectNodeContents(e); for (const f of tams) {{ e.style.fontSize = f + 'px'; const h = e.getBoundingClientRect().height, n = Math.round(h / (f * parseFloat(getComputedStyle(e).lineHeight) / parseFloat(getComputedStyle(e).fontSize)));
+  if (h <= alt && n <= linhas && g.getBoundingClientRect().width <= larg) break; }} }}
+function prepara(){{
+  ajusta('gkt', [156, 148, 140, 132, 126, 120, 114, 108, 102, 96], 6, 850, 872); ajusta('tkt', [140, 132, 124, 116, 110, 104, 98, 92, 86], 7, 920, 896);
+  ajusta('q', [76, 72, 68, 64, 60, 56], 2, 400, 896); document.querySelectorAll('.op .t').forEach(e => ajusta(e, [54, 51, 48, 45, 42, 40], 1, 400, 690));
+  const z = $('rz'); let q = 1; const n = $('n'); if (n.dataset.v) contar('n', 9, 0, 1, 0, +n.dataset.v, +n.dataset.c, n.dataset.p, n.dataset.s);
+  for (let k = 1; k <= 1.2; k += .02) {{ z.style.zoom = k; z.style.width = (900/k) + 'px'; if (z.getBoundingClientRect().height <= 545) q = k; else break; }} z.style.zoom = q; z.style.width = (900/q) + 'px'; }}
 function render(t){{
+  if (t === 0) prepara();          // o vídeo começa em render(0), já com a fonte carregada
   gancho(t, G);
   vis('corpo', t, G, TK + .01);
   entra('q', t, G, null, 24);
@@ -164,7 +183,28 @@ def fim_story(nome, linha, pilula):
 </div>"""
 
 
+def gancho(s, fundo):
+    var = {"tinta": "dark", "verde": "white", "suave": "color"}[fundo]
+    return f"""<div class="cena {fundo}" id="gk"><div class="lg0">{A.logo_horizontal(var, 56)}</div>
+  <div class="eyebrow" id="gkeb">{s["eb"]}</div><div id="gkt">{s["gancho"]}</div>
+  <div id="gkp">Responda de cabeça<div class="t0"><i id="gki"></i></div></div></div>"""
+
+
+FUNDO_TXT = {"tinta": "escuro", "verde": "verde", "suave": "verde-claro"}
+_ORDEM = ["2027-01-05", "2027-01-12", "2027-01-26", "2027-02-02", "2027-02-16", "2027-03-02", "2027-01-19", "2027-03-16", "2027-03-23", "2027-03-30", "2027-04-06", "2027-04-13", "2027-04-20", "2027-04-27"]
+
+
+def fundo_de(s):          # os ganchos alternam tinta, verde e verde-claro, na ordem de publicação (a de 19/01 sai em 09/03)
+    d = s["pasta"][:10]
+    return s.get("fundo") or (["tinta", "verde", "suave"][_ORDEM.index(d) % 3] if d in _ORDEM else "tinta")
+
+
+def alto(eb, var="color"):
+    return f'<div class="alto"><span class="eyebrow">{eb}</span>{A.logo(var, 56)}</div>'
+
+
 def corpo(s):
+    s = dict(s, **{k: K.sem_quebra(v) for k, v in s.items() if isinstance(v, str) and k != "pasta"}, op=[K.sem_quebra(o) for o in s["op"]], fim=tuple(K.sem_quebra(x) for x in s["fim"]))
     ops = ""
     for i, o in enumerate(s["op"]):
         certa = o.startswith("*")
@@ -176,14 +216,14 @@ def corpo(s):
         n = f'<div class="n txt" id="n">{s["num"]}</div>'
     nome, linha, pil = s["fim"]
     return f"""
-{gancho(s["eb"], s["gancho"])}
-<div class="cena papel" id="corpo">
+{gancho(s, fundo_de(s))}
+<div class="cena papel" id="corpo">{alto(s["eb"])}
   <div class="q" id="q">{s["curta"]}</div>
   {ops}
   <div id="pense"><div class="r">Pense antes de ver a resposta.</div><div class="trilho"><div class="enche" id="enche"></div></div></div>
-  <div id="res"><div class="rot">{s["rot"]}</div>{n}<div class="lx" id="lx1">{s["l1"]}</div><div class="lx" id="lx2">{s["l2"]}</div></div>
+  <div id="res"><div id="rz"><div class="rot">{s["rot"]}</div>{n}<div class="lx" id="lx1">{s["l1"]}</div><div class="lx" id="lx2">{s["l2"]}</div></div></div>
 </div>
-<div class="cena suave" id="tk">
+<div class="cena suave" id="tk">{alto("Para guardar")}
   <div class="tk-t" id="tkt">{s["licao"]}</div>
   <div class="tk-n" id="tkn">{s["nota"]}</div>
 </div>
@@ -197,8 +237,9 @@ def fazer(s, ordem):
     K.executar(html, DUR, pasta, trab)
     if os.environ.get("REEL_PREVIA"):
         return
+    pronto = os.path.join(os.environ.get("REEL_SOM_PRONTO", "/x"), s["pasta"], "story.mp4")          # reaproveita a trilha já aprovada
     notas = [(G + .25, 69), (G + .47, 72), (R, 79), (R + .4, 84), (R + 1.5, 88), (TK, 76)]
-    wav = trilha(DUR, G, [R, TK, FIM], FIM, 20261211 + ordem, os.path.join(trab, "trilha.wav"), notas, s["tom"], s["bpm"])
+    wav = pronto if os.path.exists(pronto) else trilha(DUR, G, [R, TK, FIM], FIM, 20261211 + ordem, os.path.join(trab, "trilha.wav"), notas, s["tom"], s["bpm"])
     video = os.path.join(pasta, "reel.mp4"); final = os.path.join(pasta, "story.mp4")
     import subprocess
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-i", wav, "-map", "0:v:0", "-map", "1:a:0", "-c:v", "copy",

@@ -5,7 +5,7 @@
 python3 dados.py   # confere tamanhos e mostra a agenda
 """
 import re, json
-from stories import ST, DUR
+from stories import ST, DUR, FUNDO_TXT, fundo_de
 
 NB = " "
 # pasta -> (data e hora, como sai). "auto": o Metricool publica sozinho. "rascunho": guardado no Metricool, esperando
@@ -38,7 +38,7 @@ def alt(s):
     else:
         num = s["num"]
     nome, linha, pil = s["fim"]
-    t = (f"Story de {int(DUR)} segundos, com trilha instrumental. Em fundo escuro, {limpo(s['eb']).lower()}: {limpo(s['gancho'])} "
+    t = (f"Story de {int(DUR)} segundos, com trilha instrumental. Em fundo {FUNDO_TXT[fundo_de(s)]}, {limpo(s['eb']).lower()}: {limpo(s['gancho'])} "
          f"Depois, duas respostas: A, {a}; B, {b}. Uma barra enche: pense antes de ver a resposta. A resposta {certa} fica verde. "
          f"{limpo(s['rot'])}: {num}. {limpo(s['l1'])} {limpo(s['l2'])} Em verde-claro: {limpo(s['licao'])} {limpo(s['nota'])} "
          f"No fechamento verde, o logotipo do timtimcash: {nome} {linha} {pil}.")

@@ -109,11 +109,11 @@ CHECK = (f'<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="{
 
 CORPO = f"""
 <div class="cena papel" id="tl">
-  <div class="tit" id="t1a"><span class="nn">1 ·</span> Visão geral: <b>como vai o mês?</b></div>
+  <div class="tit" id="t1a"><span class="nn">1 ·</span> Visão geral:<br><b>como vai o mês?</b></div>
   <div class="tit" id="t1b">A receita cobriu <b>89,4%</b> das despesas de janeiro, mês de IPVA e material.</div>
-  <div class="tit" id="t2a"><span class="nn">2 ·</span> Pendentes: <b>o que vem por aí?</b></div>
+  <div class="tit" id="t2a"><span class="nn">2 ·</span> Pendentes:<br><b>o que vem por aí?</b></div>
   <div class="tit" id="t2b">Em 6 dias, o salário. No dia 10, <b>aluguel, escola e IPTU</b>.</div>
-  <div class="tit" id="t3a"><span class="nn">3 ·</span> Orçamentos: <b>o ritmo do mês</b>.</div>
+  <div class="tit" id="t3a"><span class="nn">3 ·</span> Orçamentos:<br><b>o ritmo do mês</b>.</div>
   <div class="tit" id="t3b">Mercado passou do limite (<span style="color:{A.RED_TEXT}">105%</span>). As outras quatro, <b>dentro</b>.</div>
   <div class="nota" id="nota">{K.NOTA}</div>
   <div class="janela" id="janela">{C.camadas("tela", IMGS)}{EXTRA}</div>

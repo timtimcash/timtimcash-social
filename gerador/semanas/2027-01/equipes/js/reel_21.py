@@ -138,7 +138,7 @@ CORPO = f"""
   <div class="nota" id="nota">{K.NOTA}</div>
   <div class="janela" id="janela">{C.camadas("tela", IMGS)}{EXTRA}</div>
   <div class="janela" id="jan2">{C.camadas("tela2", IMGS2)}{EXTRA2}</div>
-  <div id="s5t">Cada envio tem a sua data, <b>o seu câmbio e o seu tempo</b>.</div>
+  <div id="s5t">Cada envio tem a sua data,<br><b>o seu câmbio e o seu tempo</b>.</div>
   <div id="gw">{GANTT}</div>
   <div id="s5n">No <b>Ritmo do retorno</b>, a TIR é calculada com a data real de cada envio.</div>
 </div>

@@ -100,7 +100,7 @@ CSS = f"""
 #gLinha{{position:absolute;left:{BX + BW - 3}px;top:{BY - 18}px;width:6px;height:{BH + 36}px;border-radius:3px;background:{A.INK}}}
 #gNum{{position:absolute;left:84px;top:{BY + BH + 40}px;font-size:150px;font-weight:700;letter-spacing:-.055em;line-height:1;color:{A.INK};font-variant-numeric:tabular-nums;white-space:nowrap}}
 #gNum small{{font-size:.3em;font-weight:600;letter-spacing:-.01em;color:{A.MUTED};margin-left:18px}}
-#gNum .rs{{font-size:.36em;color:{A.MUTED};margin-right:.18em}}
+#gNum .rs{{font-size:.36em;color:{A.MUTED};margin-right:.3em;letter-spacing:-.01em;font-weight:600}}
 .rc{{position:absolute;left:{BX}px;top:640px;height:80px;padding:0 28px;border-radius:999px;background:{A.INK};color:#fff;display:flex;align-items:center;gap:18px;
   white-space:nowrap;opacity:0}}
 .rc i{{font-style:normal;font-size:30px;font-weight:600;color:{K.DARK_TEXTO}}}

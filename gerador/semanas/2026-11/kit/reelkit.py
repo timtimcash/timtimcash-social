@@ -20,7 +20,7 @@ títulos das cenas a partir de 280 px, logo da capa a partir de 290 px; nada imp
 (legenda) nem encostado na borda direita da metade de baixo (botões). Na capa da grade, o essencial fica na
 faixa central de 1080 × 1350 (de 285 a 1635 px), que sobrevive ao recorte 4:5 do feed e 3:4 da grade.
 """
-import os, sys, subprocess, asyncio
+import os, re, sys, subprocess, asyncio
 sys.path.insert(0, "/home/claude/timtimcash-social/gerador")
 import artes as A
 from playwright.async_api import async_playwright
@@ -106,8 +106,8 @@ function contar(id, t, a, b, v0, v1, casas, pre, suf){ const p = pout(t,a,b); co
 function digitar(id, t, a, txt, cps, cursor){ const n = clamp(Math.floor((t-a)*(cps||12)), 0, txt.length);
   const pisca = cursor && (Math.floor(t*2.2) % 2 === 0) ? '|' : (cursor ? ' ' : '');
   $(id).textContent = txt.slice(0, n) + (n < txt.length || cursor ? pisca : ''); }
-// título: entra em a, sai em b (0,35 s e 0,3 s), com deslocamento vertical
-function titulo(id, t, a, b, dy){ dy = dy===undefined ? 28 : dy; const e=$(id); const vin=prog(t,a,a+.35), vout=b ? prog(t,b,b+.3) : 0;
+// título: entra em a, sai em b, com deslocamento vertical. Desde 24/12/2026 o que sai termina antes de o próximo entrar (nunca dois títulos sobrepostos)
+function titulo(id, t, a, b, dy){ dy = dy===undefined ? 28 : dy; const e=$(id); const vin=a<=0 ? 1 : pout(t,a+.03,a+.36), vout=b ? prog(t,b-.2,b+.03) : 0;
   e.style.opacity=Math.min(vin, 1-vout); e.style.transform=`translateY(${(1-vin)*dy - vout*dy}px)`; }
 // aparece (opacidade e subida) entre a e a+d; some entre b e b+.3
 function aparece(id, t, a, b, dy, d){ dy = dy===undefined ? 40 : dy; d = d || .4; const e=$(id); const vin=pout(t,a,a+d), vout=b ? prog(t,b,b+.3) : 0;
@@ -132,8 +132,8 @@ function toque(id, t, t0){ const tq=$('t_'+id), on=$('o_'+id);
 // panorâmica de uma tela (camada .tela): `topo` = px CSS do celular no alto da janela
 function pan(id, topo){ $(id).style.transform = `translateY(${-topo*E}px)`; }
 // janela da tela real: entra por baixo entre a e a+.6, sai entre b e b+.4
-function janela(id, t, a, b){ const e=$(id); const ent=prog(t,a,a+.6), sai=b ? prog(t,b,b+.4) : 0;
-  e.style.opacity=Math.min(ent, 1-sai); e.style.transform=`translateY(${(1-ent)*80 - sai*40}px)`; }
+function janela(id, t, a, b){ const e=$(id); const ent=pout(t,a,a+.5), sai=b ? prog(t,b,b+.4) : 0;
+  e.style.opacity=Math.min(lin(t,a,a+.14), 1-sai); e.style.transform=`translateY(${(1-ent)*80 - sai*40}px)`; }
 // cena inteira que sobe (como o fechamento): de baixo para cima entre a e a+.45
 function sobe(id, t, a){ const f = prog(t, a, a+.45); $(id).style.transform = `translateY(${1920*(1-f)}px)`; }
 """
@@ -154,9 +154,19 @@ def toques(*ids):
     return "".join(f'<div class="toque" id="t_{i}"></div><div class="onda" id="o_{i}"></div>' for i in ids)
 
 
+def sem_quebra(h):
+    """Hífen e valor que não se separam no fim da linha."""
+    h = re.sub(r"(?i)\b(e|pré|13)-(mail|preenchid|sal)", "\\1\u2011\\2", h)
+    h = re.sub(r"(\d) (mil|erros|coisas|dias|direitos|conferências|meses|frases|minutos|pagos)\b", "\\1\u00a0\\2", h)
+    h = re.sub(r"\b(dia|em) (\d|dia\b)", "\\1\u00a0\\2", h)
+    h = h.replace("plano Grátis", "plano\u00a0Grátis")
+    return h.replace("R$ ", "R$\u00a0").replace("US$ ", "US$\u00a0")
+
+
 def fim(nome, linha=ACESSE):
     """Fechamento verde (igual ao dos Reels aprovados): logotipo vertical negativo, nome, linha de apoio e Link na bio.
     Entra com sobe('fim', t, FIM)."""
+    nome, linha = sem_quebra(nome), sem_quebra(linha)
     return f"""<div class="cena verde" id="fim" style="transform:translateY(1920px)">
   <div style="position:absolute;left:0;top:470px;width:1080px;display:flex;flex-direction:column;align-items:center;text-align:center">
     {A.logo_vertical("white", 300)}
@@ -167,12 +177,13 @@ def fim(nome, linha=ACESSE):
 </div>"""
 
 
-def logo(fundo, altura=60, top=290, left=90):
-    """Logotipo horizontal na versão certa para o fundo, a partir de 290 px (zona segura)."""
-    return f'<div style="position:absolute;left:{left}px;top:{top}px">{A.logo_horizontal(LOGO_VAR[fundo], altura)}</div>'
+def logo(fundo, altura=51, top=321, left=90):
+    """Logotipo horizontal na versão certa para o fundo. Na capa, a altura e o lugar são os das capas dos carrosséis vistas na grade 3:4 (24/12/2026)."""
+    return f'<div class="lg" style="position:absolute;left:{left}px;top:{top}px">{A.logo_horizontal(LOGO_VAR[fundo], altura)}</div>'
 
 
 def pagina(corpo, css_extra, js_render):
+    corpo = sem_quebra(corpo)
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
 {css(css_extra)}
 </style></head><body>
@@ -183,13 +194,45 @@ render(0);
 </script></body></html>"""
 
 
-def pagina_capa(corpo, css_extra="", fundo="papel"):
+# rodapé da capa: o mesmo das capas dos carrosséis (perfil e botão redondo), com o sinal de vídeo no lugar da seta
+BOTAO = {"papel": (A.INK, "#fff", A.MUTED), "tinta": (A.MENTA, A.INK, DARK_TEXTO), "suave": (A.BRAND_DEEP, "#fff", A.BRAND_DEEP), "verde": ("#fff", A.BRAND_DARK, "#fff")}
+CAPA_JS = r"""
+document.fonts.ready.then(() => {      // o desenho ocupa a área entre o título e o rodapé, inteiro, sem se rearranjar
+  const C = document.getElementById('capa'), T = C.querySelector('.h1'); if (!T) return;
+  const g0 = document.createRange(); g0.selectNodeContents(T); const tb = Math.max(...[...g0.getClientRects()].map(r => r.bottom));
+  const caixa = e => { let l = 1e9, t = 1e9, r = -1e9, b = -1e9;
+  const junta = q => { if (q.width > .5 || q.height > .5) { l = Math.min(l, q.left); t = Math.min(t, q.top); r = Math.max(r, q.right); b = Math.max(b, q.bottom); } };
+  for (const q of [e, ...e.querySelectorAll('*')]) { if (q.tagName === 'svg' || getComputedStyle(q).visibility === 'hidden') continue;
+    const cs = getComputedStyle(q); if (q.closest('svg')) { junta(q.getBoundingClientRect()); continue; }
+    if (cs.backgroundColor !== 'rgba(0, 0, 0, 0)' || parseFloat(cs.borderTopWidth) || parseFloat(cs.borderLeftWidth) || parseFloat(cs.borderBottomWidth) || cs.backgroundImage !== 'none') junta(q.getBoundingClientRect());
+    for (const n of q.childNodes) if (n.nodeType === 3 && n.textContent.trim()) { const g = document.createRange(); g.selectNodeContents(n); junta(g.getBoundingClientRect()); } } return {l, t, r, b}; };
+  const itens = [...C.children].filter(e => !e.matches('.lg,.eyebrow,.h1,.rod') && !e.contains(T)).filter(e => { const c = caixa(e); return c.r > c.l && (c.t + c.b) / 2 > tb; });
+  if (!itens.length) return; const cs_ = itens.map(caixa), l = Math.min(...cs_.map(c => c.l)), t = Math.min(...cs_.map(c => c.t)), r = Math.max(...cs_.map(c => c.r)), b = Math.max(...cs_.map(c => c.b));
+  const y0 = tb + 70, y1 = 1500, alt = y1 - y0, esq = l < 120, x0 = esq ? 90 : 84, larg = 1080 - 2 * x0;
+  const s = Math.max(.6, Math.min(1.18, alt / (b - t), larg / (r - l)));
+  const W = document.createElement('div'); W.style.cssText = 'position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0'; C.appendChild(W); itens.forEach(e => W.appendChild(e));
+  const nx = esq && (r - l) * s < larg * .97 ? 90 : 540 - (r - l) * s / 2, ny = y0 + (alt - (b - t) * s) * .5;
+  W.style.transform = `translate(${nx - l * s}px,${ny - t * s}px) scale(${s})`; });
+"""
+
+
+def rodape_capa(fundo):
+    bola, cor, txt = BOTAO[fundo]
+    return (f'<div class="rod" style="position:absolute;left:90px;top:1536px;width:900px;height:80px;display:flex;align-items:center;justify-content:space-between">'
+            f'<span style="font-size:28px;font-weight:600;letter-spacing:-.01em;color:{txt}">{A.HANDLE}</span>'
+            f'<span style="width:80px;height:80px;border-radius:50%;background:{bola};display:flex;align-items:center;justify-content:center">'
+            f'<svg width="34" height="34" viewBox="0 0 24 24" style="margin-left:5px"><path d="M6 3.8v16.4a1 1 0 0 0 1.52.85l13.2-8.2a1 1 0 0 0 0-1.7L7.52 2.95A1 1 0 0 0 6 3.8z" fill="{cor}"/></svg></span></div>')
+
+
+def pagina_capa(corpo, css_extra="", fundo="papel", rodape=True):
     """Capa da grade (1080 × 1920): página estática no fundo do calendário. O essencial fica entre 285 e 1635 px."""
-    bg, cor = FUNDOS[fundo]
+    bg, cor = FUNDOS[fundo]; corpo = sem_quebra(corpo)
+    if rodape:
+        corpo += rodape_capa(fundo)
     return f"""<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
 {css(css_extra)}
 html,body{{background:{bg};color:{cor}}}
-</style></head><body><div class="cena {fundo}" id="capa">{corpo}</div></body></html>"""
+</style></head><body><div class="cena {fundo}" id="capa">{corpo}</div><script>{CAPA_JS if rodape else ""}</script></body></html>"""
 
 
 # ---------------------------------------------------------------- saída
@@ -251,6 +294,13 @@ def executar(html, dur, pasta, trabalho, capa_html=None, capa_t=None):
     if capa_html:
         capa_path = os.path.join(trabalho, "capa.html")
         open(capa_path, "w", encoding="utf-8").write(capa_html)
+    if os.environ.get("REEL_CAPA"):          # só a capa.jpg, sem mexer no vídeo
+        async def _so_capa():
+            async with async_playwright() as p:
+                b, pg = await _abrir(p, capa_path); await pg.screenshot(path=os.path.join(pasta, "capa.jpg"), type="jpeg", quality=94); await b.close()
+        if capa_path: asyncio.run(_so_capa())
+        print("capa", pasta)
+        return
     if os.environ.get("REEL_PREVIA"):
         tempos = [float(x) for x in os.environ["REEL_PREVIA"].split()]
         asyncio.run(_previa(html_path, tempos, os.path.join(trabalho, "previa"), capa_path))

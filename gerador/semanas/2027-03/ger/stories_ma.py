@@ -98,7 +98,7 @@ def alt(s):
     a, b = (limpo(o.lstrip("*")) for o in s["op"]); certa = "A" if s["op"][0].startswith("*") else "B"
     num = (f"{limpo(s['num'][2])}{brl(s['num'][0], s['num'][1])}{s['num'][3]}" if isinstance(s["num"], tuple) else s["num"])
     nome, linha, pil = s["fim"]
-    t = (f"Story de {int(G.DUR)} segundos, com trilha instrumental. Em fundo escuro, {limpo(s['eb']).lower()}: {limpo(s['gancho'])} "
+    t = (f"Story de {int(G.DUR)} segundos, com trilha instrumental. Em fundo {G.FUNDO_TXT[G.fundo_de(s)]}, {limpo(s['eb']).lower()}: {limpo(s['gancho'])} "
          f"Depois, duas respostas: A, {a}; B, {b}. Uma barra enche: pense antes de ver a resposta. A resposta {certa} fica verde. "
          f"{limpo(s['rot'])}: {num}. {limpo(s['l1'])} {limpo(s['l2'])} Em verde-claro: {limpo(s['licao'])} {limpo(s['nota'])} "
          f"No fechamento verde, o logotipo do timtimcash: {nome} {linha} {pil}.")

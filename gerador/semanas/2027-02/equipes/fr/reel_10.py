@@ -216,9 +216,9 @@ def capa():
     h = round(w * 0.66)
     x, y = (1080 - w) // 2, 1010
     corpo_svg, aba_svg, _, _ = EV.partes(w, A.MENTA, tr, A.INK)
-    lab = (f'<div style="position:absolute;left:{x}px;top:{y + h * .56:.0f}px;width:{w}px;text-align:center;color:{A.MENTA};font-weight:700;'
-           f'letter-spacing:-.045em;font-variant-numeric:tabular-nums"><small style="font-size:48px;font-weight:600;letter-spacing:-.01em;margin-right:14px;color:{K.DARK_TEXTO}">sobraram R$</small>'
-           f'<span style="font-size:118px;line-height:1">45,20</span></div>')
+    lab = (f'<div style="position:absolute;left:{x}px;top:{y + h * .64:.0f}px;width:{w}px;text-align:center;white-space:nowrap;color:{A.MENTA};font-weight:700;'
+           f'letter-spacing:-.045em;font-variant-numeric:tabular-nums"><small style="font-size:40px;font-weight:600;letter-spacing:-.01em;margin-right:14px;color:{K.DARK_TEXTO}">sobraram R$</small>'
+           f'<span style="font-size:100px;line-height:1">45,20</span></div>')
     chips = "".join(f'<span style="position:absolute;left:{cx}px;top:{cy}px;display:inline-flex;background:#192019;border:3px solid #2E3830;color:{A.CORAL};'
                     f'border-radius:999px;padding:12px 28px;font-size:44px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums">−{v}</span>'
                     for (cx, cy), v in zip([(118, 868), (640, 836), (372, 790)], ["89,90", "180,00", "64,50"]))

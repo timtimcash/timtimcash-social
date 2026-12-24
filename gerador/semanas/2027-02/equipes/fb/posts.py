@@ -517,18 +517,13 @@ def post_dividas():
     arq = tela(P24, "celular-pendentes-dividas-conta-separada-24-02.png")
     cp, cv = CX["2402_pendentes"]["painel:A pagar"], CX["2402_pendentes"]["painel:A vencer"]
     y_fim_resumo = CX["2402_pendentes"]["3 transações"][1] + CX["2402_pendentes"]["3 transações"][3] + 8
-    esq = f"""<div style='flex:1;padding-top:4px'>
-  <div class='eyebrow'>No timtimcash</div>
-  <div class='h3' style='font-size:50px'>Cada parcela no dia dela.</div>
-  <div class='p' style='font-size:28px;margin-top:20px'>Lance cada dívida como Parcelada, em Dívidas e empréstimos. Pendentes mostra o que vence.</div>
-  <div style='margin-top:26px;padding:20px 22px;border-radius:22px;background:{SOFT};font-size:25px;line-height:1.38;color:{BRAND_DEEP}'>
-    As 3 parcelas do exemplo somam <b>{reais(sum(PARC.values()))}</b> por mês.</div>
-</div>"""
-    dir_ = (f"<div style='flex:none;width:520px'><div class='dupla'>"
-            f"{recorte(arq, px(cp[1] - 4), px(y_fim_resumo), largura=520, x0=px(cp[0] - 4), x1=px(cp[0] + cp[2] + 4))}"
-            f"{recorte(arq, px(cv[1] - 4), px(cv[1] + cv[3] + 6), largura=520, x0=px(cv[0] - 4), x1=px(cv[0] + cv[2] + 4))}</div>"
-            f"<div class='nota' style='text-align:center;font-size:21px'>Tela real do timtimcash, com dados de exemplo.<br>Conta de exemplo só com as 3 dívidas.</div></div>")
-    s.append(slide("light", EXTRA_F + f"<div style='display:flex;gap:36px;align-items:center'>{esq}{dir_}</div>", 6, T))
+    dir_ = (f"<div style='display:flex;gap:24px;align-items:center;justify-content:center'><div style='flex:none;width:410px'>"
+            f"{recorte(arq, px(cp[1] - 4), px(y_fim_resumo), largura=410, x0=px(cp[0] - 4), x1=px(cp[0] + cp[2] + 4))}"
+            f"<div class='nota' style='text-align:left;margin-top:26px'>Tela real do timtimcash, com dados de exemplo. Conta de exemplo só com as 3 dívidas.</div></div>"
+            f"{recorte(arq, px(cv[1] - 4), px(cv[1] + cv[3] + 6), largura=470, x0=px(cv[0] - 4), x1=px(cv[0] + cv[2] + 4))}</div>")
+    s.append(slide("light", EXTRA_F + topo("No timtimcash", "Cada parcela no dia dela.",
+        f"Lance cada dívida como Parcelada. Pendentes mostra o que vence: no exemplo, {reais(sum(PARC.values()))} por mês.", cls="h3")
+        + f"<div class='visual'>{dir_}</div>", 6, T))
 
     s.append(fechamento_verde("Liste. Escolha a ordem. Comece pela primeira.",
                               "Pendentes no\u00a0timtimcash. No\u00a0plano\u00a0Grátis, no\u00a0computador ou no\u00a0celular.", 7, T))
@@ -818,7 +813,7 @@ def v_reducao():
         return (f"<div style='flex:{flex};display:flex;flex-direction:column;gap:12px'>"
                 f"<div style='height:70px;border-radius:{raio};background:{cor}'></div>"
                 f"<div style='font-size:28px;font-weight:700;color:{cor_t};line-height:1.15'>{t}</div>"
-                f"<div style='font-size:23px;color:{MUTED};line-height:1.3'>{s}</div></div>")
+                f"<div style='font-size:24px;color:{MUTED};line-height:1.3;padding-right:14px;text-wrap:balance'>{s}</div></div>")
     return f"""<div class='visual' style='margin-top:40px'><div class='card' style='padding:40px 40px 32px'>
   <div class='rs' style='color:{BRAND_DARK}'>Rendimentos tributáveis em 2026</div>
   <div style='display:flex;gap:6px;margin-top:22px'>

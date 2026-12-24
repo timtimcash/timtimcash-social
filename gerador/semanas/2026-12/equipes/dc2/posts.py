@@ -866,7 +866,7 @@ def capa_31(T):
       <span style='flex:1;border-bottom:5px dotted {BRAND_DARK};height:44px'></span></div>
   </div></div>"""
     corpo = f"""<div class='eyebrow'>Investimento no exterior</div>
-<div class='h1' style='font-size:100px'>31/12: anote quanto há lá fora</div>
+<div class='h1' style='font-size:100px'>31/12: anote quanto há lá fora.</div>
 <div style='position:relative;width:{W}px;height:{H}px;margin-top:30px'>{folha}{etiqueta}</div>"""
     return capa("papel", corpo, 1, T)
 

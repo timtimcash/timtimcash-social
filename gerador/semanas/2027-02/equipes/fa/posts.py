@@ -626,11 +626,10 @@ def post_anual():
     c = CX["0602_fixa"]
     y0 = caixa("0602_fixa", "Valor")["y"] - 16
     y1 = caixa("0602_fixa", "Repete todo ano")["y"] + 34                    # "Lançamentos automáticos · anual" até 15/12/2026
-    esq = f"""<div class='eyebrow'>No timtimcash · Nova transação</div>
-<div class='h3' style='font-size:54px'>Ou lance o IPVA como Fixa anual.</div>
-<div class='p' style='font-size:30px;margin-top:22px'>O de 2028 já fica em Pendentes, com a data. E todo janeiro aparece de novo.</div>"""
-    dir_ = rec(P06, "celular-nova-despesa-fixa-anual-06-02.png", y0, y1, 520, x0=4, x1=386, rolagem=c.get("_rolagem", 0)) + NOTA_TELA_P
-    s.append(slide("light", EXTRA_F + dois(esq, dir_, 520, gap=36), 5, T))
+    crop = rec(P06, "celular-nova-despesa-fixa-anual-06-02.png", y0, y1, 640, x0=4, x1=386, rolagem=c.get("_rolagem", 0))
+    s.append(slide("light", EXTRA_F + topo("No timtimcash · Nova transação", "Ou lance como Fixa anual.",
+        "O IPVA de 2028 já fica em Pendentes, com a data. E todo janeiro aparece de novo.", cls="h3")
+        + f"<div class='visual'>{crop}{NOTA_TELA}</div>", 5, T))
 
     s.append(fechamento_verde("Janeiro sem susto.",
         "Simulação\u00a0futura no\u00a0timtimcash\u00a0Premium, no\u00a0computador ou no\u00a0celular.", 6, T))
@@ -913,19 +912,17 @@ def post_guardar():
     def lin(r, v, cor=INK, forte=False):
         return (f"<div style='display:flex;justify-content:space-between;align-items:baseline;padding:6px 0'><span style='font-size:25px;font-weight:{700 if forte else 500};color:{INK if forte else MUTED}'>{r}</span>"
                 f"<span class='tab' style='font-size:{29 if forte else 26}px;font-weight:700;color:{cor}'>{v}</span></div>")
-    esq = f"""<div class='eyebrow'>Na volta também</div>
-<div class='h3' style='font-size:50px'>Tirou da reserva?<br>Não é receita.</div>
-<div class='p' style='font-size:29px;margin-top:18px'>A volta para a Conta corrente também é Transferência.</div>
-<div style='margin-top:26px'>{selo(False, 'Se fosse receita')}</div>
+    esq = f"""<div>{selo(False, 'Se fosse receita')}</div>
 <div class='card' style='margin-top:14px;padding:20px 26px 14px'>
   <div class='big' style='font-size:62px;line-height:1;color:{CORAL_FORTE}'>{pct1(RES_FEV3 / REC_FEV3)}</div>
   <div style='font-size:23px;font-weight:600;color:{INK};margin-top:8px'>guardado da receita</div>
   <div style='font-size:22px;font-weight:600;color:{MUTED};margin-top:2px'>em vez de {pct1(RES_FEV / REC_FEV)}</div>
   <div style='margin-top:10px;padding-top:8px;border-top:2px solid {FIO}'>{lin('Receitas', brl(REC_FEV3), BRAND_DARK)}{lin('Resultado', brl(RES_FEV3), INK, True)}</div></div>
 <div class='nota' style='font-size:21px'>Fevereiro até o dia 13, na conta de exemplo: o mês pareceria ter guardado mais do que guardou.</div>"""
-    s.append(slide("light", EXTRA_F + dois(esq, dir_, 420, gap=40), 5, T))
+    s.append(slide("light", EXTRA_F + topo("Na volta também", "Tirou da reserva?<br>Não é receita.",
+        "A volta para a Conta corrente também é Transferência.", cls="h3") + f"<div class='visual'>{dois(esq, dir_, 420, gap=40)}</div>", 5, T))
 
-    s.append(fechamento_verde("Guardou? É transferência.",
+    s.append(fechamento_verde("Guardou?<br>É transferência.",
         "Transações no\u00a0timtimcash. No\u00a0plano\u00a0Grátis, no\u00a0computador ou no\u00a0celular.", 6, T))
     return [sem_quebra_fa(h) for h in s]
 

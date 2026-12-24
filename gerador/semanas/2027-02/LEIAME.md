@@ -65,3 +65,6 @@ textos, telas, tempos e trilhas não mudaram (o áudio de cada Reel e Story é i
 - Reels de 03, 05, 10, 12, 15, 20, 23, 25 e 27/02: vídeo e capa novos, trilha pela ordem antiga.
 - Stories de 02 e 16/02: `../../avulsos/2026-12-11_stories/stories.py`.
 - Os rascunhos de 17 e 18/02 ficaram como estavam.
+
+## Revisão visual de 24/12/2026
+Os posts ainda por publicar ganharam a moldura nova (`gerador/MARCA.md`): carrosséis, capas dos Reels, entrada e saída dos títulos nos vídeos e o formato dos Stories. Fatos, textos, datas e trilhas não mudaram.

@@ -93,7 +93,7 @@ CSS = f"""
 #gDiv{{position:absolute;left:500px;top:744px;font-size:64px;font-weight:700;color:{K.DARK_TEXTO};opacity:0}}
 #gIg{{position:absolute;left:90px;top:900px;font-size:64px;font-weight:700;color:{K.DARK_TEXTO};opacity:0}}
 #gRes{{position:absolute;left:84px;top:960px;font-size:200px;font-weight:700;letter-spacing:-.055em;line-height:1;color:{A.MENTA};font-variant-numeric:tabular-nums;white-space:nowrap;opacity:0}}
-#gRes .rs{{font-size:.36em;color:{K.DARK_TEXTO};margin-right:.18em}}
+#gRes .rs{{font-size:.36em;color:{K.DARK_TEXTO};margin-right:.3em;letter-spacing:-.01em;font-weight:600}}
 #gPor{{position:absolute;left:90px;top:1190px;font-size:48px;font-weight:600;color:#fff;letter-spacing:-.02em;opacity:0}}
 #gPor span{{color:{K.DARK_TEXTO};font-weight:500}}
 #gEx{{position:absolute;left:90px;top:1300px;height:60px;padding:0 24px;border-radius:999px;border:2px solid #3A443B;color:{K.DARK_TEXTO};font-size:30px;font-weight:600;
@@ -200,7 +200,7 @@ def capa():
     <div class="h1" style="font-size:128px;line-height:.95;margin-top:34px;color:#fff">Quanto custou <span style="color:{A.MENTA}">cada dólar?</span></div>
   </div>
   <div style="position:absolute;left:84px;top:960px;font-size:200px;font-weight:700;letter-spacing:-.055em;line-height:1;color:{A.MENTA};white-space:nowrap">
-    <span style="font-size:.36em;color:{K.DARK_TEXTO};margin-right:.18em">R$</span>5,0550</div>
+    <span style="font-size:.36em;color:{K.DARK_TEXTO};margin-right:.3em;letter-spacing:-.01em;font-weight:600">R$</span>5,0550</div>
   <div style="position:absolute;left:90px;top:1190px;font-size:48px;font-weight:600;color:#fff;letter-spacing:-.02em">por dólar, <span style="color:{K.DARK_TEXTO};font-weight:500">já com o IOF</span></div>
   <div style="position:absolute;left:90px;top:1300px;height:60px;padding:0 24px;border-radius:999px;border:2px solid #3A443B;color:{K.DARK_TEXTO};font-size:30px;font-weight:600;
     display:flex;align-items:center">valores de exemplo</div>"""
