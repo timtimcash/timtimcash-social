@@ -36,7 +36,7 @@ CSS = f"""
 .x[data-a]{{opacity:0}}
 [data-a]:not([data-conta]):not([data-larg]):not([data-alt]){{opacity:0}}
 .qd{{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0;visibility:hidden}}
-.qd.tinta,.qd.suave,.qd.papel{{z-index:3}}
+.qd.papel{{z-index:3}} .qd.tinta,.qd.suave{{z-index:4}}
 .qd .tit{{opacity:1}}
 .bn{{font-weight:700;letter-spacing:-.06em;line-height:.95;font-variant-numeric:tabular-nums;white-space:nowrap}}
 .rt{{font-size:40px;font-weight:600;letter-spacing:-.02em;color:{A.MUTED}}}
@@ -74,7 +74,7 @@ function anima(t){
 function janelaM(c, t){ const e = $(c.j), n = $(c.n), fimc = c.fim ? 1e9 : c.b + .05; let x = 0, y = 0, o = 1;
   if (t < c.a || (t >= fimc + (c.prox === 'empurra' ? .5 : c.prox ? 0 : .4))) { e.style.opacity = 0; n.style.opacity = 0; return; }
   if (c.ant === 'empurra') x = 1080*(1-prog(t, c.a, c.a+.5)); else if (c.ant === 'gancho') y = 70*(1-pout(t, c.a, c.a+.6)); else if (!c.ant) { const v = prog(t, c.a, c.a+.55); y = (1-v)*80; o = v; }
-  if (!c.fim && t > fimc) { if (c.prox === 'empurra') x = -1080*prog(t, fimc, fimc+.5); else if (!c.prox) { const s = prog(t, c.b, c.b+.35); o = 1-s; y = -s*40; } }
+  if (!c.fim && t > (c.prox ? fimc : c.b-.05)) { if (c.prox === 'empurra') x = -1080*prog(t, fimc, fimc+.5); else if (!c.prox) { const s = prog(t, c.b-.05, c.b+.2); o = 1-s; y = -s*40; } }
   e.style.opacity = o; e.style.transform = `translate(${x}px,${y}px) scale(${ESC})`;
   n.style.opacity = c.ant && c.ant !== 'gancho' ? (t < fimc ? 1 : (c.prox ? 0 : o)) : (t < fimc || !c.prox ? o : 0); n.style.transform = `translateY(${c.ant && c.ant !== 'gancho' ? 0 : y}px)`; }
 function render(t){
@@ -87,8 +87,12 @@ function render(t){
       if (c.troca){ let k = 0; c.troca.forEach(([ti, kk]) => { if (t >= c.a+ti) k = kk; }); so(c.ids, k); }
       (c.toques || []).forEach(q => toque(q.id, t, c.a+q.t));
     } else {
-      const e = $(c.q); const vin = prog(t, c.a, c.a+.3), vout = c.fim ? 0 : prog(t, c.b, c.b+.3);
-      e.style.opacity = Math.min(vin, 1-vout); e.style.visibility = (t >= c.a-.02 && t < c.b+.32) ? 'visible' : 'hidden';
+      // quadro: o texto sai antes de o próximo entrar; se a cor de fundo muda, o novo sobe por cima do anterior
+      const e = $(c.q), sobe_ = c.muda === 'entra' || c.muda === 'ambos', espera = c.muda === 'sai' || c.muda === 'ambos';
+      const vin = sobe_ ? 1 : c.primeiro ? 1 : prog(t, c.a, c.a+.2), vout = c.fim || espera ? 0 : prog(t, c.b-.2, c.b+.02);
+      const y = sobe_ ? 1920*(1-prog(t, c.a-.05, c.a+.4)) : 0;
+      e.style.opacity = Math.min(vin, 1-vout); e.style.transform = y ? `translateY(${y}px)` : 'none';
+      e.style.visibility = (t >= (c.primeiro ? c.a-.4 : c.a-.05) && (c.fim || t < c.b + (espera ? .5 : .04))) ? 'visible' : 'hidden';
     }
   });
   sobe('fim', t, FIM);
@@ -147,13 +151,16 @@ def montar(r):
             tit = f'<div class="tit">{c["tit"]}</div>' if c.get("tit") else ""
             bloco = f'<div class="qd {fundo}" id="q{i}" data-t0="{a:.3f}">{tit}{c["html"]}</div>'
             (extras if fundo != "papel" else corpo_base).append(bloco)
-            cenas_js.append(dict(tipo="quadro", q=f"q{i}", a=round(a, 3), b=round(b, 3), fim=ult))
+            cenas_js.append(dict(tipo="quadro", primeiro=i == 1, fundo=fundo, q=f"q{i}", a=round(a, 3), b=round(b, 3), fim=ult))
         t = b + .05
     if cenas_js[0]["tipo"] == "tela": cenas_js[0]["ant"] = "gancho"        # a primeira tela já está lá quando o gancho sobe
     for p, c in zip(cenas_js, cenas_js[1:]):                 # como uma cena de tela passa para a outra
         if p["tipo"] == c["tipo"] == "tela":
             p["prox"] = c["ant"] = "corre" if p["imgs"][-1] == c["imgs"][0] else "empurra"
             c["topo0"] = p["pans"][-1][0] if p["pans"] else p["topo"]
+        elif c["tipo"] == "quadro" and c["fundo"] != p.get("fundo", "papel"):
+            c["muda"] = "entra"
+            if p["tipo"] == "quadro": p["muda"] = "ambos" if p.get("muda") == "entra" else "sai"
     FIM = round(t - .05, 3); DUR = round(FIM + FECHO, 2)
     g = r["gancho"]
     corpo = f"""
